@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Empty Trash</title>
+  <path fill="#2a313b" d="M12 4h8v2h4v1h2v4h-2v4h-1v11h-2v2H10v-2H8V15H7v-4H5V7h3V6h4z"/>
+  <path fill="#aebcc7" d="M13 5h6v2h4v1h2v2H6V8h3V7h4z M8 11h15v4h-1v10h-2v2h-9v-2H9V15H8z"/>
+  <path fill="#f1f4ed" d="M9 8h13v1H9z M10 12h2v11h-1v-8h-1z"/>
+  <path fill="#637485" d="M13 13h1v12h-1z M17 13h1v12h-1z M21 13h1v3h-1v9h-1v-9h1z"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Portable audio player</title>
+  <path fill="#202020" d="M11 8V5h1V3h1V2h2V1h5v1h3v1h2v2h2v2h1v3h1v10h-1v5h1v1h2v3h-1v1h-5v-1h-3v1h-3v1h-2v-3h2v-1h6v1h4v-1h-2v-2h-1v-6h1v-9h-1V8h-1V6h-2V5h-2V4h-2V3h-3v1h-1v2h-1v2z"/>
+  <path fill="#aaa" d="M12 6V4h1V3h2V2h5v1h3v1h2v2h2v2h1v11h-1v-8h-1V8h-1V6h-2V5h-2V4h-2V3h-3v1h-2v2z M27 21h1v4h1v1h1v1h-2v-1h-1z"/>
+  <path fill="#242424" d="M4 8h4V7h11v1h3v1h1v17h-1v2h-4v1h-6v1H6v-1H3v-1H2V9h2z"/>
+  <path fill="#676767" d="M3 10h3v1h1v17H5v-1H3z"/>
+  <path fill="#969696" d="M3 10h1v17H3z"/>
+  <path fill="#eaeaea" d="M4 9h4V8h11v1h2v1h-8v1H7v-1H4z"/>
+  <path fill="#bdbdbd" d="M7 11h6v-1h8v1h1v14h-1v2h-4v1h-5v1H7z"/>
+  <path fill="#dedede" d="M8 12h5v-1h8v1h-8v1H9v14H8z"/>
+  <path fill="#737373" d="M8 28h4v-1h5v-1h4V12h1v13h-1v2h-4v1h-5v1H8z"/>
+  <path fill="#666" d="M11 14h2v1h1v2h-1v1h-2v-1h-1v-2h1z M16 14h4v4h-4z"/>
+  <path fill="#e6e6e6" d="M11 15h1v2h-1z M17 15h1v2h-1z M18 16h1v1h-1z"/>
+  <path fill="#303d33" d="M10 21h4v-1h6v4h-5v1h-5z"/>
+  <path fill="#68966c" d="M11 22h4v-1h4v2h-5v1h-3z"/>
+  <path fill="#b0ce95" d="M11 22h4v1h-4z"/>
+  <path fill="#252525" d="M15 26h2v-1h3v1h1v2h-1v1h-4v-1h-1z M24 25h4v1h2v2h-1v1h-4v-1h-2v-2h1z"/>
+  <path fill="#979797" d="M17 26h3v1h-3z M25 26h3v1h-3z"/>
+</svg>

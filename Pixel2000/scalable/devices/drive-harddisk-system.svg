@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Disk drive</title>
+  <path fill="#2a2930" d="M6 6h21v2h1v2h1v15h-2v2H3v-2H2V13h1v-2h1V8h2z"/>
+  <path fill="#6b707d" d="M6 7h20v2h1v2h1v13h-2v2H4v-2H3V13h1v-2h1V9h1z"/>
+  <path fill="#e3e3df" d="M6 8h20v2h1v3H4v-2h1V9h1z"/>
+  <path fill="#a5a9b2" d="M5 14h22v10H5z"/>
+  <path fill="#4b505d" d="M6 17h20v2H6z M6 22h20v1H6z"/>
+  <path fill="#242a32" d="M20 20h5v2h-5z"/>
+  <path fill="#8cd7ff" d="M21 20h3v1h-3z"/>
+  <path fill="#f3f3e9" d="M6 14h20v1H6z"/>
+</svg>

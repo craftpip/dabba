@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- win2k-menu generated -->
+  <title>Start ComfyUI</title>
+  <path fill="#1a1d29" d="M5 3h22v2h2v22h-2v2H5v-2H3V5h2z"/>
+  <path fill="#302431" d="M5 5h22v22H5z"/>
+  <path fill="#f798c3" d="M6 5h20v1H6z"/>
+  <path fill="#f798c3" fill-rule="evenodd" d="M7 8h7v6H7z M18 11h7v6h-7z M8 19h7v6H8z M14 10h3v3h1v2h-3v-3h-1z M15 20h3v-4h2v6h-5z"/>
+</svg>

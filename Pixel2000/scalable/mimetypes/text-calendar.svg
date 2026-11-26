@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Calendar file</title>
+  <path fill="#111" d="M4 1h16v1h1v1h1v1h1v1h1v1h1v1h1v1h1v23H4z"/>
+  <path fill="#858585" d="M4 1h16v1h1v1h1v1h1v1h1v1h1v1h1v2h-2V8h-1V7h-1V6h-1V5h-1V4h-1V3H5v27H4z"/>
+  <path fill="#fafafa" d="M5 2h14v7h7v21H5z"/>
+  <path fill="#636363" d="M19 2h1v1h1v1h1v1h1v1h1v1h1v1h1v1h-7z"/>
+  <path fill="#e8e8e8" d="M20 4h1v1h1v1h1v1h1v1h-4z"/>
+  <path fill="#c7c7c7" d="M7 5h10v1H7z M7 8h10v1H7z M7 11h17v1H7z M7 26h17v1H7z M7 28h14v1H7z"/>
+  <path fill="#363634" d="M10 13h15v11h-1v1H9v-1H8v-2h1v-2h1z"/>
+  <path fill="#a8904e" d="M10 14h14v10H9v-2h1z"/>
+  <path fill="#fff5bf" d="M11 16h12v6h-1v1H10v-2h1z"/>
+  <path fill="#d9c87b" d="M11 17h12v1H11z M11 20h12v1H11z M13 17h1v5h-1z M16 17h1v5h-1z M19 17h1v5h-1z"/>
+  <path fill="#133f8b" d="M10 13h14v3H10z"/>
+  <path fill="#578be3" d="M11 13h12v1H11z"/>
+  <path fill="#ce4d2d" d="M16 18h1v2h-1z M17 18h2v1h-2z M18 19h1v1h-1z"/>
+</svg>

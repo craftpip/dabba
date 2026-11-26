@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>PPT — Presentation</title>
+  <path fill="#8e2c1c" d="M0 0h19v1h1v1h1v1h1v1h1v20H0z"/>
+  <path fill="#fffdf6" d="M1 1h17v4h5v18H1z"/>
+  <path fill="#c35235" d="M2 3h15v2H2zM3 6h18v5H3z"/>
+  <path fill="#fffdf6" d="M0 16h24v7H0z"/>
+  <path fill="#241e28" d="M7 17h1v1h-1zM8 17h1v1h-1zM7 18h1v1h-1zM9 18h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM7 20h1v1h-1zM7 21h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM11 18h1v1h-1zM13 18h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM11 20h1v1h-1zM11 21h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM16 18h1v1h-1zM16 19h1v1h-1zM16 20h1v1h-1zM16 21h1v1h-1z"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>MP3 audio</title>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".70" stop-color="#f7f7f7"/>
+      <stop offset="1" stop-color="#d9d9d9"/>
+    </linearGradient>
+  </defs>
+  <!-- Folded page shared by the theme's WAV and FLAC icons. -->
+  <path fill="#111" d="M7 1h16v1h1v1h1v1h1v1h1v1h1v1h1v1h1v23H7z"/>
+  <path fill="#858585" d="M7 1h16v1h1v1h1v1h1v1h1v1h1v1h1v2h-2V8h-1V7h-1V6h-1V5h-1V4h-1V3H8v27H7z"/>
+  <path fill="url(#paper)" d="M8 2h14v7h7v21H8z"/>
+  <path fill="#616161" d="M22 2h1v1h1v1h1v1h1v1h1v1h1v1h1v1h-7z"/>
+  <path fill="#efefef" d="M23 4h1v1h1v1h1v1h1v1h-4z"/>
+  <path fill="#b4b4b4" d="M8 29h21v1H8z"/>
+  <!-- Square, single-cell steps form the cord and its silver highlight. -->
+  <path fill="#262626" d="M12 7h1V5h1V4h4v1h2v1h1v1h1v1h1v2h1v6h-1v3h1v1h2v1h-4v-1h-1v-4h1v-5h-1V9h-1V8h-1V7h-2V6h-2v1h-1v2h-2z"/>
+  <path fill="#a0a0a0" d="M14 5h4v1h2v1h1v1h1v2h1v6h-1v-5h-1V9h-1V8h-1V7h-2V6h-2v1h-1z M22 17h1v2h1v1h-2z"/>
+  <!-- Portable player: three gray bevels, a one-pixel D-pad, and a green LCD. -->
+  <path fill="#222" d="M5 9h3V8h9v1h2v1h1v11h-1v1h-3v1H6v-1H3V10h2z"/>
+  <path fill="#515151" d="M4 11h2v1h1v10H6v-1H4z"/>
+  <path fill="#888" d="M4 11h1v10H4z"/>
+  <path fill="#f2f2f2" d="M5 10h3V9h9v1h1v1h-7v1H6v-1H5z"/>
+  <path fill="#bcbcbc" d="M7 12h4v-1h7v1h1v8h-1v1h-3v1H7z"/>
+  <path fill="#dadada" d="M7 12h4v-1h7v1h-7v1H8v8H7z"/>
+  <path fill="#777" d="M8 21h7v-1h3v-8h1v8h-1v1h-3v1H8z"/>
+  <path fill="#5d5d5d" d="M10 13h1v1h1v1h-1v1h-1v-1H9v-1h1z M14 13h3v2h-3z"/>
+  <path fill="#f7f7f7" d="M10 13h1v1h-1z M15 13h1v1h1v1h-2z"/>
+  <path fill="#314334" d="M9 17h8v3H9z"/>
+  <path fill="#649568" d="M10 18h6v1h-2v1h-4z"/>
+  <path fill="#a0c48a" d="M10 18h4v1h-4z"/>
+  <!-- Earbuds, with a light edge so they read at small sizes. -->
+  <path fill="#222" d="M18 19h2v-1h2v1h1v1h1v-1h3v1h1v2h-4v-1h-2v1h-4z"/>
+  <path fill="#a5a5a5" d="M19 19h2v1h-2z M24 20h3v1h-3z"/>
+  <!-- Hand-drawn pixel lettering; no font dependency. -->
+  <path fill="#101010" d="M10 23h1v1h1v1h1v-1h1v-1h1v6h-1v-3h-1v1h-1v-1h-1v3h-1z M17 23h4v1h1v2h-1v1h-3v2h-1z M18 24v2h3v-2z M24 23h4v1h1v4h-1v1h-4v-1h4v-2h-3v-1h3v-1h-4z" fill-rule="evenodd"/>
+</svg>

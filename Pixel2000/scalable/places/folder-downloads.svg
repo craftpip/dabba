@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Downloads folder</title>
+  <path fill="#777700" d="M5 4h11v1h2v3h8v2h2v3h3v3h-1v3h-1v3h-1v3h-1v2H3V7h1V5h1z"/>
+  <path fill="#ffcc99" d="M6 5h9v1h2v3h8v2h2v3H4V8h1V6h1z"/>
+  <path fill="#999900" d="M4 11h23v4H4z"/>
+  <path fill="#777700" d="M9 12h19v1h2v3h-1v3h-1v3h-1v3h-1v1H4v-3h1v-3h1v-3h1v-3h2z"/>
+  <path fill="#ffff99" d="M10 13h19v2h-1v3h-1v3h-1v3h-1v1H5v-2h1v-3h1v-3h1v-2h2z"/>
+  <path fill="#fffffe" d="M10 13h18v1H10z"/>
+  <path fill="#ffcc99" d="M26 20h1v1h-1v3h-1v1H6v-1h18v-2h2z"/>
+  <path fill="#234f82" d="M15 12h6v5h4v2h-2v2h-2v2h-2v1h-2v-1h-2v-2h-2v-2h-2v-2h4z"/>
+  <path fill="#66aee8" d="M16 13h4v5h3v1h-2v2h-2v2h-2v-2h-2v-2h-2v-1h3z"/>
+  <path fill="#a8daf9" d="M16 13h1v5h-1z M14 18h3v1h-3z"/>
+</svg>

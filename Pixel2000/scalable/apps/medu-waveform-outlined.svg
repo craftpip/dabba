@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- win2k-menu generated -->
+  <title>MĒDU</title>
+  <path fill="#171824" d="M6 3h20v2h3v3h1v16h-1v3h-3v2H6v-2H3v-3H2V8h1V5h3z"/>
+  <path fill="#383444" d="M6 4h20v2h2v3h1v15h-1v2h-3v2H7v-2H4v-3H3V9h1V6h2z"/>
+  <path fill="#201f30" d="M7 7h18v2h2v15h-2v2H7v-2H5V9h2z"/>
+  <path fill="#8f7dad" d="M6 15h3v-3h2v3h2v-7h2v7h2v-4h2v4h2v-2h2v2h3v2h-3v2h-2v-2h-2v4h-2v-4h-2v7h-2v-7h-2v3H9v-3H6z"/>
+  <path fill="#ede3ff" d="M7 15h3v-3h1v4h3V8h1v8h3v-5h1v5h3v-3h1v3h3v1h-4v2h-1v-2h-3v4h-1v-4h-3v7h-1v-7h-3v3H9v-3H7z"/>
+</svg>

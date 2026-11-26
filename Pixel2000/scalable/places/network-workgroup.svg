@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Network computer</title>
+  <path fill="#2b3642" d="M4 4h24v18H19v3h6v3H7v-3h6v-3H4z"/>
+  <path fill="#778a9a" d="M5 5h22v16H5z M9 25h14v2H9z"/>
+  <path fill="#335773" d="M7 7h18v12H7z"/>
+  <path fill="#a5daec" d="M9 9h14v8H9z"/>
+  <path fill="#477fa0" d="M13 10h2v5h-2z M17 10h2v5h-2z"/>
+  <path fill="#dcebf0" d="M21 20h3v1h-3z"/>
+</svg>

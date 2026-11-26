@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Recent files</title>
+  <path fill="#373d45" d="M7 3h14v2h2v2h2v21H7z"/>
+  <path fill="#fffaf0" d="M9 5h10v5h4v16H9z"/>
+  <path fill="#8da1b2" d="M11 9h6v2h-6z M11 13h8v2h-8z M11 17h6v2h-6z"/>
+  <path fill="#293e53" d="M19 17h7v1h2v2h1v7h-1v2h-2v1H19v-1H17v-2H16V20h1V18h2z"/>
+  <path fill="#f4f5e5" d="M19 19h7v2h1v5h-1v2H19v-2H18V21h1z"/>
+  <path fill="#386385" d="M22 20h2v4h2v2H22z"/>
+</svg>

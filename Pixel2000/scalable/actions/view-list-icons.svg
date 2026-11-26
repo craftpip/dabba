@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Icons view</title>
+  <path fill="#171b22" d="M4 4h10v10H4z M18 4h10v10H18z M4 18h10v10H4z M18 18h10v10H18z"/>
+  <path fill="#81b9df" d="M6 6h6v6H6z M20 6h6v6h-6z M6 20h6v6H6z M20 20h6v6h-6z"/>
+  <path fill="#c5e4f6" d="M6 6h6v2H6z M20 6h6v2h-6z M6 20h6v2H6z M20 20h6v2h-6z"/>
+</svg>

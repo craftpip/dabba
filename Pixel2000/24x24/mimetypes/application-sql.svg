@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>SQL — Database</title>
+  <path fill="#345053" d="M0 0h19v1h1v1h1v1h1v1h1v20H0z"/>
+  <path fill="#fffdf6" d="M1 1h17v4h5v18H1z"/>
+  <path fill="#478187" d="M8 3h8v1h1v5h-1v1h-8v-1h-1V4h1z"/>
+  <path fill="#b8ebef" d="M9 4h6v1h-6z M9 6h6v1h-6z"/>
+  <path fill="#fffdf6" d="M0 11h24v12H0z"/>
+  <path fill="#241e28" d="M3 12h2v2h-2zM5 12h2v2h-2zM1 14h2v2h-2zM3 16h2v2h-2zM5 18h2v2h-2zM1 20h2v2h-2zM3 20h2v2h-2zM11 12h2v2h-2zM9 14h2v2h-2zM13 14h2v2h-2zM9 16h2v2h-2zM13 16h2v2h-2zM11 18h2v2h-2zM13 18h2v2h-2zM13 20h2v2h-2zM17 12h2v2h-2zM17 14h2v2h-2zM17 16h2v2h-2zM17 18h2v2h-2zM17 20h2v2h-2zM19 20h2v2h-2zM21 20h2v2h-2z"/>
+</svg>

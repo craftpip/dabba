@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Compact view</title>
+  <path fill="#171b22" d="M3 5h8v8H3z M3 18h8v8H3z M13 6h16v6H13z M13 19h16v6H13z"/>
+  <path fill="#81b9df" d="M5 7h4v4H5z M5 20h4v4H5z"/>
+  <path fill="#a6b6c4" d="M15 8h12v2H15z M15 21h12v2H15z"/>
+</svg>
