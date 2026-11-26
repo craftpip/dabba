@@ -33,7 +33,11 @@ brightness-high notifications notifications-disabled device-notifier
 klipper-symbolic kdeconnect-tray keyboard-layout input-caps-on printer
 weather-clear weather-few-clouds weather-overcast media-playback-playing
 plasmavault-symbolic system-software-update camera-on
-discord-tray steam_tray_mono telegram-panel vlc-panel handy-tray
+claude-tray discord-tray discord-tray-connected discord-tray-speaking
+discord-tray-muted discord-tray-deafened discord-tray-unread
+handy-tray handy-tray-recording handy-tray-transcribing handy-tray-warning
+steam_tray_mono telegram-panel telegram-attention-panel telegram-mute-panel
+vlc-panel remmina-panel toolbox-tray-color
 '''.split()
 
 

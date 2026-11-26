@@ -46,6 +46,8 @@ python3 -m http.server -d _site 8000
 
 ## Contributing
 
+To-do list of app icons: [`docs/APPS-TODO.md`](docs/APPS-TODO.md) (CSV: `docs/apps-todo.csv`). Regenerate it on your PC with `python3 tools/list-missing-apps.py`.
+
 Read [`docs/DESIGN.md`](docs/DESIGN.md) first. It sets the grid, palettes,
 lettering rules and the review checklist. Contributed icons must be your own
 drawings: don't copy, trace or auto-convert another theme's artwork.

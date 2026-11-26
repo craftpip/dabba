@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- pixel2000 -->
+  <title>Google Chrome</title>
+  <path fill="#25252a" d="M10 2h12v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H10v-2H6v-2H4v-4H2V10h2V6h2V4h4z"/>
+  <path fill="#d73a39" d="M10 3h12v2h4v2h2v3H12v5H8v-3H6v-2H4V8h2V6h4z"/>
+  <path fill="#f4be37" d="M17 10h12v12h-2v4h-3v2h-9v-4h2v-4h2v-7h-2z"/>
+  <path fill="#3a9e55" d="M4 11h2v3h2v3h3v4h7v2h-2v4h-2v2h-4v-2H7v-2H5v-4H3v-9h1z"/>
+  <path fill="#f2f3e8" d="M12 9h8v2h2v3h1v5h-2v3h-3v1h-5v-1h-3v-3H9v-6h1v-2h2z"/>
+  <path fill="#2367c0" d="M13 11h6v1h2v8h-2v1h-6v-1h-2v-8h2z"/>
+  <path fill="#75bfff" d="M13 12h6v1h-5v1h-2v3h-1v-4h2z"/>
+</svg>
