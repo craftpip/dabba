@@ -6,7 +6,6 @@ of the theme, and icons.json listing every icon.
     python3 -m http.server -d _site 8000   # or serve it
 """
 import json
-import os
 from pathlib import Path
 import shutil
 
@@ -21,6 +20,21 @@ CATEGORIES = {  # folder -> (id, label), in display order
     'actions': ('toolbar', 'Toolbar'),
     'status': ('tray', 'Tray'),
 }
+# The theme ships 604 tray files (every battery level, signal strength and
+# -symbolic/-rtl name). The site shows one of each indicator and key states.
+TRAY_MAIN = '''
+audio-volume-high audio-volume-medium audio-volume-low audio-volume-muted
+microphone-sensitivity-high microphone-sensitivity-muted
+network-wireless-100 network-wireless-40 network-wireless-disconnected
+network-wired network-vpn network-flightmode-on
+preferences-system-bluetooth preferences-system-bluetooth-inactive-symbolic
+battery-100 battery-060 battery-020 battery-080-charging battery-caution
+brightness-high notifications notifications-disabled device-notifier
+klipper-symbolic kdeconnect-tray keyboard-layout input-caps-on printer
+weather-clear weather-few-clouds weather-overcast media-playback-playing
+plasmavault-symbolic system-software-update camera-on
+discord-tray steam_tray_mono telegram-panel vlc-panel handy-tray
+'''.split()
 
 
 def main():
@@ -31,16 +45,21 @@ def main():
 
     icons = []
     for folder, (cat, _) in CATEGORIES.items():
-        for svg in sorted((THEME / 'scalable' / folder).glob('*.svg')):
-            entry = {'n': svg.stem, 'c': cat}
+        files = sorted((THEME / 'scalable' / folder).glob('*.svg'))
+        if folder == 'status':
+            files = [THEME / 'scalable/status' / f'{n}.svg' for n in TRAY_MAIN]
+        for svg in files:
             if svg.is_symlink():
-                entry['a'] = Path(os.readlink(svg)).stem
+                continue  # same drawing under another name
+            entry = {'n': svg.stem, 'c': cat}
             small = [s for s in (16, 24)
                      if (THEME / f'{s}x{s}' / folder / svg.name).exists()]
             if small:
                 entry['s'] = small
             icons.append(entry)
+    total = sum(1 for p in (THEME / 'scalable').rglob('*.svg'))
     manifest = {
+        'total': total,
         'categories': [{'id': c, 'label': l, 'folder': f}
                        for f, (c, l) in CATEGORIES.items()],
         'icons': icons,

@@ -24,7 +24,6 @@ const store = {
 const state = {
   icons: [], categories: [], folders: {},
   cat: 'all', q: '', size: +store.get('size', 48), view: store.get('view', 'icons'),
-  hideAliases: store.get('hideAliases', '1') === '1',
 };
 
 const isDark = (icon) => icon.c === 'tray' || icon.n.endsWith('.tray');
@@ -35,14 +34,12 @@ function visible() {
   const q = state.q.trim().toLowerCase();
   return state.icons.filter((i) =>
     (state.cat === 'all' || i.c === state.cat) &&
-    (!state.hideAliases || !i.a) &&
     (!q || i.n.toLowerCase().includes(q)));
 }
 
 function renderTabs() {
   const counts = { all: 0 };
   for (const i of state.icons) {
-    if (state.hideAliases && i.a) continue;
     counts.all++; counts[i.c] = (counts[i.c] || 0) + 1;
   }
   const tabs = [{ id: 'all', label: 'All' }, ...state.categories];
@@ -66,7 +63,7 @@ function renderGrid() {
     const img = `<span class="well"><img src="${src(i)}" alt="" width="${s}" height="${s}" loading="lazy" decoding="async"${details ? ` style="width:${s}px;height:${s}px"` : ''}></span>`;
     const name = `<span class="name">${i.n}</span>`;
     const meta = details
-      ? `<span class="meta">${label[i.c]}</span><span class="meta path">${i.a ? 'alias of ' + i.a : state.folders[i.c] + '/'}</span>`
+      ? `<span class="meta">${label[i.c]}</span><span class="meta path">${state.folders[i.c]}/</span>`
       : '';
     return `<button class="item${isDark(i) ? ' tray' : ''}" role="listitem" data-name="${i.n}" data-cat="${i.c}" title="${i.n}">${img}${name}${meta}</button>`;
   });
@@ -91,7 +88,6 @@ function openProps(icon) {
   $('props-name').value = icon.n;
   $('props-type').textContent = TYPE_NAMES[icon.c] + (icon.c !== 'tray' && dark ? ' (white, for the panel)' : '');
   $('props-path').innerHTML = `<code>${src(icon)}</code>`;
-  $('props-alias').textContent = icon.a ? icon.a : '—';
   $('props-download').href = src(icon);
   $('props-download').setAttribute('download', icon.n + '.svg');
   const sizes = dark ? [16, 22, 24, 32, 48] : [16, 24, 32, 48, 96];
@@ -128,10 +124,6 @@ function bind() {
   for (const b of document.querySelectorAll('[data-view]')) b.addEventListener('click', () => {
     state.view = b.dataset.view; store.set('view', state.view); renderGrid();
   });
-  $('hide-aliases').checked = state.hideAliases;
-  $('hide-aliases').addEventListener('change', (e) => {
-    state.hideAliases = e.target.checked; store.set('hideAliases', state.hideAliases ? '1' : '0'); render();
-  });
   $('grid').addEventListener('click', (e) => {
     const b = e.target.closest('.item'); if (!b) return;
     for (const s of document.querySelectorAll('.item.selected')) s.classList.remove('selected');
@@ -164,10 +156,10 @@ async function main() {
     $('stats').textContent = 'Could not load the icon list.';
     return;
   }
-  const unique = state.icons.filter((i) => !i.a).length;
-  const by = (c) => state.icons.filter((i) => i.c === c && !i.a).length;
+  const by = (c) => state.icons.filter((i) => i.c === c).length;
   $('stats').textContent =
-    `${state.icons.length} icons · ${unique} unique · ${by('folders')} folders · ${by('files')} file types · ${by('apps')} apps · ${by('tray')} tray`;
+    `${by('folders')} folders · ${by('files')} file types · ${by('apps')} apps · ${by('drives') + by('toolbar')} drives & tools · ${by('tray')} tray icons`;
+  state.total = data.total;
   render();
 }
 
