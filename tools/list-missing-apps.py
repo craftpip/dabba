@@ -47,6 +47,15 @@ GROUPS = ['KDE & system tools', 'Internet & communication', 'Office & documents'
           'Development', 'Graphics & photo', 'Audio & video', 'Games', 'Utilities',
           'Chrome web apps', 'Other']
 
+# These app drawings use dedicated keys to leave shared KDE glyph names free.
+LAUNCHER_KEYS = {
+    'apport': 'crash-report',
+    'emblem-system-symbolic': 'driver-manager',
+    'input-keyboard': 'keyboard-input-method',
+    'internet-web-browser-symbolic': 'web-links',
+    'system-software-update': 'software-updater',
+}
+
 
 # Widely used apps that may not be installed on the machine running this.
 # (name, icon key, what to keep from the real logo)
@@ -177,6 +186,7 @@ def group_of(cats):
 def main():
     have = {p.stem for p in APPS.glob('*.svg')}
     rows = {}
+    overrides = []
     for app in Gio.AppInfo.get_all():
         if not isinstance(app, Gio.DesktopAppInfo) or not app.should_show():
             continue
@@ -201,6 +211,13 @@ def main():
                     f'Draw it as `{key[:uuid.start()]}` and point the `.desktop` file there.')
             icon_file = find_icon(key)
             key = key[:uuid.start()]
+        if key in LAUNCHER_KEYS:
+            icon_file = icon_file or find_icon(key)
+            key = LAUNCHER_KEYS[key]
+            desktop = app.get_filename()
+            if app.get_string('Icon') != key:
+                overrides.append((name, desktop, key))
+            note = f'The shared icon name belongs to a KDE glyph. Use `Icon={key}` in the launcher.'
         if key in have:
             continue
         if key in rows:
@@ -290,6 +307,14 @@ def main():
                 'desktop symbols (a globe for the browser, a notepad for the text editor).', '',
                 '| Icon | Icon key |', '|---|---|']
         out += [f'| {n} | `{k}` |' for n, k in falls]
+        out.append('')
+    if overrides:
+        out += ['## Needs a launcher override', '',
+                'These launchers need a dedicated Pixel2000 icon key. Apply the listed '
+                '`Icon=` value in the launcher configuration outside this repo.', '',
+                '| App | Desktop file | Icon key |', '|---|---|---|']
+        out += [f'| {name} | `{desktop}` | `{key}` |'
+                for name, desktop, key in sorted(overrides)]
         out.append('')
     with open(docs / 'apps-todo.csv', 'a', newline='') as f:
         w = csv.writer(f)

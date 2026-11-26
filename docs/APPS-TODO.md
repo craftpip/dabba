@@ -563,3 +563,15 @@ Apps and menu categories without an icon of their own fall back to these names, 
 | System menu | `applications-system` |
 | Settings menu | `preferences-desktop` |
 | Plasma app launcher | `start-here-kde` |
+
+## Needs a launcher override
+
+These launchers need a dedicated Pixel2000 icon key. Apply the listed `Icon=` value in the launcher configuration outside this repo.
+
+| App | Desktop file | Icon key |
+|---|---|---|
+| Driver Manager | `~/.local/share/applications/org.kubuntu.driver-manager.desktop` | `driver-manager` |
+| Input Method | `~/.local/share/applications/im-config.desktop` | `keyboard-input-method` |
+| Report a problem... | `~/.local/share/applications/apport-kde.desktop` | `crash-report` |
+| Restore desktop links | `~/.local/share/applications/org.kubuntu.restore-desktop-links.desktop` | `web-links` |
+| Software Updater | `~/.local/share/applications/update-manager.desktop` | `software-updater` |
