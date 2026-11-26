@@ -5,7 +5,9 @@ Chunky pixel-art icons for Linux desktops, in the spirit of the classic
 (tray glyphs on 22 × 22) with solid colors and stepped edges, then saved as
 crisp SVG.
 
-Made for KDE Plasma; any desktop that uses freedesktop icon themes can use it.
+Made for **KDE Plasma 6**.
+
+**Browse every icon:** https://craftpip.github.io/pixel2000/
 
 ## What's in it
 
@@ -31,6 +33,16 @@ cd pixel2000
 ```
 
 Then select **Pixel2000** under System Settings → Colors & Themes → Icons.
+
+## Showcase site
+
+The site lives in `site/` and is deployed by `.github/workflows/pages.yml`.
+Preview it locally:
+
+```sh
+python3 tools/build-site.py
+python3 -m http.server -d _site 8000
+```
 
 ## Contributing
 

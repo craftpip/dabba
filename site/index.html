@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel2000 Icons</title>
+<meta name="description" content="Pixel2000: a hand-drawn pixel-art icon theme for KDE Plasma 6, inspired by the classic 2000-era desktop.">
+<link rel="icon" href="Pixel2000/scalable/apps/win2k-white-tulip.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="desktop">
+
+  <!-- Desktop shortcuts -->
+  <nav class="shortcuts" aria-label="Desktop">
+    <a class="shortcut" href="#browser"><img src="Pixel2000/scalable/places/folder.svg" alt=""><span>All icons</span></a>
+    <a class="shortcut" href="#install"><img src="Pixel2000/scalable/devices/drive-harddisk.svg" alt=""><span>Install</span></a>
+    <a class="shortcut" id="gh-link" href="https://github.com/craftpip/pixel2000"><img src="Pixel2000/scalable/places/folder-network.svg" alt=""><span>Source</span></a>
+    <a class="shortcut" href="#about"><img src="Pixel2000/scalable/mimetypes/text-x-nfo.svg" alt=""><span>Read me</span></a>
+  </nav>
+
+  <!-- Welcome window -->
+  <section class="window hero" aria-labelledby="hero-title">
+    <header class="titlebar">
+      <img src="Pixel2000/scalable/apps/win2k-white-tulip.svg" alt="">
+      <h1 id="hero-title">Welcome to Pixel2000</h1>
+      <span class="title-buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span>
+    </header>
+    <div class="window-body hero-body">
+      <div class="hero-art" aria-hidden="true">
+        <img src="Pixel2000/scalable/places/folder-music.svg" alt="">
+        <img src="Pixel2000/scalable/apps/win2k-handy.svg" alt="">
+        <img src="Pixel2000/scalable/mimetypes/x-content-audio-player.svg" alt="">
+        <img src="Pixel2000/scalable/mimetypes/application-zip.svg" alt="">
+        <img src="Pixel2000/scalable/apps/obsidian.svg" alt="">
+        <img src="Pixel2000/scalable/places/user-trash-full.svg" alt="">
+      </div>
+      <div class="hero-text">
+        <p class="lede">Chunky, hand-drawn pixel-art icons for <strong>KDE Plasma 6</strong>, in the spirit of the classic 2000-era desktop.</p>
+        <p>Every icon is drawn by hand on a 32&nbsp;×&nbsp;32 grid, with solid colors, stepped edges and real pixel lettering. There is no blur and nothing is auto-converted. The tray icons are flat white glyphs made for a black Plasma panel.</p>
+        <p class="stats" id="stats">Loading icons…</p>
+        <div class="button-row">
+          <a class="button default" href="#browser">Browse icons</a>
+          <a class="button" href="#install">Install…</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Icon browser -->
+  <section class="window browser" id="browser" aria-labelledby="browser-title">
+    <header class="titlebar">
+      <img src="Pixel2000/scalable/places/folder-pictures.svg" alt="">
+      <h2 id="browser-title">Pixel2000 – Icon Explorer</h2>
+      <span class="title-buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span>
+    </header>
+
+    <div class="toolbar">
+      <label class="field search">
+        <span>Find:</span>
+        <input id="search" type="search" placeholder="icon name…" autocomplete="off" spellcheck="false">
+      </label>
+      <div class="toolbar-group" role="group" aria-label="Icon size">
+        <span class="label">Size:</span>
+        <button class="tool" data-size="16">16</button>
+        <button class="tool" data-size="24">24</button>
+        <button class="tool" data-size="32">32</button>
+        <button class="tool" data-size="48">48</button>
+        <button class="tool" data-size="96">96</button>
+      </div>
+      <div class="toolbar-group" role="group" aria-label="View">
+        <button class="tool icon-tool" data-view="icons" title="Icons"><img src="Pixel2000/scalable/actions/view-list-icons.svg" alt="Icons view"></button>
+        <button class="tool icon-tool" data-view="details" title="Details"><img src="Pixel2000/scalable/actions/view-list-details.svg" alt="Details view"></button>
+      </div>
+      <label class="check"><input type="checkbox" id="hide-aliases" checked> Hide duplicate names</label>
+    </div>
+
+    <div class="tabs" role="tablist" id="tabs"></div>
+
+    <div class="pane sunken">
+      <div id="grid" class="grid" role="list"></div>
+      <p id="empty" class="empty" hidden>No icons match “<span id="empty-q"></span>”.</p>
+    </div>
+
+    <footer class="statusbar">
+      <span class="status-cell grow" id="status-count">0 object(s)</span>
+      <span class="status-cell" id="status-sel">Click an icon for its properties</span>
+    </footer>
+  </section>
+
+  <!-- Install -->
+  <section class="window install" id="install" aria-labelledby="install-title">
+    <header class="titlebar">
+      <img src="Pixel2000/scalable/apps/utilities-terminal.svg" alt="">
+      <h2 id="install-title">Install Pixel2000</h2>
+      <span class="title-buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span>
+    </header>
+    <div class="window-body">
+      <ol class="steps">
+        <li>
+          <p>Clone the repository and run the installer. It copies the theme into <code>~/.local/share/icons/Pixel2000</code>.</p>
+          <pre class="console sunken" id="install-cmd">git clone https://github.com/craftpip/pixel2000.git
+cd pixel2000
+./install.sh</pre>
+          <button class="button" data-copy="install-cmd">Copy</button>
+        </li>
+        <li>
+          <p>Open <b>System Settings → Colors &amp; Themes → Icons</b> and choose <b>Pixel2000</b>, or apply it from a terminal:</p>
+          <pre class="console sunken" id="apply-cmd">plasma-apply-icontheme Pixel2000</pre>
+          <button class="button" data-copy="apply-cmd">Copy</button>
+        </li>
+        <li>
+          <p>Icons the set doesn't have yet fall back to <code>hicolor</code>. To fill the gaps with another theme, add it to the <code>Inherits=</code> line in <code>Pixel2000/index.theme</code>.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="window about" id="about" aria-labelledby="about-title">
+    <header class="titlebar">
+      <img src="Pixel2000/scalable/mimetypes/text-x-nfo.svg" alt="">
+      <h2 id="about-title">README.NFO – Notepad</h2>
+      <span class="title-buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span>
+    </header>
+    <div class="window-body notepad sunken">
+      <h3>The rules</h3>
+      <ul>
+        <li><b>Pixelated but sharp.</b> Whole grid cells, flat colors, deliberate stair steps. No blur, no embedded bitmaps, no smooth strokes.</li>
+        <li><b>Recognition first.</b> Manila folders with a stepped tab, silver drives with a lamp, a ribbed bin that fills up. Each app keeps its shape and signature colors.</li>
+        <li><b>Labels drawn by hand.</b> ZIP, XLSX and DOCX are drawn on the grid, never shrunk from a logo, and checked at 24 and 32&nbsp;px.</li>
+        <li><b>White only in the tray.</b> System indicators on the right of the Plasma panel are flat white with no shadow. App and file icons keep their own colors.</li>
+      </ul>
+      <h3>License</h3>
+      <p>Artwork under CC BY-SA 4.0. App icons are pixel-art takes on the apps' own logos; those names and logos are trademarks of their owners.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- Properties dialog -->
+<dialog id="props" class="window dialog" aria-labelledby="props-title">
+  <header class="titlebar">
+    <img id="props-icon-small" src="" alt="">
+    <h2 id="props-title">Properties</h2>
+    <span class="title-buttons"><button class="close" id="props-close" aria-label="Close">×</button></span>
+  </header>
+  <div class="window-body">
+    <div class="tabs static"><span class="tab active">General</span></div>
+    <div class="props-panel raised-panel">
+      <div class="props-head">
+        <img id="props-big" src="" alt="" width="64" height="64">
+        <input id="props-name" class="field-input sunken" readonly>
+      </div>
+      <hr>
+      <dl class="props-list">
+        <dt>Type:</dt><dd id="props-type"></dd>
+        <dt>Location:</dt><dd id="props-path"></dd>
+        <dt>Alias of:</dt><dd id="props-alias"></dd>
+      </dl>
+      <hr>
+      <p class="label">Actual size:</p>
+      <div class="sizes" id="props-sizes"></div>
+    </div>
+    <div class="button-row right">
+      <button class="button" id="props-copy">Copy name</button>
+      <a class="button" id="props-download" download>Download SVG</a>
+      <button class="button default" id="props-ok">OK</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- Taskbar -->
+<footer class="taskbar">
+  <a class="start" href="#top" aria-label="Back to top">
+    <img src="Pixel2000/scalable/apps/win2k-white-tulip.svg" alt=""><b>Start</b>
+  </a>
+  <span class="task-sep" aria-hidden="true"></span>
+  <a class="task" href="#browser"><img src="Pixel2000/scalable/places/folder-pictures.svg" alt=""><span>Icon Explorer</span></a>
+  <a class="task" href="#install"><img src="Pixel2000/scalable/apps/utilities-terminal.svg" alt=""><span>Install</span></a>
+  <div class="systray" aria-label="System tray">
+    <img src="Pixel2000/scalable/status/network-wireless.svg" alt="" title="Network">
+    <img src="Pixel2000/scalable/status/audio-volume-high.svg" alt="" title="Volume">
+    <img src="Pixel2000/scalable/status/battery-080-charging.svg" alt="" title="Battery">
+    <img src="Pixel2000/scalable/status/notifications.svg" alt="" title="Notifications">
+    <time id="clock">12:00</time>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
