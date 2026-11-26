@@ -24,7 +24,7 @@ to the `Inherits=` line in `Pixel2000/index.theme`.
 ## Install
 
 ```sh
-git clone https://github.com/<you>/pixel2000.git
+git clone https://github.com/craftpip/pixel2000.git
 cd pixel2000
 ./install.sh          # copies into ~/.local/share/icons/Pixel2000
 ./install.sh --link   # or symlink it, for working on the icons
