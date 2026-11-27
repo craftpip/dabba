@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Check that every SVG in the app icon directory uses flat, on-grid artwork."""
+"""Check app artwork and validate icon symlinks throughout the theme."""
 
+from collections import defaultdict
 import re
 import sys
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
-APPS = Path(__file__).resolve().parents[1] / "Pixel2000/scalable/apps"
+THEME = Path(__file__).resolve().parents[1] / "Pixel2000"
+APPS = THEME / "scalable/apps"
+ICON_SUFFIXES = {".svg", ".svgz", ".png", ".xpm"}
 SVG = "{http://www.w3.org/2000/svg}"
 INTEGER = re.compile(r"-?[0-9]+")
 FILL = re.compile(r"#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})")
@@ -109,16 +112,47 @@ def check(path):
         raise ValueError(f"uses {len(colors)} colors, expected at most 12")
 
 
+def check_symlink(path, icon_folders):
+    target = path.readlink()
+    if target.is_absolute():
+        raise ValueError("symlink target must be relative")
+    if target.parent != Path("."):
+        raise ValueError("symlink must point to a file in the same folder")
+    try:
+        resolved = path.resolve(strict=True)
+    except (FileNotFoundError, RuntimeError) as error:
+        raise ValueError("symlink must resolve to an existing file") from error
+    if resolved.parent != path.parent.resolve() or not resolved.is_file():
+        raise ValueError("symlink must resolve to a file in the same folder")
+    conflicts = icon_folders.get(path.stem, set()) - {path.parent}
+    if conflicts:
+        folders = ", ".join(str(folder.relative_to(THEME)) for folder in sorted(conflicts))
+        raise ValueError(f"alias key also exists in {folders}")
+
+
 def main():
     paths = sorted(path for path in APPS.glob("*.svg") if path.name not in TRAY_EXCEPTIONS)
+    links = []
+    icon_folders = defaultdict(set)
+    for path in THEME.rglob("*"):
+        if path.is_symlink():
+            links.append(path)
+        if path.suffix in ICON_SUFFIXES and (path.is_symlink() or path.is_file()):
+            icon_folders[path.stem].add(path.parent)
     failures = 0
+    for path in sorted(links):
+        try:
+            check_symlink(path, icon_folders)
+        except (OSError, ValueError) as error:
+            print(f"{path.relative_to(THEME)}: {error}", file=sys.stderr)
+            failures += 1
     for path in paths:
         try:
             check(path)
         except (OSError, ET.ParseError, ValueError) as error:
             print(f"{path.name}: {error}", file=sys.stderr)
             failures += 1
-    print(f"Checked {len(paths)} SVGs: {failures} failed")
+    print(f"Checked {len(paths)} app SVGs and {len(links)} symlinks: {failures} failed")
     return bool(failures)
 
 
