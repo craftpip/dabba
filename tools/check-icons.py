@@ -22,6 +22,14 @@ LEGACY_OUTLINES = {
     # The existing Dolphin drawing follows the older 12-colors-plus-outline budget.
     "org.kde.dolphin.svg": "#272431",
 }
+# Contexts KIconLoader understands. A directory with any other Context is
+# skipped by KDE, so its icons never load (Breeze files preferences/ under
+# Applications for this reason).
+KDE_CONTEXTS = {
+    "Actions", "Animations", "Applications", "Categories", "Devices",
+    "Emblems", "Emotes", "FileSystems", "International", "MimeTypes",
+    "Places", "Status",
+}
 # Each move takes a coordinate pair. The remaining commands draw only
 # horizontal and vertical segments, or close the current subpath.
 PATH_DATA = re.compile(
@@ -130,6 +138,20 @@ def check_symlink(path, icon_folders):
         raise ValueError(f"alias key also exists in {folders}")
 
 
+def check_index_theme():
+    """Every listed directory must exist and use a context KDE knows."""
+    errors, section, listed = [], None, []
+    for line in (THEME / "index.theme").read_text().splitlines():
+        if line.startswith("[") and line.endswith("]"):
+            section = line[1:-1]
+        elif section == "Icon Theme" and line.startswith("Directories="):
+            listed = line.split("=", 1)[1].split(",")
+        elif line.startswith("Context=") and line[8:] not in KDE_CONTEXTS:
+            errors.append(f"[{section}] Context={line[8:]} is not a KDE icon context")
+    errors += [f"{d} is listed but missing" for d in listed if not (THEME / d).is_dir()]
+    return errors
+
+
 def main():
     paths = sorted(path for path in APPS.glob("*.svg") if path.name not in TRAY_EXCEPTIONS)
     links = []
@@ -140,6 +162,9 @@ def main():
         if path.suffix in ICON_SUFFIXES and (path.is_symlink() or path.is_file()):
             icon_folders[path.stem].add(path.parent)
     failures = 0
+    for error in check_index_theme():
+        print(f"index.theme: {error}", file=sys.stderr)
+        failures += 1
     for path in sorted(links):
         try:
             check_symlink(path, icon_folders)
