@@ -39,7 +39,6 @@ mimetypes,virtualbox-ovf,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/virtualbo
 mimetypes,virtualbox-vbox,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/virtualbox-vbox.svg
 mimetypes,virtualbox-vbox-extpack,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/virtualbox-vbox-extpack.svg
 mimetypes,virtualbox-vmdk,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/virtualbox-vmdk.svg
-actions,PrePostCondition,,0,0,0,0,/usr/share/icons/breeze/actions/24/PrePostCondition.svg
 actions,accept_signal,,0,0,0,0,/usr/share/icons/breeze/actions/24/accept_signal.svg
 actions,acrobat,dvipdf; pdflatex; ps2pdf,0,0,0,0,/usr/share/icons/breeze/actions/32/acrobat.svg
 actions,action-rss_tag,gnumeric-object-label; label; label-amarok; lastfm-tag,0,0,0,0,/usr/share/icons/breeze/actions/24/action-rss_tag.svg
@@ -79,7 +78,7 @@ actions,amarok_cart_add,,0,0,0,0,/usr/share/icons/breeze/actions/24/amarok_cart_
 actions,amarok_cart_remove,,0,0,0,0,/usr/share/icons/breeze/actions/24/amarok_cart_remove.svg
 actions,amarok_cart_view,view-media-publisher,0,0,0,0,/usr/share/icons/breeze/actions/24/amarok_cart_view.svg
 actions,amarok_change_language,languages,0,0,0,0,/usr/share/icons/breeze/actions/24/amarok_change_language.svg
-actions,anchor,port; step_object_Anchor; step_object_Pin,0,0,0,0,/usr/share/icons/breeze/actions/24/anchor.svg
+actions,anchor,port,0,0,0,0,/usr/share/icons/breeze/actions/24/anchor.svg
 mimetypes,android-package-archive,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/android-package-archive.svg
 actions,antivignetting,,0,0,0,0,/usr/share/icons/breeze/actions/24/antivignetting.svg
 mimetypes,apple-vnd.apple.pkpasses,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/apple-vnd.apple.pkpasses.svg
@@ -291,11 +290,11 @@ actions,dontknow,,0,0,0,0,/usr/share/icons/breeze/actions/24/dontknow.svg
 actions,download-later,mail-download-later,0,0,0,0,/usr/share/icons/breeze/actions/24/download-later.svg
 actions,drag-surface,,0,0,0,0,/usr/share/icons/breeze/actions/24/drag-surface.svg
 actions,draw-arrow,,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-arrow.svg
-actions,draw-bezier-curves,path-mode-spiro; step_object_Rope,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-bezier-curves.svg
+actions,draw-bezier-curves,path-mode-spiro,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-bezier-curves.svg
 actions,draw-brush,games-config-theme; gnumeric-brush; tool_brush,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-brush.svg
 actions,draw-calligraphic,calligraphy,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-calligraphic.svg
-actions,draw-circle,math2; step_object_Particle,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-circle.svg
-actions,draw-connector,step_object_Stick; straight-connector; x-shape-connection,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-connector.svg
+actions,draw-circle,math2,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-circle.svg
+actions,draw-connector,straight-connector; x-shape-connection,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-connector.svg
 actions,draw-cross,cross-shape,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-cross.svg
 actions,draw-cuboid,shape-cuboid,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-cuboid.svg
 actions,draw-donut,,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-donut.svg
@@ -314,8 +313,8 @@ actions,draw-number,,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-number.svg
 actions,draw-path,createpath; mpost; path-mode-bezier,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-path.svg
 actions,draw-polygon,pentagon-shape,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-polygon.svg
 actions,draw-polygon-star,,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-polygon-star.svg
-actions,draw-polyline,step_object_Polygon; tool_polyline,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-polyline.svg
-actions,draw-rectangle,box; object-stroke; object_node; rectangle-shape; step_object_Box; tool_rectangle,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-rectangle.svg
+actions,draw-polyline,tool_polyline,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-polyline.svg
+actions,draw-rectangle,box; object-stroke; object_node; rectangle-shape; tool_rectangle,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-rectangle.svg
 actions,draw-rectangle-rounded,tool_rounded_rectangle,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-rectangle-rounded.svg
 actions,draw-spiral,distortionfx; spiral-shape,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-spiral.svg
 actions,draw-square-inverted-corners,,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-square-inverted-corners.svg
@@ -731,7 +730,7 @@ actions,kdenlive-insert-unicode,,0,0,0,0,/usr/share/icons/breeze/actions/24/kden
 actions,kdenlive-ripple,,0,0,0,0,/usr/share/icons/breeze/actions/24/kdenlive-ripple.svg
 actions,kdenlive-rolling,,0,0,0,0,/usr/share/icons/breeze/actions/24/kdenlive-rolling.svg
 actions,kdenlive-select-images,edit-image; tool_imageeffects,0,0,0,0,/usr/share/icons/breeze/actions/24/kdenlive-select-images.svg
-actions,kdenlive-select-texts,step_object_Meter,0,0,0,0,/usr/share/icons/breeze/actions/24/kdenlive-select-texts.svg
+actions,kdenlive-select-texts,,0,0,0,0,/usr/share/icons/breeze/actions/24/kdenlive-select-texts.svg
 actions,kdenlive-show-markers,,0,0,0,0,/usr/share/icons/breeze/actions/24/kdenlive-show-markers.svg
 actions,kdenlive-show-video,videoclip-amarok,0,0,0,0,/usr/share/icons/breeze/actions/24/kdenlive-show-video.svg
 actions,kdenlive-slide,,0,0,0,0,/usr/share/icons/breeze/actions/24/kdenlive-slide.svg
@@ -802,7 +801,6 @@ actions,labplot-2x-zoom,,0,0,0,0,/usr/share/icons/breeze/actions/24/labplot-2x-z
 actions,labplot-3x-zoom,,0,0,0,0,/usr/share/icons/breeze/actions/24/labplot-3x-zoom.svg
 actions,labplot-4x-zoom,,0,0,0,0,/usr/share/icons/breeze/actions/24/labplot-4x-zoom.svg
 actions,labplot-5x-zoom,,0,0,0,0,/usr/share/icons/breeze/actions/24/labplot-5x-zoom.svg
-actions,labplot-TeX-logo,latex-config; texcompiler,0,0,0,0,/usr/share/icons/breeze/actions/24/labplot-TeX-logo.svg
 actions,labplot-axis-horizontal,,0,0,0,0,/usr/share/icons/breeze/actions/24/labplot-axis-horizontal.svg
 actions,labplot-axis-vertical,,0,0,0,0,/usr/share/icons/breeze/actions/24/labplot-axis-vertical.svg
 actions,labplot-editbreaklayout,,0,0,0,0,/usr/share/icons/breeze/actions/24/labplot-editbreaklayout.svg
@@ -832,6 +830,7 @@ actions,labplot-xy-plot-two-axes,,0,0,0,0,/usr/share/icons/breeze/actions/24/lab
 actions,labplot-xy-plot-two-axes-centered,,0,0,0,0,/usr/share/icons/breeze/actions/24/labplot-xy-plot-two-axes-centered.svg
 actions,labplot-xy-plot-two-axes-centered-origin,,0,0,0,0,/usr/share/icons/breeze/actions/24/labplot-xy-plot-two-axes-centered-origin.svg
 actions,labplot-xy-smoothing-curve,,0,0,0,0,/usr/share/icons/breeze/actions/24/labplot-xy-smoothing-curve.svg
+actions,latex-config,texcompiler,0,0,0,0,/usr/share/icons/breeze/actions/24/latex-config.svg
 actions,layer-bottom,,0,0,0,0,/usr/share/icons/breeze/actions/16/layer-bottom.svg
 actions,layer-delete,,0,0,0,0,/usr/share/icons/breeze/actions/16/layer-delete.svg
 actions,layer-duplicate,,0,0,0,0,/usr/share/icons/breeze/actions/16/layer-duplicate.svg
@@ -1011,7 +1010,7 @@ actions,office-chart-area-stacked,,0,0,0,0,/usr/share/icons/breeze/actions/24/of
 actions,office-chart-bar,,0,0,0,0,/usr/share/icons/breeze/actions/24/office-chart-bar.svg
 actions,office-chart-bar-percentage,,0,0,0,0,/usr/share/icons/breeze/actions/24/office-chart-bar-percentage.svg
 actions,office-chart-bar-stacked,,0,0,0,0,/usr/share/icons/breeze/actions/24/office-chart-bar-stacked.svg
-actions,office-chart-line,gnumeric-graphguru; step_object_Graph; view-media-chart,0,0,0,0,/usr/share/icons/breeze/actions/24/office-chart-line.svg
+actions,office-chart-line,gnumeric-graphguru; view-media-chart,0,0,0,0,/usr/share/icons/breeze/actions/24/office-chart-line.svg
 actions,office-chart-line-forecast,,0,0,0,0,/usr/share/icons/breeze/actions/24/office-chart-line-forecast.svg
 actions,office-chart-line-percentage,,0,0,0,0,/usr/share/icons/breeze/actions/24/office-chart-line-percentage.svg
 actions,office-chart-line-stacked,,0,0,0,0,/usr/share/icons/breeze/actions/24/office-chart-line-stacked.svg
@@ -1024,7 +1023,7 @@ actions,oilpaint,,0,0,0,0,/usr/share/icons/breeze/actions/24/oilpaint.svg
 actions,open-link,,0,0,0,0,/usr/share/icons/breeze/actions/24/open-link.svg
 actions,open-link-rtl,,0,0,0,0,/usr/share/icons/breeze/actions/24/open-link-rtl.svg
 places,org.xfce.gigolo,,0,0,0,0,/usr/share/icons/breeze/places/24/org.xfce.gigolo.svg
-actions,overexposure,step_object_Tracer,0,0,0,0,/usr/share/icons/breeze/actions/24/overexposure.svg
+actions,overexposure,,0,0,0,0,/usr/share/icons/breeze/actions/24/overexposure.svg
 actions,overflow-menu,,0,0,0,0,/usr/share/icons/breeze/actions/32/overflow-menu.svg
 actions,overflow-menu-left,handle-left,0,0,0,0,/usr/share/icons/breeze/actions/24/overflow-menu-left.svg
 actions,overflow-menu-right,handle-right,0,0,0,0,/usr/share/icons/breeze/actions/24/overflow-menu-right.svg
@@ -1125,7 +1124,7 @@ actions,restoration,,0,0,0,0,/usr/share/icons/breeze/actions/24/restoration.svg
 actions,reverse,,0,0,0,0,/usr/share/icons/breeze/actions/24/reverse.svg
 actions,roll,,0,0,0,0,/usr/share/icons/breeze/actions/24/roll.svg
 actions,rss,,0,0,0,0,/usr/share/icons/breeze/actions/24/rss.svg
-actions,run-build,Info-amarok; bqm-diff; geany-build; project_rebuild,0,0,0,0,/usr/share/icons/breeze/actions/24/run-build.svg
+actions,run-build,bqm-diff; geany-build; project_rebuild,0,0,0,0,/usr/share/icons/breeze/actions/24/run-build.svg
 actions,run-build-clean,run-clean,0,0,0,0,/usr/share/icons/breeze/actions/24/run-build-clean.svg
 actions,run-build-configure,,0,0,0,0,/usr/share/icons/breeze/actions/24/run-build-configure.svg
 actions,run-build-file,,0,0,0,0,/usr/share/icons/breeze/actions/24/run-build-file.svg
@@ -1191,14 +1190,6 @@ actions,standard-connector,,0,0,0,0,/usr/share/icons/breeze/actions/24/standard-
 places,start-here-kubuntu,,0,0,0,0,/usr/share/icons/breeze/places/16/start-here-kubuntu.svg
 actions,state-fork,,0,0,0,0,/usr/share/icons/breeze/actions/24/state-fork.svg
 actions,stateshape,statetool,0,0,0,0,/usr/share/icons/breeze/actions/24/stateshape.svg
-actions,step_object_ChargedParticle,,0,0,0,0,/usr/share/icons/breeze/actions/24/step_object_ChargedParticle.svg
-actions,step_object_CircularMotor,,0,0,0,0,/usr/share/icons/breeze/actions/24/step_object_CircularMotor.svg
-actions,step_object_CoulombForce,,0,0,0,0,/usr/share/icons/breeze/actions/24/step_object_CoulombForce.svg
-actions,step_object_GravitationForce,,0,0,0,0,/usr/share/icons/breeze/actions/24/step_object_GravitationForce.svg
-actions,step_object_LinearMotor,,0,0,0,0,/usr/share/icons/breeze/actions/24/step_object_LinearMotor.svg
-actions,step_object_SoftBody,,0,0,0,0,/usr/share/icons/breeze/actions/24/step_object_SoftBody.svg
-actions,step_object_Spring,,0,0,0,0,/usr/share/icons/breeze/actions/24/step_object_Spring.svg
-actions,step_object_WeightForce,,0,0,0,0,/usr/share/icons/breeze/actions/24/step_object_WeightForce.svg
 actions,stickers,,0,0,0,0,/usr/share/icons/breeze/actions/24/stickers.svg
 places,stock_folder,,0,0,0,0,/usr/share/icons/breeze/places/48/stock_folder.svg
 actions,story-editor,,0,0,0,0,/usr/share/icons/breeze/actions/24/story-editor.svg
@@ -1267,7 +1258,7 @@ actions,timeline-use-zone-off,,0,0,0,0,/usr/share/icons/breeze/actions/24/timeli
 actions,timeline-use-zone-on,,0,0,0,0,/usr/share/icons/breeze/actions/24/timeline-use-zone-on.svg
 actions,tool-animator,animation-stage; kdenlive-add-slide-clip,0,0,0,0,/usr/share/icons/breeze/actions/24/tool-animator.svg
 actions,tool-measure,measure,0,0,0,0,/usr/share/icons/breeze/actions/24/tool-measure.svg
-actions,tool-spray,step_object_Gas; step_object_GasParticle; tool_spraycan,0,0,0,0,/usr/share/icons/breeze/actions/24/tool-spray.svg
+actions,tool-spray,tool_spraycan,0,0,0,0,/usr/share/icons/breeze/actions/24/tool-spray.svg
 actions,tool-tweak,,0,0,0,0,/usr/share/icons/breeze/actions/24/tool-tweak.svg
 actions,tool_color_eraser,,0,0,0,0,/usr/share/icons/breeze/actions/24/tool_color_eraser.svg
 actions,tool_curve,,0,0,0,0,/usr/share/icons/breeze/actions/24/tool_curve.svg
@@ -1278,7 +1269,7 @@ actions,tools-media-optical-burn,,0,0,0,0,/usr/share/icons/breeze/actions/24/too
 actions,tools-media-optical-burn-image,,0,0,0,0,/usr/share/icons/breeze/actions/24/tools-media-optical-burn-image.svg
 actions,tools-media-optical-copy,,0,0,0,0,/usr/share/icons/breeze/actions/24/tools-media-optical-copy.svg
 actions,tools-media-optical-erase,,0,0,0,0,/usr/share/icons/breeze/actions/24/tools-media-optical-erase.svg
-actions,tools-media-optical-format,gtk-cdrom; step_object_Disk,0,0,0,0,/usr/share/icons/breeze/actions/24/tools-media-optical-format.svg
+actions,tools-media-optical-format,gtk-cdrom,0,0,0,0,/usr/share/icons/breeze/actions/24/tools-media-optical-format.svg
 actions,tools-rip-audio-cd,,0,0,0,0,/usr/share/icons/breeze/actions/24/tools-rip-audio-cd.svg
 actions,tools-rip-video-cd,,0,0,0,0,/usr/share/icons/breeze/actions/24/tools-rip-video-cd.svg
 actions,tools-rip-video-dvd,,0,0,0,0,/usr/share/icons/breeze/actions/24/tools-rip-video-dvd.svg
@@ -1430,7 +1421,7 @@ actions,view-pages-continuous,,0,0,0,0,/usr/share/icons/breeze/actions/24/view-p
 actions,view-pages-facing,,0,0,0,0,/usr/share/icons/breeze/actions/24/view-pages-facing.svg
 actions,view-pages-facing-first-centered,,0,0,0,0,/usr/share/icons/breeze/actions/24/view-pages-facing-first-centered.svg
 actions,view-pages-overview,,0,0,0,0,/usr/share/icons/breeze/actions/24/view-pages-overview.svg
-actions,view-pim-notes,note; step_object_Note,0,0,0,0,/usr/share/icons/breeze/actions/24/view-pim-notes.svg
+actions,view-pim-notes,note,0,0,0,0,/usr/share/icons/breeze/actions/24/view-pim-notes.svg
 actions,view-pim-tasks-pending,,0,0,0,0,/usr/share/icons/breeze/actions/24/view-pim-tasks-pending.svg
 actions,view-private,,0,0,0,0,/usr/share/icons/breeze/actions/16/view-private.svg
 actions,view-process-all,,0,0,0,0,/usr/share/icons/breeze/actions/24/view-process-all.svg

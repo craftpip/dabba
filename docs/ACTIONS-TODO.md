@@ -22,7 +22,7 @@ Dolphin references come from [KDE Dolphin `v25.12.3`](https://invent.kde.org/sys
 |---|---|---|---:|---|
 | `edit-delete` | actions | `albumfolder-user-trash`, `bqm-rmqueue`, `delete`, `draw-eraser-delete-objects`, `entry-delete`, `group-delete`, `knotes_delete`, `remove-amarok`, `usermenu-delete` | 0 / 0 / 16 / 0 | `/usr/share/icons/breeze/actions/32/edit-delete.svg` |
 | `trash-empty` | actions | — | 0 / 0 / 11 / 0 | `/usr/share/icons/breeze/actions/24/trash-empty.svg` |
-| `configure` | actions | `albumfolder-properties`, `configure-toolbars`, `configure_kile`, `configure_project`, `games-config-custom`, `games-config-options`, `gtk-preferences`, `settings-configure`, `step_object_Controller` | 0 / 0 / 10 / 0 | `/usr/share/icons/breeze/actions/32/configure.svg` |
+| `configure` | actions | `albumfolder-properties`, `configure-toolbars`, `configure_kile`, `configure_project`, `games-config-custom`, `games-config-options`, `gtk-preferences`, `settings-configure` | 0 / 0 / 10 / 0 | `/usr/share/icons/breeze/actions/32/configure.svg` |
 | `document-edit` | actions | `cell_edit`, `document-sign`, `edit-entry`, `edit-map`, `edit-rename`, `editimage`, `editor`, `edittext`, `entry-edit`, `gnumeric-comment-edit`, `gnumeric-link-edit`, `group-edit`, `gtk-edit`, `layer-rename`, `media-track-edit-amarok`, `open-for-editing` | 0 / 0 / 10 / 0 | `/usr/share/icons/breeze/actions/32/document-edit.svg` |
 | `dialog-cancel` | actions | `cards-block`, `edit-none`, `end_of_life`, `error`, `filename-ignore-amarok`, `gtk-cancel`, `gtk-stop`, `mail-thread-ignored` | 0 / 0 / 9 / 0 | `/usr/share/icons/breeze/actions/32/dialog-cancel.svg` |
 | `edit-copy` | actions | `document-duplicate`, `document-multiple`, `edit-duplicate`, `msgid2msgstr`, `specific-setup` | 0 / 0 / 9 / 0 | `/usr/share/icons/breeze/actions/24/edit-copy.svg` |
@@ -47,7 +47,7 @@ Dolphin references come from [KDE Dolphin `v25.12.3`](https://invent.kde.org/sys
 | `show-menu` | actions | `kt-show-statusbar`, `show-dialogs` | 0 / 0 / 3 / 0 | `/usr/share/icons/breeze/actions/24/show-menu.svg` |
 | `view-split-left-right` | actions | — | 0 / 0 / 3 / 0 | `/usr/share/icons/breeze/actions/24/view-split-left-right.svg` |
 | `map-globe` | actions | — | 0 / 0 / 0 / 3 | `/usr/share/icons/breeze/actions/24/map-globe.svg` |
-| `system-run` | actions | `CVnamespace`, `gtk-execute`, `view-process-system` | 0 / 0 / 0 / 3 | `/usr/share/icons/breeze/actions/24/system-run.svg` |
+| `system-run` | actions | `gtk-execute`, `view-process-system` | 0 / 0 / 0 / 3 | `/usr/share/icons/breeze/actions/24/system-run.svg` |
 | `document-close` | actions | — | 0 / 0 / 2 / 0 | `/usr/share/icons/breeze/actions/32/document-close.svg` |
 | `document-encrypted` | actions | `document-encrypt`, `gtk-authentication`, `kt-encrypted`, `lock`, `object-locked` | 0 / 0 / 2 / 0 | `/usr/share/icons/breeze/actions/32/document-encrypted.svg` |
 | `document-open-folder` | actions | — | 0 / 0 / 2 / 0 | `/usr/share/icons/breeze/actions/32/document-open-folder.svg` |

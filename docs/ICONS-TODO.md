@@ -1,6 +1,6 @@
 # Phase 3 icon shortlist
 
-150 ranked entries for places, file types, devices and emblems. File types rank by on-disk file count, then MIME references. Other icons rank by total references. File counts come from filename extensions and are estimates. The folder colour set groups variants of one folder design.
+150 ranked entries for places, file types, devices and emblems. File types rank by on-disk file count, then MIME references. Other icons rank by total references. File counts come from local filename extensions and reflect this machine's projects. Use the ranking as a guide and include common office, archive, audio and video formats even when they rank low. The folder colour set groups variants of one folder design.
 
 The rest of the inventory is in the [CSV](icons-todo.csv).
 
@@ -33,7 +33,7 @@ Dolphin references come from [KDE Dolphin `v25.12.3`](https://invent.kde.org/sys
 | `text-x-chdr` | mimetypes | `text-x-objchdr` | 140 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-x-chdr.svg` |
 | `text-x-kotlin` | mimetypes | — | 112 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-x-kotlin.svg` |
 | `text-css` | mimetypes | — | 74 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-css.svg` |
-| `text-x-script` | mimetypes | `application-x-awk`, `application-x-executable-script`, `application-x-shellscript`, `text-x-generic.svapplication-x-awk` | 72 / 30 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-x-script.svg` |
+| `text-x-script` | mimetypes | `application-x-awk`, `application-x-executable-script`, `application-x-shellscript` | 72 / 30 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-x-script.svg` |
 | `text-rust` | mimetypes | `text-x-rust` | 39 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-rust.svg` |
 | `text-xml` | mimetypes | `application-vnd.google-earth.kml+xml`, `application-xml`, `application-xsd`, `application-xslt+xml`, `text-rdf+xml`, `text-sgml`, `text-vnd.wap.wml`, `text-x-dtd`, `text-x-xslfo` | 37 / 9 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-xml.svg` |
 | `text-x-sass` | mimetypes | `text-x-scss` | 21 / 2 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/64/text-x-sass.svg` |
@@ -180,6 +180,6 @@ Remaining symbolic names are deferred pending a style decision.
 | places | 117 |
 | mimetypes | 1 |
 | devices | 66 |
-| actions | 2196 |
+| actions | 2169 |
 | emblems | 11 |
 | categories | 18 |

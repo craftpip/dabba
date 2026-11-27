@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 THEME = ROOT / "Pixel2000"
 CONTEXTS = ("places", "mimetypes", "devices", "actions", "emblems", "categories")
 ICON_SUFFIXES = {".svg", ".svgz", ".png", ".xpm"}
+ICON_NAME = re.compile(r"[a-z0-9._+-]+")
 MIME_DB = Path("/usr/share/mime")
 DOLPHIN_TAG = "v25.12.3"
 SCAN_FOLDERS = ("Desktop", "Documents", "Downloads", "Pictures", "Music", "Videos", "space")
@@ -261,7 +262,7 @@ def breeze_icons(breeze):
         paths = (path for path in (breeze / context).rglob("*")
                  if path.suffix in ICON_SUFFIXES)
         for path in sorted(paths, key=reference_order):
-            if path.is_file():
+            if ".sv" not in path.stem and ICON_NAME.fullmatch(path.stem) and path.is_file():
                 references.setdefault(path.stem, path)
         icons[context] = references
     return icons
@@ -416,7 +417,9 @@ def write_lists(outputs, drawings, omitted, source_note):
         "Phase 3 icon shortlist",
         f"{len(phase3)} ranked entries for places, file types, devices and emblems. "
         "File types rank by on-disk file count, then MIME references. Other icons "
-        "rank by total references. File counts come from filename extensions and are estimates. "
+        "rank by total references. File counts come from local filename extensions and reflect "
+        "this machine's projects. Use the ranking as a guide and include common office, archive, "
+        "audio and video formats even when they rank low. "
         "The folder colour set groups variants of one folder design.",
         phase3, source_note,
     )
