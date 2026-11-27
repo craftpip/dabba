@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>org.kde.plasma.taskmanager</title>
+  <path fill="#202633" d="M3 18h26v1H3zM2 19h1v1H2zM29 19h1v1H29zM2 20h1v1H2zM29 20h1v1H29zM2 21h1v1H2zM29 21h1v1H29zM2 22h1v1H2zM29 22h1v1H29zM2 23h1v1H2zM29 23h1v1H29zM2 24h1v1H2zM29 24h1v1H29zM2 25h1v1H2zM29 25h1v1H29zM3 26h26v1H3z"/>
+  <path fill="#2d3a4c" d="M3 19h26v1H3zM3 20h1v1H3zM6 20h2v1H6zM14 20h2v1H14zM22 20h7v1H22zM3 21h1v1H3zM6 21h2v1H6zM14 21h2v1H14zM22 21h7v1H22zM3 22h1v1H3zM6 22h2v1H6zM14 22h2v1H14zM22 22h7v1H22zM3 23h1v1H3zM6 23h2v1H6zM14 23h2v1H14zM22 23h7v1H22zM3 24h26v1H3zM3 25h26v1H3z"/>
+  <path fill="#2a5ca8" d="M4 20h2v1H4zM4 21h2v1H4zM4 22h2v1H4zM4 23h2v1H4z"/>
+  <path fill="#6e9ee0" d="M8 20h6v1H8zM8 21h6v1H8zM8 22h6v1H8zM8 23h6v1H8z"/>
+  <path fill="#a5afb9" d="M16 20h6v1H16zM16 21h6v1H16zM16 22h6v1H16zM16 23h6v1H16z"/>
+</svg>
