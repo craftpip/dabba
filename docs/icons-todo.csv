@@ -1,6 +1,6 @@
 context,name,aliases,launchers,MIME,Dolphin,files on disk,Breeze path
 mimetypes,x-office-document,application-sxw; application-vnd.oasis.opendocument.text-master; application-vnd.sun.xml.writer.global; application-vnd.wordperfect; application-x-abiword; application-x-applix-word; application-x-kword; application-x-mswrite; libreoffice-master-document; libreoffice-oasis-master-document; libreoffice-oasis-text; libreoffice-text; odf,0,100,0,2006,/usr/share/icons/breeze/mimetypes/32/x-office-document.svg
-mimetypes,x-office-drawing,application-vnd.oasis.opendocument.drawing; application-vnd.stardivision.draw; application-x-kontour; application-x-tgif; image-svg+xml; image-x-svg+xml; image-x-xfig; libreoffice-drawing; libreoffice-oasis-drawing,0,5,0,1096,/usr/share/icons/breeze/mimetypes/32/x-office-drawing.svg
+mimetypes,x-office-drawing,application-vnd.oasis.opendocument.drawing; application-vnd.stardivision.draw; application-x-kontour; application-x-tgif; image-svg+xml; image-x-svg+xml; image-x-xfig; libreoffice-drawing; libreoffice-oasis-drawing,0,5,0,1102,/usr/share/icons/breeze/mimetypes/32/x-office-drawing.svg
 mimetypes,application-vnd.sqlite3,application-x-kexiproject-sqlite; application-x-kexiproject-sqlite2; application-x-kexiproject-sqlite3; application-x-smb-server; application-x-sqlite2; application-x-sqlite3; libreoffice-database; libreoffice-oasis-database,0,5,0,2,/usr/share/icons/breeze/mimetypes/32/application-vnd.sqlite3.svg
 mimetypes,x-office-spreadsheet,application-vnd.stardivision.calc; application-x-applix-spreadsheet; application-x-gnumeric; application-x-quattropro; libreoffice-oasis-spreadsheet; libreoffice-spreadsheet,0,32,0,0,/usr/share/icons/breeze/mimetypes/32/x-office-spreadsheet.svg
 mimetypes,x-office-presentation,libreoffice-oasis-presentation; libreoffice-presentation,0,19,0,0,/usr/share/icons/breeze/mimetypes/32/x-office-presentation.svg
@@ -11,13 +11,9 @@ categories,applications-other,,2,0,0,0,/usr/share/icons/breeze/categories/32/app
 mimetypes,audio-x-mpeg,audio-mp2; audio-mp3; audio-mp4; audio-x-mp2,0,2,0,0,/usr/share/icons/breeze/mimetypes/32/audio-x-mpeg.svg
 mimetypes,text-x-texinfo,text-x-readme,0,2,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-texinfo.svg
 mimetypes,application-epub+zip,audiobook,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/application-epub+zip.svg
+mimetypes,application-x-7z-compressed,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-7z-compressed.svg
 mimetypes,application-x-siag,libreoffice-oasis-spreadsheet-template; libreoffice-spreadsheet-template,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-siag.svg
-mimetypes,message-partial,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/message-partial.svg
-devices,smartphone,phone,1,0,0,0,/usr/share/icons/breeze/devices/64/smartphone.svg
 mimetypes,text-enriched,text-rdf,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-enriched.svg
-mimetypes,text-fortran,text-x-fortran,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-fortran.svg
-mimetypes,text-vnd.abc,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-vnd.abc.svg
-mimetypes,text-x-adasrc,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-adasrc.svg
 mimetypes,text-x-c++hdr,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-c++hdr.svg
 mimetypes,text-x-changelog,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-changelog.svg
 mimetypes,text-x-cmake,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-cmake.svg

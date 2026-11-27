@@ -28,7 +28,6 @@ Dolphin references come from [KDE Dolphin `v25.12.3`](https://invent.kde.org/sys
 | `application-x-javascript` | mimetypes | `application-javascript`, `text-javascript`, `text-x-javascript` | 931 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-x-javascript.svg` |
 | `application-json` | mimetypes | — | 660 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-json.svg` |
 | `application-x-xliff` | mimetypes | `text-vnd.trolltech.linguist`, `text-x-gettext-translation` | 574 / 2 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-x-xliff.svg` |
-| `text-x-generic` | mimetypes | `text-plain`, `text-x-katefilelist`, `text-x-lilypond`, `text-x-log`, `text-x-plain` | 335 / 55 / 2 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-x-generic.svg` |
 | `application-pdf` | mimetypes | `viewpdf` | 142 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-pdf.svg` |
 | `text-x-chdr` | mimetypes | `text-x-objchdr` | 140 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-x-chdr.svg` |
 | `text-x-kotlin` | mimetypes | — | 112 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-x-kotlin.svg` |
@@ -50,7 +49,6 @@ Dolphin references come from [KDE Dolphin `v25.12.3`](https://invent.kde.org/sys
 | `application-x-compressed-tar` | mimetypes | `application-x-lha`, `application-x-xz-compressed-tar` | 6 / 3 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-x-compressed-tar.svg` |
 | `application-x-trash` | mimetypes | — | 6 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-x-trash.svg` |
 | `text-x-lua` | mimetypes | — | 3 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-x-lua.svg` |
-| `video-x-generic` | mimetypes | `application-vnd.rn-realmedia`, `application-x-mplayer2`, `audio-vn.rn-realmedia`, `audio-vnd.rn-realvideo`, `uri-mms`, `uri-mmst`, `uri-pnm`, `uri-rtspt`, `uri-rtspu`, `video-mp2t`, `video-vivo`, `video-vnd.rn-realvideo`, `video-wavelet`, `video-x-anim`, `video-x-flic`, `video-x-google-vlc-plugin`, `video-x-javafx` | 2 / 19 / 1 / 0 | `/usr/share/icons/breeze/mimetypes/32/video-x-generic.svg` |
 | `text-x-csrc` | mimetypes | `text-x-objcsrc` | 2 / 2 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-x-csrc.svg` |
 | `application-x-font-otf` | mimetypes | `font-otf` | 2 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-x-font-otf.svg` |
 | `application-x-php` | mimetypes | — | 2 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-x-php.svg` |
@@ -65,12 +63,9 @@ Dolphin references come from [KDE Dolphin `v25.12.3`](https://invent.kde.org/sys
 | `text-x-c++src` | mimetypes | — | 1 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-x-c++src.svg` |
 | `video-webm` | mimetypes | `video-mlt-playlist` | 1 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/video-webm.svg` |
 | `video-x-matroska` | mimetypes | — | 1 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/video-x-matroska.svg` |
-| `package-x-generic` | mimetypes | `application-x-7z-compressed`, `application-x-archive`, `application-x-compress`, `application-x-pak`, `application-x-rdata`, `application-x-xz-pkg`, `application-x-zoo` | 0 / 81 / 1 / 0 | `/usr/share/icons/breeze/mimetypes/32/package-x-generic.svg` |
-| `image-x-generic` | mimetypes | `application-vnd.oasis.opendocument.image`, `application-x-egon` | 0 / 35 / 1 / 0 | `/usr/share/icons/breeze/mimetypes/32/image-x-generic.svg` |
 | Folder colour set | places | `folder-blue`, `folder-brown`, `folder-cyan`, `folder-green`, `folder-grey`, `folder-magenta`, `folder-orange`, `folder-red`, `folder-violet`, `folder-yellow` | 0 / 0 / 9 / 0 | `/usr/share/icons/breeze/places/48/folder-blue.svg` |
 | `application-x-apple-diskimage` | mimetypes | `application-vnd.nintendo.snes.rom`, `application-x-gameboy-rom`, `application-x-gamecube-rom`, `application-x-gba-rom`, `application-x-n64-rom`, `application-x-nes-rom`, `application-x-nintendo-ds-rom` | 0 / 8 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-x-apple-diskimage.svg` |
 | `application-x-srt` | mimetypes | `application-x-sami`, `application-x-srtrip`, `application-x-subrip`, `text-vtt`, `text-x-microdvd`, `text-x-mpsub`, `text-x-ssa`, `text-x-subviewer` | 0 / 7 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-x-srt.svg` |
-| `audio-x-generic` | mimetypes | `audio-ac3`, `audio-x-aiff`, `audio-x-monkey` | 0 / 5 / 1 / 0 | `/usr/share/icons/breeze/mimetypes/32/audio-x-generic.svg` |
 | `application-ogg` | mimetypes | `audio-ogg`, `audio-x-flac+ogg`, `audio-x-speex+ogg`, `audio-x-vorbis+ogg` | 0 / 5 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-ogg.svg` |
 | `application-x-font-bdf` | mimetypes | `application-x-font-pcf`, `application-x-font-snf`, `application-x-font-ttx` | 0 / 4 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/application-x-font-bdf.svg` |
 | `media-optical` | devices | `drive-optical` | 0 / 4 / 0 / 0 | `/usr/share/icons/breeze/devices/64/media-optical.svg` |
@@ -170,6 +165,11 @@ Dolphin references come from [KDE Dolphin `v25.12.3`](https://invent.kde.org/sys
 | `input-tablet` | devices | — | 0 / 0 / 0 / 1 | `/usr/share/icons/breeze/devices/64/input-tablet.svg` |
 | `media-optical-audio` | devices | — | 0 / 0 / 0 / 1 | `/usr/share/icons/breeze/devices/64/media-optical-audio.svg` |
 | `message-news` | mimetypes | — | 0 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/message-news.svg` |
+| `message-partial` | mimetypes | — | 0 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/message-partial.svg` |
+| `smartphone` | devices | `phone` | 0 / 0 / 0 / 1 | `/usr/share/icons/breeze/devices/64/smartphone.svg` |
+| `text-fortran` | mimetypes | `text-x-fortran` | 0 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-fortran.svg` |
+| `text-vnd.abc` | mimetypes | — | 0 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-vnd.abc.svg` |
+| `text-x-adasrc` | mimetypes | — | 0 / 1 / 0 / 0 | `/usr/share/icons/breeze/mimetypes/32/text-x-adasrc.svg` |
 
 ## Appendix · symbolic names
 
