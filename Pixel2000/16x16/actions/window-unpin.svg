@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>window-unpin</title>
+  <path fill="#428bb8" d="M9 2h1v1H9zM10 3h1v1H10zM11 4h1v1H11zM12 5h1v1H12zM13 6h1v1H13zM14 7h1v1H14z"/>
+  <path fill="#aa424a" d="M3 4h1v1H3zM4 5h1v1H4zM5 6h1v1H5zM6 7h1v1H6zM7 8h2v1H7zM9 9h1v1H9zM10 10h1v1H10zM11 11h1v1H11z"/>
+  <path fill="#385e88" d="M6 4h2v1H6zM6 5h3v1H6zM7 6h3v1H7zM8 7h3v1H8zM9 8h3v1H9zM10 9h3v1H10zM11 10h2v1H11z"/>
+  <path fill="#b9804e" d="M10 4h1v1H10zM9 5h1v1H9zM6 9h1v1H6zM6 10h1v1H6zM5 11h1v1H5z"/>
+  <path fill="#253244" d="M10 5h2v1H10zM10 6h1v1H10zM7 9h2v1H7zM7 10h1v1H7zM6 11h2v1H6zM5 12h2v1H5z"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>media-mount</title>
+  <path fill="#253244" d="M3 4h10v1H3zM3 5h1v1H3zM12 5h1v1H12zM4 6h1v1H4zM11 6h1v1H11zM5 7h1v1H5zM10 7h1v1H10zM6 8h4v1H6zM7 9h2v1H7z"/>
+  <path fill="#428bb8" d="M4 5h8v1H4zM5 6h6v1H5zM6 7h4v1H6z"/>
+  <path fill="#385e88" d="M3 11h10v1H3zM3 12h10v1H3z"/>
+</svg>
