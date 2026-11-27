@@ -6,144 +6,144 @@ which is also its icon name); the other keys are names the same app uses in
 distro packages or snaps, and become links. Regenerate with
 `python3 tools/list-popular-apps.py`; edit the list in `tools/popular_apps.py`.
 
-**7 of 125 apps done.**
+**125 of 125 apps done.**
 
 ## Developers (42)
 
 | App | Icon key | Other keys | Status |
 |---|---|---|---|
-| Visual Studio Code | `com.visualstudio.code` | `code`, `visual-studio-code`, `vscode` | partial |
-| VSCodium | `com.vscodium.codium` | `vscodium`, `codium` | to draw |
-| Cursor | `cursor` | `co.anysphere.cursor` | to draw |
-| Zed | `dev.zed.Zed` | `zed` | to draw |
-| Sublime Text | `com.sublimetext.three` | `sublime-text`, `sublime_text` | partial |
-| Sublime Merge | `com.sublimemerge.App` | `sublime-merge` | to draw |
-| Neovim | `nvim` | `neovim` | to draw |
-| Vim | `gvim` | `vim` | partial |
-| GNU Emacs | `emacs` | `org.gnu.emacs` | to draw |
-| GNOME Builder | `org.gnome.Builder` | — | to draw |
-| Android Studio | `com.google.AndroidStudio` | `android-studio` | partial |
-| Eclipse | `org.eclipse.Java` | `eclipse` | to draw |
-| Apache NetBeans | `org.apache.netbeans` | `netbeans`, `apache-netbeans` | to draw |
-| Qt Creator | `io.qt.QtCreator` | `QtProject-qtcreator`, `qtcreator` | to draw |
-| Arduino IDE | `cc.arduino.IDE2` | `arduino`, `arduino-ide` | to draw |
-| Godot Engine | `org.godotengine.Godot` | `godot` | to draw |
-| Unity Hub | `unityhub` | — | to draw |
-| Docker Desktop | `docker-desktop` | — | to draw |
-| Podman Desktop | `io.podman_desktop.PodmanDesktop` | `podman-desktop` | to draw |
-| Postman | `com.getpostman.Postman` | `postman` | to draw |
-| Insomnia | `rest.insomnia.Insomnia` | `insomnia` | to draw |
-| Bruno | `com.usebruno.Bruno` | `bruno` | to draw |
-| DBeaver | `io.dbeaver.DBeaverCommunity` | `dbeaver` | partial |
-| Beekeeper Studio | `io.beekeeperstudio.Studio` | `beekeeper-studio` | to draw |
-| pgAdmin 4 | `pgadmin4` | `org.pgadmin.pgadmin4` | partial |
-| MySQL Workbench | `mysql-workbench` | — | to draw |
-| GitKraken | `com.axosoft.GitKraken` | `gitkraken` | to draw |
-| GitHub Desktop | `io.github.shiftey.Desktop` | `github-desktop` | to draw |
-| Meld | `org.gnome.meld` | `meld` | to draw |
-| Git Cola | `git-cola` | `com.github.git_cola.git-cola` | to draw |
-| Alacritty | `Alacritty` | `org.alacritty.Alacritty`, `alacritty` | to draw |
-| kitty | `kitty` | — | to draw |
-| WezTerm | `org.wezfurlong.wezterm` | `wezterm` | to draw |
-| Ghostty | `com.mitchellh.ghostty` | `ghostty` | to draw |
-| Warp | `dev.warp.Warp` | `warp` | to draw |
-| Tilix | `com.gexperts.Tilix` | `tilix` | to draw |
-| Wireshark | `org.wireshark.Wireshark` | `wireshark` | to draw |
-| VirtualBox | `virtualbox` | `org.virtualbox.VirtualBox` | partial |
-| GNOME Boxes | `org.gnome.Boxes` | — | to draw |
-| Virt Manager | `virt-manager` | `org.virt_manager.virt-manager` | to draw |
-| FileZilla | `org.filezillaproject.Filezilla` | `filezilla` | to draw |
-| Hoppscotch | `io.hoppscotch.Hoppscotch` | `hoppscotch` | to draw |
+| Visual Studio Code | `com.visualstudio.code` | `code`, `visual-studio-code`, `vscode` | done |
+| VSCodium | `com.vscodium.codium` | `vscodium`, `codium` | done |
+| Cursor | `cursor` | `co.anysphere.cursor` | done |
+| Zed | `dev.zed.Zed` | `zed` | done |
+| Sublime Text | `com.sublimetext.three` | `sublime-text`, `sublime_text` | done |
+| Sublime Merge | `com.sublimemerge.App` | `sublime-merge` | done |
+| Neovim | `nvim` | `neovim` | done |
+| Vim | `gvim` | `vim` | done |
+| GNU Emacs | `emacs` | `org.gnu.emacs` | done |
+| GNOME Builder | `org.gnome.Builder` | — | done |
+| Android Studio | `com.google.AndroidStudio` | `android-studio` | done |
+| Eclipse | `org.eclipse.Java` | `eclipse` | done |
+| Apache NetBeans | `org.apache.netbeans` | `netbeans`, `apache-netbeans` | done |
+| Qt Creator | `io.qt.QtCreator` | `QtProject-qtcreator`, `qtcreator` | done |
+| Arduino IDE | `cc.arduino.IDE2` | `arduino`, `arduino-ide` | done |
+| Godot Engine | `org.godotengine.Godot` | `godot` | done |
+| Unity Hub | `unityhub` | — | done |
+| Docker Desktop | `docker-desktop` | — | done |
+| Podman Desktop | `io.podman_desktop.PodmanDesktop` | `podman-desktop` | done |
+| Postman | `com.getpostman.Postman` | `postman` | done |
+| Insomnia | `rest.insomnia.Insomnia` | `insomnia` | done |
+| Bruno | `com.usebruno.Bruno` | `bruno` | done |
+| DBeaver | `io.dbeaver.DBeaverCommunity` | `dbeaver` | done |
+| Beekeeper Studio | `io.beekeeperstudio.Studio` | `beekeeper-studio` | done |
+| pgAdmin 4 | `pgadmin4` | `org.pgadmin.pgadmin4` | done |
+| MySQL Workbench | `mysql-workbench` | — | done |
+| GitKraken | `com.axosoft.GitKraken` | `gitkraken` | done |
+| GitHub Desktop | `io.github.shiftey.Desktop` | `github-desktop` | done |
+| Meld | `org.gnome.meld` | `meld` | done |
+| Git Cola | `git-cola` | `com.github.git_cola.git-cola` | done |
+| Alacritty | `Alacritty` | `org.alacritty.Alacritty`, `alacritty` | done |
+| kitty | `kitty` | — | done |
+| WezTerm | `org.wezfurlong.wezterm` | `wezterm` | done |
+| Ghostty | `com.mitchellh.ghostty` | `ghostty` | done |
+| Warp | `dev.warp.Warp` | `warp` | done |
+| Tilix | `com.gexperts.Tilix` | `tilix` | done |
+| Wireshark | `org.wireshark.Wireshark` | `wireshark` | done |
+| VirtualBox | `virtualbox` | `org.virtualbox.VirtualBox` | done |
+| GNOME Boxes | `org.gnome.Boxes` | — | done |
+| Virt Manager | `virt-manager` | `org.virt_manager.virt-manager` | done |
+| FileZilla | `org.filezillaproject.Filezilla` | `filezilla` | done |
+| Hoppscotch | `io.hoppscotch.Hoppscotch` | `hoppscotch` | done |
 
 ## Creative work (31)
 
 | App | Icon key | Other keys | Status |
 |---|---|---|---|
-| GIMP | `org.gimp.GIMP` | `gimp` | partial |
-| Krita | `org.kde.krita` | `krita` | partial |
-| Inkscape | `org.inkscape.Inkscape` | `inkscape` | partial |
-| Blender | `org.blender.Blender` | `blender` | partial |
-| darktable | `org.darktable.Darktable` | `darktable` | to draw |
-| RawTherapee | `com.rawtherapee.RawTherapee` | `rawtherapee` | to draw |
+| GIMP | `org.gimp.GIMP` | `gimp` | done |
+| Krita | `org.kde.krita` | `krita` | done |
+| Inkscape | `org.inkscape.Inkscape` | `inkscape` | done |
+| Blender | `org.blender.Blender` | `blender` | done |
+| darktable | `org.darktable.Darktable` | `darktable` | done |
+| RawTherapee | `com.rawtherapee.RawTherapee` | `rawtherapee` | done |
 | Kdenlive | `org.kde.kdenlive` | `kdenlive` | done |
-| Shotcut | `org.shotcut.Shotcut` | `shotcut` | to draw |
-| OpenShot | `org.openshot.OpenShot` | `openshot-qt`, `openshot` | to draw |
-| DaVinci Resolve | `DV_Resolve` | `davinci-resolve`, `com.blackmagicdesign.resolve` | to draw |
-| Audacity | `org.audacityteam.Audacity` | `audacity` | partial |
-| Ardour | `ardour` | `org.ardour.Ardour` | to draw |
-| LMMS | `io.lmms.LMMS` | `lmms` | to draw |
-| Bitwig Studio | `com.bitwig.BitwigStudio` | `bitwig-studio` | to draw |
-| REAPER | `cockos-reaper` | `reaper`, `fm.reaper.Reaper` | to draw |
-| OBS Studio | `com.obsproject.Studio` | `obs` | partial |
-| HandBrake | `fr.handbrake.ghb` | `handbrake` | to draw |
-| Scribus | `net.scribus.Scribus` | `scribus` | to draw |
-| MyPaint | `org.mypaint.MyPaint` | `mypaint` | to draw |
-| Pinta | `com.github.PintaProject.Pinta` | `pinta` | to draw |
-| FreeCAD | `org.freecad.FreeCAD` | `freecad` | to draw |
-| LibreCAD | `org.librecad.librecad` | `librecad` | to draw |
-| OpenSCAD | `org.openscad.OpenSCAD` | `openscad` | to draw |
-| Natron | `fr.natron.Natron` | `natron` | to draw |
-| Synfig Studio | `org.synfig.SynfigStudio` | `synfig-studio` | to draw |
-| Figma (desktop client) | `io.github.Figma_Linux.figma_linux` | `figma-linux` | to draw |
-| Aseprite | `aseprite` | — | to draw |
-| Pixelorama | `com.orama_interactive.Pixelorama` | `pixelorama` | to draw |
-| Upscayl | `org.upscayl.Upscayl` | `upscayl` | to draw |
-| Penpot (desktop) | `com.penpot.Penpot` | `penpot` | to draw |
-| Spotify | `com.spotify.Client` | `spotify-client`, `spotify` | partial |
+| Shotcut | `org.shotcut.Shotcut` | `shotcut` | done |
+| OpenShot | `org.openshot.OpenShot` | `openshot-qt`, `openshot` | done |
+| DaVinci Resolve | `DV_Resolve` | `davinci-resolve`, `com.blackmagicdesign.resolve` | done |
+| Audacity | `org.audacityteam.Audacity` | `audacity` | done |
+| Ardour | `ardour` | `org.ardour.Ardour` | done |
+| LMMS | `io.lmms.LMMS` | `lmms` | done |
+| Bitwig Studio | `com.bitwig.BitwigStudio` | `bitwig-studio` | done |
+| REAPER | `cockos-reaper` | `reaper`, `fm.reaper.Reaper` | done |
+| OBS Studio | `com.obsproject.Studio` | `obs` | done |
+| HandBrake | `fr.handbrake.ghb` | `handbrake` | done |
+| Scribus | `net.scribus.Scribus` | `scribus` | done |
+| MyPaint | `org.mypaint.MyPaint` | `mypaint` | done |
+| Pinta | `com.github.PintaProject.Pinta` | `pinta` | done |
+| FreeCAD | `org.freecad.FreeCAD` | `freecad` | done |
+| LibreCAD | `org.librecad.librecad` | `librecad` | done |
+| OpenSCAD | `org.openscad.OpenSCAD` | `openscad` | done |
+| Natron | `fr.natron.Natron` | `natron` | done |
+| Synfig Studio | `org.synfig.SynfigStudio` | `synfig-studio` | done |
+| Figma (desktop client) | `io.github.Figma_Linux.figma_linux` | `figma-linux` | done |
+| Aseprite | `aseprite` | — | done |
+| Pixelorama | `com.orama_interactive.Pixelorama` | `pixelorama` | done |
+| Upscayl | `org.upscayl.Upscayl` | `upscayl` | done |
+| Penpot (desktop) | `com.penpot.Penpot` | `penpot` | done |
+| Spotify | `com.spotify.Client` | `spotify-client`, `spotify` | done |
 
 ## Business and office (52)
 
 | App | Icon key | Other keys | Status |
 |---|---|---|---|
-| LibreOffice | `org.libreoffice.LibreOffice` | `libreoffice-startcenter` | partial |
+| LibreOffice | `org.libreoffice.LibreOffice` | `libreoffice-startcenter` | done |
 | LibreOffice Writer | `libreoffice-writer` | — | done |
 | LibreOffice Calc | `libreoffice-calc` | — | done |
 | LibreOffice Impress | `libreoffice-impress` | — | done |
 | LibreOffice Draw | `libreoffice-draw` | — | done |
 | LibreOffice Base | `libreoffice-base` | — | done |
 | LibreOffice Math | `libreoffice-math` | — | done |
-| ONLYOFFICE | `org.onlyoffice.desktopeditors` | `onlyoffice-desktopeditors` | to draw |
-| WPS Office | `wps-office2019-kprometheus` | `wps-office` | to draw |
-| Microsoft Teams (teams-for-linux) | `com.github.IsmaelMartinez.teams_for_linux` | `teams-for-linux`, `teams` | to draw |
-| Slack | `com.slack.Slack` | `slack` | partial |
-| Zoom | `us.zoom.Zoom` | `Zoom`, `zoom` | partial |
-| Discord | `com.discordapp.Discord` | `discord` | partial |
-| Telegram | `org.telegram.desktop` | `telegram` | partial |
-| Signal | `org.signal.Signal` | `signal-desktop` | partial |
-| Element | `im.riot.Riot` | `element-desktop` | to draw |
-| Mattermost | `com.mattermost.Desktop` | `mattermost-desktop` | to draw |
-| Rocket.Chat | `chat.rocket.RocketChat` | `rocketchat-desktop` | to draw |
-| Skype | `com.skype.Client` | `skypeforlinux` | to draw |
-| Thunderbird | `org.mozilla.Thunderbird` | `thunderbird` | partial |
-| Evolution | `org.gnome.Evolution` | `evolution` | to draw |
-| Mailspring | `com.getmailspring.Mailspring` | `mailspring` | to draw |
-| Betterbird | `eu.betterbird.Betterbird` | `betterbird` | to draw |
-| Obsidian | `md.obsidian.Obsidian` | `obsidian` | partial |
-| Logseq | `com.logseq.Logseq` | `logseq` | to draw |
-| Joplin | `net.cozic.joplin_desktop` | `joplin` | to draw |
-| Anytype | `io.anytype.anytype` | `anytype` | to draw |
-| AppFlowy | `io.appflowy.AppFlowy` | `appflowy` | to draw |
-| Zettlr | `com.zettlr.Zettlr` | `zettlr` | to draw |
-| Xournal++ | `com.github.xournalpp.xournalpp` | `xournalpp` | to draw |
-| Bitwarden | `com.bitwarden.desktop` | `bitwarden` | partial |
-| KeePassXC | `org.keepassxc.KeePassXC` | `keepassxc` | partial |
-| 1Password | `1password` | `com.onepassword.OnePassword` | to draw |
-| Nextcloud | `com.nextcloud.desktopclient.nextcloud` | `nextcloud` | to draw |
-| Dropbox | `com.dropbox.Client` | `dropbox` | to draw |
-| Syncthing | `syncthing` | `me.kozec.syncthingtk` | to draw |
-| GnuCash | `org.gnucash.GnuCash` | `gnucash` | to draw |
-| HomeBank | `fr.free.Homebank` | `homebank` | to draw |
-| PDF Arranger | `com.github.jeromerobert.pdfarranger` | `pdfarranger` | to draw |
-| Master PDF Editor | `net.codeindustry.MasterPDFEditor` | `masterpdfeditor5` | to draw |
-| Calibre | `com.calibre_ebook.calibre` | `calibre-gui`, `calibre` | to draw |
-| Zotero | `org.zotero.Zotero` | `zotero` | to draw |
-| AnyDesk | `com.anydesk.Anydesk` | `anydesk` | partial |
-| TeamViewer | `com.teamviewer.TeamViewer` | `TeamViewer`, `teamviewer` | to draw |
-| RustDesk | `com.rustdesk.RustDesk` | `rustdesk` | to draw |
-| Microsoft Edge | `com.microsoft.Edge` | `microsoft-edge` | partial |
-| Brave | `com.brave.Browser` | `brave-browser` | partial |
-| Vivaldi | `com.vivaldi.Vivaldi` | `vivaldi` | to draw |
-| Opera | `com.opera.Opera` | `opera` | partial |
-| Chromium | `org.chromium.Chromium` | `chromium`, `chromium-browser` | partial |
-| Firefox | `org.mozilla.firefox` | `firefox` | partial |
-| Google Chrome | `com.google.Chrome` | `google-chrome` | partial |
+| ONLYOFFICE | `org.onlyoffice.desktopeditors` | `onlyoffice-desktopeditors` | done |
+| WPS Office | `wps-office2019-kprometheus` | `wps-office` | done |
+| Microsoft Teams (teams-for-linux) | `com.github.IsmaelMartinez.teams_for_linux` | `teams-for-linux`, `teams` | done |
+| Slack | `com.slack.Slack` | `slack` | done |
+| Zoom | `us.zoom.Zoom` | `Zoom`, `zoom` | done |
+| Discord | `com.discordapp.Discord` | `discord` | done |
+| Telegram | `org.telegram.desktop` | `telegram` | done |
+| Signal | `org.signal.Signal` | `signal-desktop` | done |
+| Element | `im.riot.Riot` | `element-desktop` | done |
+| Mattermost | `com.mattermost.Desktop` | `mattermost-desktop` | done |
+| Rocket.Chat | `chat.rocket.RocketChat` | `rocketchat-desktop` | done |
+| Skype | `com.skype.Client` | `skypeforlinux` | done |
+| Thunderbird | `org.mozilla.Thunderbird` | `thunderbird` | done |
+| Evolution | `org.gnome.Evolution` | `evolution` | done |
+| Mailspring | `com.getmailspring.Mailspring` | `mailspring` | done |
+| Betterbird | `eu.betterbird.Betterbird` | `betterbird` | done |
+| Obsidian | `md.obsidian.Obsidian` | `obsidian` | done |
+| Logseq | `com.logseq.Logseq` | `logseq` | done |
+| Joplin | `net.cozic.joplin_desktop` | `joplin` | done |
+| Anytype | `io.anytype.anytype` | `anytype` | done |
+| AppFlowy | `io.appflowy.AppFlowy` | `appflowy` | done |
+| Zettlr | `com.zettlr.Zettlr` | `zettlr` | done |
+| Xournal++ | `com.github.xournalpp.xournalpp` | `xournalpp` | done |
+| Bitwarden | `com.bitwarden.desktop` | `bitwarden` | done |
+| KeePassXC | `org.keepassxc.KeePassXC` | `keepassxc` | done |
+| 1Password | `1password` | `com.onepassword.OnePassword` | done |
+| Nextcloud | `com.nextcloud.desktopclient.nextcloud` | `nextcloud` | done |
+| Dropbox | `com.dropbox.Client` | `dropbox` | done |
+| Syncthing | `syncthing` | `me.kozec.syncthingtk` | done |
+| GnuCash | `org.gnucash.GnuCash` | `gnucash` | done |
+| HomeBank | `fr.free.Homebank` | `homebank` | done |
+| PDF Arranger | `com.github.jeromerobert.pdfarranger` | `pdfarranger` | done |
+| Master PDF Editor | `net.codeindustry.MasterPDFEditor` | `masterpdfeditor5` | done |
+| Calibre | `com.calibre_ebook.calibre` | `calibre-gui`, `calibre` | done |
+| Zotero | `org.zotero.Zotero` | `zotero` | done |
+| AnyDesk | `com.anydesk.Anydesk` | `anydesk` | done |
+| TeamViewer | `com.teamviewer.TeamViewer` | `TeamViewer`, `teamviewer` | done |
+| RustDesk | `com.rustdesk.RustDesk` | `rustdesk` | done |
+| Microsoft Edge | `com.microsoft.Edge` | `microsoft-edge` | done |
+| Brave | `com.brave.Browser` | `brave-browser` | done |
+| Vivaldi | `com.vivaldi.Vivaldi` | `vivaldi` | done |
+| Opera | `com.opera.Opera` | `opera` | done |
+| Chromium | `org.chromium.Chromium` | `chromium`, `chromium-browser` | done |
+| Firefox | `org.mozilla.firefox` | `firefox` | done |
+| Google Chrome | `com.google.Chrome` | `google-chrome` | done |
