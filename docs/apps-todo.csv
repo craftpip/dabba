@@ -1,7 +1,4 @@
 group,app,icon_key,save_as,description,source,main_colors,original_icon,desktop_file,also_used_by
-Other,Help Center,help-browser,Pixel2000/scalable/apps/help-browser.svg,Browse and search documentation,Local,#d0d0d0 #d03030 #d0f0f0 #b01030,/usr/share/icons/breeze/apps/48/help-browser.svg,~/.local/share/applications/org.kde.khelpcenter.desktop,
-Other,Saxon,saxon,Pixel2000/scalable/apps/saxon.svg,Saxon Music Player,System package,#101010 #d0d0d0,/usr/share/icons/hicolor/256x256@2/apps/saxon.png,/usr/share/applications/Saxon.desktop,
-Other,Welcome Center,start-here-kde-plasma,Pixel2000/scalable/apps/start-here-kde-plasma.svg,Learn more about KDE Plasma,System package,#303030,/usr/share/icons/breeze/places/16/start-here-kde-plasma.svg,/usr/share/applications/org.kde.plasma-welcome.desktop,
 Popular apps not installed here,Elisa,elisa,Pixel2000/scalable/apps/elisa.svg,KDE music player: orange-to-pink note on a round tile,Not installed,,,,
 Popular apps not installed here,KCalc,accessories-calculator,Pixel2000/scalable/apps/accessories-calculator.svg,"calculator: grey body, small display, button grid",Not installed,,,,
 Popular apps not installed here,Haruna,haruna,Pixel2000/scalable/apps/haruna.svg,KDE video player: purple-blue play triangle,Not installed,,,,
