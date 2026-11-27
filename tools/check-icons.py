@@ -152,6 +152,31 @@ def check_index_theme():
     return errors
 
 
+# Markup that breaks the flat pixel-art rules, wherever it appears in a drawing.
+FORBIDDEN = [
+    (re.compile(r"<defs\b"), "<defs> element"),
+    (re.compile(r"<use\b"), "<use> element"),
+    (re.compile(r"Gradient\b"), "gradient"),
+    (re.compile(r"url\(#"), "paint server reference"),
+    (re.compile(r"\b(?:fill-|stroke-)?opacity\s*[=:]"), "opacity"),
+    (re.compile(r"\bstroke\s*[=:]\s*[\"']?(?!none)[#\w]"), "stroke"),
+    (re.compile(r"<(?:filter|image|mask|clipPath)\b"), "filter, bitmap, mask or clip"),
+]
+
+
+def check_markup():
+    """Every drawing in the theme: flat fills only."""
+    errors = []
+    for path in sorted(THEME.rglob("*.svg")):
+        if path.is_symlink():
+            continue
+        text = path.read_text()
+        for pattern, what in FORBIDDEN:
+            if pattern.search(text):
+                errors.append(f"{path.relative_to(THEME)}: {what}")
+    return errors
+
+
 def main():
     paths = sorted(path for path in APPS.glob("*.svg") if path.name not in TRAY_EXCEPTIONS)
     links = []
@@ -164,6 +189,9 @@ def main():
     failures = 0
     for error in check_index_theme():
         print(f"index.theme: {error}", file=sys.stderr)
+        failures += 1
+    for error in check_markup():
+        print(error, file=sys.stderr)
         failures += 1
     for path in sorted(links):
         try:

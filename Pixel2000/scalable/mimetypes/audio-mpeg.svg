@@ -1,16 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>MP3 audio</title>
-  <defs>
-    <linearGradient id="paper" x2="0" y2="1">
-      <stop stop-color="#fff"/>
-      <stop offset=".70" stop-color="#f7f7f7"/>
-      <stop offset="1" stop-color="#d9d9d9"/>
-    </linearGradient>
-  </defs>
   <!-- Folded page shared by the theme's WAV and FLAC icons. -->
   <path fill="#111" d="M7 1h16v1h1v1h1v1h1v1h1v1h1v1h1v1h1v23H7z"/>
   <path fill="#858585" d="M7 1h16v1h1v1h1v1h1v1h1v1h1v1h1v2h-2V8h-1V7h-1V6h-1V5h-1V4h-1V3H8v27H7z"/>
-  <path fill="url(#paper)" d="M8 2h14v7h7v21H8z"/>
+  <!-- Paper in three flat stepped bands. -->
+  <path fill="#ffffff" d="M8 2h14v7h7v13H8z"/>
+  <path fill="#f7f7f7" d="M8 22h21v6H8z"/>
+  <path fill="#d9d9d9" d="M8 28h21v2H8z"/>
   <path fill="#616161" d="M22 2h1v1h1v1h1v1h1v1h1v1h1v1h1v1h-7z"/>
   <path fill="#efefef" d="M23 4h1v1h1v1h1v1h1v1h-4z"/>
   <path fill="#b4b4b4" d="M8 29h21v1H8z"/>
