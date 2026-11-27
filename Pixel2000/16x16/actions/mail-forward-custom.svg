@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>mail-forward-custom</title>
+  <path fill="#253244" d="M8 2h1v1H8zM7 3h1v1H7zM9 3h1v1H9zM7 4h1v1H7zM10 4h1v1H10zM7 5h1v1H7zM11 5h1v1H11zM2 6h6v1H2zM12 6h1v1H12zM1 7h1v1H1zM13 7h1v1H13zM1 8h1v1H1zM14 8h1v1H14zM1 9h1v1H1zM13 9h1v1H13zM2 10h6v1H2zM12 10h1v1H12zM7 11h1v1H7zM11 11h1v1H11zM7 12h1v1H7zM10 12h1v1H10zM7 13h1v1H7zM9 13h1v1H9zM8 14h1v1H8z"/>
+  <path fill="#428bb8" d="M8 3h1v1H8zM8 4h2v1H8zM8 5h3v1H8zM8 6h4v1H8zM2 7h4v1H2zM9 7h4v1H9zM2 8h12v1H2zM2 9h11v1H2zM8 10h4v1H8zM8 11h3v1H8zM8 12h2v1H8zM8 13h1v1H8z"/>
+  <path fill="#a5d2e8" d="M6 7h3v1H6z"/>
+  <path fill="#eed28a" d="M4 11h2v1H4zM4 12h1v1H4z"/>
+  <path fill="#b9804e" d="M5 12h2v1H5zM5 13h2v1H5z"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>format-text-strikethrough</title>
+  <path fill="#428bb8" d="M12 5h10v1H12zM12 6h10v1H12zM10 7h4v1H10zM10 8h4v1H10zM10 9h4v1H10zM10 10h4v1H10zM12 11h8v1H12zM12 12h8v1H12zM18 13h4v1H18zM18 14h4v1H18zM18 15h4v1H18z"/>
+  <path fill="#b9804e" d="M2 16h28v1H2zM2 17h28v1H2zM2 18h28v1H2z"/>
+</svg>

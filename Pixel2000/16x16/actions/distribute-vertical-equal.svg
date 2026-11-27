@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>distribute-vertical-equal</title>
+  <path fill="#253244" d="M7 4h5v1H7zM11 5h1v1H11zM11 6h1v1H11zM9 7h3v1H9zM8 10h4v1H8zM7 11h1v1H7zM11 11h1v1H11zM7 12h1v1H7zM11 12h1v1H11zM7 13h5v1H7z"/>
+  <path fill="#b9804e" d="M7 5h1v1H7zM7 6h1v1H7zM7 9h1v1H7zM7 10h1v1H7z"/>
+  <path fill="#faf2dc" d="M8 5h2v1H8zM8 11h2v1H8z"/>
+  <path fill="#385e88" d="M10 5h1v1H10zM8 6h3v1H8zM10 11h1v1H10zM8 12h3v1H8z"/>
+  <path fill="#51885c" d="M6 7h3v1H6zM6 8h3v1H6z"/>
+</svg>

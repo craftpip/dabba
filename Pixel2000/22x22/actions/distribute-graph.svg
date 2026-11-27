@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
+  <title>distribute-graph</title>
+  <path fill="#253244" d="M4 6h3v1H4zM14 6h3v1H14zM4 7h1v1H4zM6 7h1v1H6zM14 7h1v1H14zM16 7h1v1H16zM4 8h3v1H4zM14 8h3v1H14zM10 11h3v1H10zM10 12h1v1H10zM12 12h1v1H12zM10 13h3v1H10zM5 14h3v1H5zM14 14h3v1H14zM5 15h1v1H5zM7 15h1v1H7zM14 15h1v1H14zM16 15h1v1H16zM5 16h3v1H5zM14 16h3v1H14z"/>
+  <path fill="#a5d2e8" d="M5 7h1v1H5zM15 7h1v1H15zM6 15h1v1H6zM15 15h1v1H15z"/>
+  <path fill="#385e88" d="M5 9h1v1H5zM7 9h1v1H7zM13 9h1v1H13zM5 10h1v1H5zM8 10h2v1H8zM13 10h1v1H13zM6 11h1v1H6zM6 12h1v1H6zM6 13h1v1H6zM9 13h1v1H9zM8 14h1v1H8zM13 14h1v1H13z"/>
+  <path fill="#eed28a" d="M11 12h1v1H11z"/>
+</svg>

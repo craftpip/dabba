@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>edit-opacity</title>
+  <path fill="#253244" d="M7 2h2v1H7zM7 3h2v1H7zM7 4h2v1H7zM8 5h2v1H8zM5 6h1v1H5zM10 6h1v1H10zM5 7h1v1H5zM10 7h1v1H10zM4 8h1v1H4zM11 8h1v1H11zM3 9h1v1H3zM12 9h1v1H12zM2 10h1v1H2zM13 10h1v1H13zM4 11h1v1H4zM11 11h1v1H11zM5 12h1v1H5zM10 12h1v1H10zM7 13h2v1H7z"/>
+  <path fill="#faf2dc" d="M6 5h2v1H6zM6 6h2v1H6zM6 7h2v1H6z"/>
+  <path fill="#a5d2e8" d="M8 6h2v1H8zM8 7h2v1H8z"/>
+  <path fill="#428bb8" d="M5 8h6v1H5zM4 9h8v1H4zM3 10h10v1H3zM5 11h6v1H5zM6 12h4v1H6z"/>
+</svg>

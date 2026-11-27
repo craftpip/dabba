@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>distribute-vertical-top</title>
+  <path fill="#253244" d="M7 4h5v1H7zM7 5h1v1H7zM11 5h1v1H11zM7 6h1v1H7zM11 6h1v1H11zM7 7h5v1H7zM9 10h5v1H9zM9 11h1v1H9zM13 11h1v1H13zM9 12h1v1H9zM13 12h1v1H13zM9 13h5v1H9z"/>
+  <path fill="#b9804e" d="M5 5h1v1H5zM5 6h1v1H5zM5 9h1v1H5zM5 10h1v1H5z"/>
+  <path fill="#faf2dc" d="M8 5h2v1H8zM10 11h2v1H10z"/>
+  <path fill="#385e88" d="M10 5h1v1H10zM8 6h3v1H8zM12 11h1v1H12zM10 12h3v1H10z"/>
+  <path fill="#51885c" d="M4 7h3v1H4zM4 8h3v1H4z"/>
+</svg>

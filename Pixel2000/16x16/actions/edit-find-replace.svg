@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>edit-find-replace</title>
+  <path fill="#253244" d="M5 3h4v1H5zM4 4h1v1H4zM9 4h1v1H9zM3 5h1v1H3zM10 5h1v1H10zM3 6h1v1H3zM10 6h1v1H10zM3 7h1v1H3zM7 7h8v1H7zM3 8h1v1H3zM7 8h1v1H7zM13 8h2v1H13zM4 9h1v1H4zM7 9h1v1H7zM14 9h1v1H14zM5 10h3v1H5zM13 10h2v1H13zM7 11h1v1H7zM13 11h2v1H13zM7 12h1v1H7zM14 12h1v1H14zM7 13h2v1H7zM11 13h4v1H11zM7 14h8v1H7z"/>
+  <path fill="#a5d2e8" d="M5 4h4v1H5zM4 5h1v1H4zM7 5h3v1H7zM4 6h6v1H4zM4 7h3v1H4zM4 8h3v1H4zM5 9h2v1H5z"/>
+  <path fill="#faf2dc" d="M5 5h2v1H5zM11 8h2v1H11zM8 9h6v1H8zM11 10h2v1H11zM9 11h2v1H9zM8 12h6v1H8zM9 13h2v1H9z"/>
+  <path fill="#faf4e2" d="M8 8h3v1H8zM8 10h1v1H8zM8 11h1v1H8z"/>
+  <path fill="#51885c" d="M9 10h2v1H9zM11 11h2v1H11z"/>
+</svg>

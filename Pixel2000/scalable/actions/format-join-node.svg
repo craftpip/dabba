@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>format-join-node</title>
+  <path fill="#253244" d="M4 15h5v1H4zM15 15h5v1H15zM24 15h5v1H24zM4 16h1v1H4zM8 16h1v1H8zM15 16h1v1H15zM19 16h1v1H19zM24 16h1v1H24zM28 16h1v1H28zM4 17h1v1H4zM8 17h1v1H8zM15 17h1v1H15zM19 17h1v1H19zM24 17h1v1H24zM28 17h1v1H28zM4 18h1v1H4zM8 18h1v1H8zM15 18h1v1H15zM19 18h1v1H19zM24 18h1v1H24zM28 18h1v1H28zM4 19h5v1H4zM15 19h5v1H15zM24 19h5v1H24z"/>
+  <path fill="#a5d2e8" d="M5 16h3v1H5zM25 16h3v1H25zM5 17h3v1H5zM25 17h3v1H25zM5 18h3v1H5zM25 18h3v1H25z"/>
+  <path fill="#385e88" d="M9 16h6v1H9zM20 16h4v1H20zM9 17h6v1H9zM20 17h4v1H20zM9 18h6v1H9zM20 18h4v1H20z"/>
+  <path fill="#51885c" d="M16 16h3v1H16zM16 17h3v1H16zM16 18h3v1H16z"/>
+</svg>

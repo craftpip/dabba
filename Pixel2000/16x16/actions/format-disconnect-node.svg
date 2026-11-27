@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>format-disconnect-node</title>
+  <path fill="#faf2dc" d="M7 6h3v1H7zM7 8h3v1H7zM7 9h3v1H7z"/>
+  <path fill="#253244" d="M3 7h3v1H3zM10 7h2v1H10zM3 8h1v1H3zM5 8h1v1H5zM11 8h1v1H11zM3 9h3v1H3zM10 9h2v1H10z"/>
+  <path fill="#aa424a" d="M7 7h3v1H7zM8 11h2v1H8zM8 12h2v1H8z"/>
+  <path fill="#a5d2e8" d="M4 8h1v1H4zM10 8h1v1H10z"/>
+  <path fill="#385e88" d="M6 8h1v1H6zM6 9h1v1H6z"/>
+</svg>

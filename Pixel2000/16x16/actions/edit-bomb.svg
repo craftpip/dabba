@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>edit-bomb</title>
+  <path fill="#eed28a" d="M11 3h2v1H11zM11 4h2v1H11z"/>
+  <path fill="#b9804e" d="M10 4h1v1H10zM9 5h1v1H9z"/>
+  <path fill="#253244" d="M7 5h2v1H7zM6 6h1v1H6zM10 6h1v1H10zM5 7h1v1H5zM11 7h1v1H11zM4 8h1v1H4zM12 8h1v1H12zM4 9h1v1H4zM12 9h1v1H12zM4 10h1v1H4zM12 10h1v1H12zM5 11h1v1H5zM11 11h1v1H11zM6 12h1v1H6zM10 12h1v1H10zM7 13h3v1H7z"/>
+  <path fill="#43516a" d="M7 6h3v1H7zM6 7h1v1H6zM10 7h1v1H10zM5 8h2v1H5zM10 8h2v1H10zM5 9h7v1H5zM5 10h7v1H5zM6 11h5v1H6zM7 12h3v1H7z"/>
+  <path fill="#b0bdc3" d="M7 7h3v1H7zM7 8h3v1H7z"/>
+</svg>
