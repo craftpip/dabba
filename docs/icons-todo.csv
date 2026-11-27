@@ -1,40 +1,9 @@
 context,name,aliases,launchers,MIME,Dolphin,files on disk,Breeze path
-mimetypes,x-office-document,application-sxw; application-vnd.oasis.opendocument.text-master; application-vnd.sun.xml.writer.global; application-vnd.wordperfect; application-x-abiword; application-x-applix-word; application-x-kword; application-x-mswrite; libreoffice-master-document; libreoffice-oasis-master-document; libreoffice-oasis-text; libreoffice-text; odf,0,100,0,2006,/usr/share/icons/breeze/mimetypes/32/x-office-document.svg
-mimetypes,x-office-drawing,application-vnd.oasis.opendocument.drawing; application-vnd.stardivision.draw; application-x-kontour; application-x-tgif; image-svg+xml; image-x-svg+xml; image-x-xfig; libreoffice-drawing; libreoffice-oasis-drawing,0,5,0,1102,/usr/share/icons/breeze/mimetypes/32/x-office-drawing.svg
-mimetypes,application-vnd.sqlite3,application-x-kexiproject-sqlite; application-x-kexiproject-sqlite2; application-x-kexiproject-sqlite3; application-x-smb-server; application-x-sqlite2; application-x-sqlite3; libreoffice-database; libreoffice-oasis-database,0,5,0,2,/usr/share/icons/breeze/mimetypes/32/application-vnd.sqlite3.svg
-mimetypes,x-office-spreadsheet,application-vnd.stardivision.calc; application-x-applix-spreadsheet; application-x-gnumeric; application-x-quattropro; libreoffice-oasis-spreadsheet; libreoffice-spreadsheet,0,32,0,0,/usr/share/icons/breeze/mimetypes/32/x-office-spreadsheet.svg
-mimetypes,x-office-presentation,libreoffice-oasis-presentation; libreoffice-presentation,0,19,0,0,/usr/share/icons/breeze/mimetypes/32/x-office-presentation.svg
+actions,edit-copy,document-duplicate; edit-duplicate; msgid2msgstr; specific-setup,0,0,9,0,/usr/share/icons/breeze/actions/24/edit-copy.svg
 actions,configure-shortcuts,help-keybord-shortcuts; view-media-config,0,0,3,0,/usr/share/icons/breeze/actions/32/configure-shortcuts.svg
 actions,go-up,bqm-commit; collapse; draw-arrow-up; go-up-search; usermenu-up; window-maximize,0,0,3,0,/usr/share/icons/breeze/actions/32/go-up.svg
-mimetypes,application-mathml+xml,application-vnd.stardivision.math; application-x-kformula; libreoffice-formula; libreoffice-oasis-formula,0,3,0,0,/usr/share/icons/breeze/mimetypes/32/application-mathml+xml.svg
+actions,document-open-folder,,0,0,2,0,/usr/share/icons/breeze/actions/32/document-open-folder.svg
 categories,applications-other,,2,0,0,0,/usr/share/icons/breeze/categories/32/applications-other.svg
-mimetypes,audio-x-mpeg,audio-mp2; audio-mp3; audio-mp4; audio-x-mp2,0,2,0,0,/usr/share/icons/breeze/mimetypes/32/audio-x-mpeg.svg
-mimetypes,text-x-texinfo,text-x-readme,0,2,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-texinfo.svg
-mimetypes,application-epub+zip,audiobook,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/application-epub+zip.svg
-mimetypes,application-x-7z-compressed,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-7z-compressed.svg
-mimetypes,application-x-siag,libreoffice-oasis-spreadsheet-template; libreoffice-spreadsheet-template,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-siag.svg
-mimetypes,text-enriched,text-rdf,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-enriched.svg
-mimetypes,text-x-c++hdr,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-c++hdr.svg
-mimetypes,text-x-changelog,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-changelog.svg
-mimetypes,text-x-cmake,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-cmake.svg
-mimetypes,text-x-csharp,text-csharp,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-csharp.svg
-mimetypes,text-x-go,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-go.svg
-mimetypes,text-x-haskell,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-haskell.svg
-mimetypes,text-x-hex,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-hex.svg
-mimetypes,text-x-install,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-install.svg
-mimetypes,text-x-nim,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-nim.svg
-mimetypes,text-x-pascal,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-pascal.svg
-mimetypes,text-x-qml,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-qml.svg
-mimetypes,text-x-rpm-spec,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-rpm-spec.svg
-mimetypes,text-x-scala,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-scala.svg
-mimetypes,text-x-typst,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-typst.svg
-devices,video-display,,0,1,0,0,/usr/share/icons/breeze/devices/64/video-display.svg
-mimetypes,virtualbox-hdd,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/virtualbox-hdd.svg
-mimetypes,virtualbox-ova,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/virtualbox-ova.svg
-mimetypes,virtualbox-ovf,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/virtualbox-ovf.svg
-mimetypes,virtualbox-vbox,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/virtualbox-vbox.svg
-mimetypes,virtualbox-vbox-extpack,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/virtualbox-vbox-extpack.svg
-mimetypes,virtualbox-vmdk,,0,1,0,0,/usr/share/icons/breeze/mimetypes/32/virtualbox-vmdk.svg
 actions,accept_signal,,0,0,0,0,/usr/share/icons/breeze/actions/24/accept_signal.svg
 actions,acrobat,dvipdf; pdflatex; ps2pdf,0,0,0,0,/usr/share/icons/breeze/actions/32/acrobat.svg
 actions,action-rss_tag,gnumeric-object-label; label; label-amarok; lastfm-tag,0,0,0,0,/usr/share/icons/breeze/actions/24/action-rss_tag.svg
@@ -75,40 +44,7 @@ actions,amarok_cart_remove,,0,0,0,0,/usr/share/icons/breeze/actions/24/amarok_ca
 actions,amarok_cart_view,view-media-publisher,0,0,0,0,/usr/share/icons/breeze/actions/24/amarok_cart_view.svg
 actions,amarok_change_language,languages,0,0,0,0,/usr/share/icons/breeze/actions/24/amarok_change_language.svg
 actions,anchor,port,0,0,0,0,/usr/share/icons/breeze/actions/24/anchor.svg
-mimetypes,android-package-archive,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/android-package-archive.svg
 actions,antivignetting,,0,0,0,0,/usr/share/icons/breeze/actions/24/antivignetting.svg
-mimetypes,apple-vnd.apple.pkpasses,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/apple-vnd.apple.pkpasses.svg
-mimetypes,application-msonenote,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-msonenote.svg
-mimetypes,application-msoutlook,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-msoutlook.svg
-mimetypes,application-vnd.apple.pkpasses,,0,0,0,0,/usr/share/icons/breeze/mimetypes/64/application-vnd.apple.pkpasses.svg
-mimetypes,application-vnd.ms-excel.addin.macroenabled.12,application-vnd.ms-excel.sheet.binary.macroenabled.12; application-vnd.ms-excel.sheet.macroenabled.12; application-wps-office.xls; application-wps-office.xlsx,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-vnd.ms-excel.addin.macroenabled.12.svg
-mimetypes,application-vnd.ms-excel.template.macroenabled.12,application-wps-office.xlt; application-wps-office.xltx,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-vnd.ms-excel.template.macroenabled.12.svg
-mimetypes,application-vnd.ms-infopath,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-vnd.ms-infopath.svg
-mimetypes,application-vnd.ms-powerpoint.addin.macroenabled.12,application-vnd.ms-powerpoint.presentation.macroenabled.12; application-vnd.ms-powerpoint.slide.macroenabled.12; application-vnd.ms-powerpoint.slideshow.macroenabled.12; application-wps-office.ppt; application-wps-office.pptx,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-vnd.ms-powerpoint.addin.macroenabled.12.svg
-mimetypes,application-vnd.ms-powerpoint.template.macroenabled.12,application-wps-office.pot; application-wps-office.potx,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-vnd.ms-powerpoint.template.macroenabled.12.svg
-mimetypes,application-vnd.ms-word.document.macroenabled.12,application-wps-office.doc; application-wps-office.docx,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-vnd.ms-word.document.macroenabled.12.svg
-mimetypes,application-vnd.ms-word.template.macroenabled.12,application-wps-office.dot; application-wps-office.dotx,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-vnd.ms-word.template.macroenabled.12.svg
-mimetypes,application-vnd.nokia.xml.qt.resource,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-vnd.nokia.xml.qt.resource.svg
-mimetypes,application-vnd.oasis.opendocument.web-template,libreoffice-oasis-web-template,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-vnd.oasis.opendocument.web-template.svg
-mimetypes,application-vnd.scribus,vnd.ms-publisher,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-vnd.scribus.svg
-mimetypes,application-x-ar,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-ar.svg
-mimetypes,application-x-audacity-project,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-audacity-project.svg
-mimetypes,application-x-bzip,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-bzip.svg
-mimetypes,application-x-bzip-compressed-tar,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-bzip-compressed-tar.svg
-mimetypes,application-x-chm,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-chm.svg
-mimetypes,application-x-java-archive,application-x-jar,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-java-archive.svg
-mimetypes,application-x-kdenlive,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-kdenlive.svg
-mimetypes,application-x-kdenlivetitle,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-kdenlivetitle.svg
-mimetypes,application-x-kmymoney,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-kmymoney.svg
-mimetypes,application-x-kplato,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-kplato.svg
-mimetypes,application-x-labplot2,,0,0,0,0,/usr/share/icons/breeze/mimetypes/64/application-x-labplot2.svg
-mimetypes,application-x-marble,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-marble.svg
-mimetypes,application-x-ms-dos-executable,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-ms-dos-executable.svg
-mimetypes,application-x-root,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-root.svg
-mimetypes,application-x-skg,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-skg.svg
-mimetypes,application-x-skgc,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-skgc.svg
-mimetypes,application-x-wmf,application-x-sif; image-x-emf; image-x-wmf,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-x-wmf.svg
-mimetypes,application-xmind,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/application-xmind.svg
 categories,applications-accessories,,0,0,0,0,/usr/share/icons/breeze/categories/32/applications-accessories.svg
 categories,applications-all,,0,0,0,0,/usr/share/icons/breeze/categories/32/applications-all.svg
 categories,applications-education,,0,0,0,0,/usr/share/icons/breeze/categories/32/applications-education.svg
@@ -124,12 +60,6 @@ actions,archive-remove,,0,0,0,0,/usr/share/icons/breeze/actions/32/archive-remov
 actions,artifact,,0,0,0,0,/usr/share/icons/breeze/actions/24/artifact.svg
 actions,association,,0,0,0,0,/usr/share/icons/breeze/actions/24/association.svg
 actions,atmosphere,,0,0,0,0,/usr/share/icons/breeze/actions/24/atmosphere.svg
-devices,audio-card,,0,0,0,0,/usr/share/icons/breeze/devices/64/audio-card.svg
-devices,audio-headphones,,0,0,0,0,/usr/share/icons/breeze/devices/64/audio-headphones.svg
-devices,audio-headset,,0,0,0,0,/usr/share/icons/breeze/devices/64/audio-headset.svg
-devices,audio-radio,radio,0,0,0,0,/usr/share/icons/breeze/devices/24/audio-radio.svg
-devices,audio-speakers,,0,0,0,0,/usr/share/icons/breeze/devices/64/audio-speakers.svg
-devices,auth-sim,,0,0,0,0,/usr/share/icons/breeze/devices/64/auth-sim.svg
 actions,auto-transition,,0,0,0,0,/usr/share/icons/breeze/actions/24/auto-transition.svg
 actions,auto-type,,0,0,0,0,/usr/share/icons/breeze/actions/24/auto-type.svg
 actions,autocorrection,,0,0,0,0,/usr/share/icons/breeze/actions/32/autocorrection.svg
@@ -153,8 +83,6 @@ actions,bwtonal,,0,0,0,0,/usr/share/icons/breeze/actions/24/bwtonal.svg
 actions,call-start,,0,0,0,0,/usr/share/icons/breeze/actions/32/call-start.svg
 actions,call-stop,,0,0,0,0,/usr/share/icons/breeze/actions/32/call-stop.svg
 actions,call-voicemail,,0,0,0,0,/usr/share/icons/breeze/actions/24/call-voicemail.svg
-devices,camera-video,,0,0,0,0,/usr/share/icons/breeze/devices/64/camera-video.svg
-devices,camera-web,,0,0,0,0,/usr/share/icons/breeze/devices/64/camera-web.svg
 actions,category,,0,0,0,0,/usr/share/icons/breeze/actions/24/category.svg
 actions,category2parent,,0,0,0,0,/usr/share/icons/breeze/actions/24/category2parent.svg
 actions,channelmixer,,0,0,0,0,/usr/share/icons/breeze/actions/24/channelmixer.svg
@@ -194,19 +122,16 @@ actions,composite-track-off,,0,0,0,0,/usr/share/icons/breeze/actions/24/composit
 actions,composite-track-on,,0,0,0,0,/usr/share/icons/breeze/actions/24/composite-track-on.svg
 actions,composite-track-preview,,0,0,0,0,/usr/share/icons/breeze/actions/24/composite-track-preview.svg
 actions,composition,,0,0,0,0,/usr/share/icons/breeze/actions/24/composition.svg
-devices,computer,monitor,0,0,0,0,/usr/share/icons/breeze/devices/64/computer.svg
-devices,computer-laptop,,0,0,0,0,/usr/share/icons/breeze/devices/64/computer-laptop.svg
 actions,contrast,,0,0,0,0,/usr/share/icons/breeze/actions/24/contrast.svg
 actions,coordinate,,0,0,0,0,/usr/share/icons/breeze/actions/24/coordinate.svg
 actions,copy-coordinates,,0,0,0,0,/usr/share/icons/breeze/actions/24/copy-coordinates.svg
-devices,cpu,,0,0,0,0,/usr/share/icons/breeze/devices/64/cpu.svg
 actions,crosshairs,,0,0,0,0,/usr/share/icons/breeze/actions/24/crosshairs.svg
-devices,cups,cupsprinter,0,0,0,0,/usr/share/icons/breeze/devices/64/cups.svg
 actions,cursor-cross,,0,0,0,0,/usr/share/icons/breeze/actions/32/cursor-cross.svg
 actions,curve-connector,,0,0,0,0,/usr/share/icons/breeze/actions/24/curve-connector.svg
 actions,dashboard-show,,0,0,0,0,/usr/share/icons/breeze/actions/24/dashboard-show.svg
 actions,database-change-key,,0,0,0,0,/usr/share/icons/breeze/actions/24/database-change-key.svg
 actions,database-index,,0,0,0,0,/usr/share/icons/breeze/actions/24/database-index.svg
+actions,dblatex,,0,0,0,0,/usr/share/icons/breeze/actions/24/dblatex.svg
 actions,debug-execute-from-cursor,,0,0,0,0,/usr/share/icons/breeze/actions/24/debug-execute-from-cursor.svg
 actions,debug-execute-to-cursor,,0,0,0,0,/usr/share/icons/breeze/actions/24/debug-execute-to-cursor.svg
 actions,debug-run,,0,0,0,0,/usr/share/icons/breeze/actions/24/debug-run.svg
@@ -222,12 +147,11 @@ actions,deletecell,delete_table,0,0,0,0,/usr/share/icons/breeze/actions/16/delet
 actions,dependency,,0,0,0,0,/usr/share/icons/breeze/actions/24/dependency.svg
 actions,depth16to8,,0,0,0,0,/usr/share/icons/breeze/actions/24/depth16to8.svg
 actions,depth8to16,,0,0,0,0,/usr/share/icons/breeze/actions/24/depth8to16.svg
-places,desktop,,0,0,0,0,/usr/share/icons/breeze/places/48/desktop.svg
 actions,dfrac,smallfrac,0,0,0,0,/usr/share/icons/breeze/actions/24/dfrac.svg
 actions,dialog-input-devices,,0,0,0,0,/usr/share/icons/breeze/actions/24/dialog-input-devices.svg
 actions,dialog-layers,,0,0,0,0,/usr/share/icons/breeze/actions/16/dialog-layers.svg
 actions,dialog-messages,callout-shape; edit-comment; filename-comment-amarok; gnumeric-comment-add; imagecomment; kmouth-phrase; message-new; output_win; pdf-annotations; preferences-indicator-amarok; tool_review; view-conversation-balloon; viewlog,0,0,0,0,/usr/share/icons/breeze/actions/32/dialog-messages.svg
-actions,dialog-ok-apply,answer; answer-correct; checkbox; checkmark; dialog-ok; games-endturn; gtk-apply; gtk-ok; gtk-yes; kt-check-data,0,0,0,0,/usr/share/icons/breeze/actions/32/dialog-ok-apply.svg
+actions,dialog-ok-apply,answer; answer-correct; checkbox; dialog-ok; games-endturn; gtk-apply; gtk-ok; gtk-yes; kt-check-data,0,0,0,0,/usr/share/icons/breeze/actions/32/dialog-ok-apply.svg
 actions,dialog-rows-and-columns,,0,0,0,0,/usr/share/icons/breeze/actions/16/dialog-rows-and-columns.svg
 actions,dialog-tile-clones,,0,0,0,0,/usr/share/icons/breeze/actions/16/dialog-tile-clones.svg
 actions,dialog-xml-editor,,0,0,0,0,/usr/share/icons/breeze/actions/24/dialog-xml-editor.svg
@@ -273,6 +197,7 @@ actions,document-print,document-print-frame; dvips; pdftex; wizard_pstools,0,0,0
 actions,document-print-direct,,0,0,0,0,/usr/share/icons/breeze/actions/32/document-print-direct.svg
 actions,document-replace,,0,0,0,0,/usr/share/icons/breeze/actions/32/document-replace.svg
 actions,document-revert,kt-restore-defaults,0,0,0,0,/usr/share/icons/breeze/actions/32/document-revert.svg
+actions,document-save,gtk-floppy; modified,0,0,0,0,/usr/share/icons/breeze/actions/32/document-save.svg
 actions,document-save-all,geany-save-all,0,0,0,0,/usr/share/icons/breeze/actions/32/document-save-all.svg
 actions,document-save-as,,0,0,0,0,/usr/share/icons/breeze/actions/32/document-save-as.svg
 actions,document-save-as-template,,0,0,0,0,/usr/share/icons/breeze/actions/24/document-save-as-template.svg
@@ -322,12 +247,6 @@ actions,draw-triangle2,,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-triangle
 actions,draw-triangle3,,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-triangle3.svg
 actions,draw-triangle4,,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-triangle4.svg
 actions,draw-watercolor,,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-watercolor.svg
-devices,drive,,0,0,0,0,/usr/share/icons/breeze/devices/24/drive.svg
-devices,drive-harddisk-encrypted,,0,0,0,0,/usr/share/icons/breeze/devices/64/drive-harddisk-encrypted.svg
-devices,drive-multidisk,,0,0,0,0,/usr/share/icons/breeze/devices/64/drive-multidisk.svg
-devices,drive-multipartition,,0,0,0,0,/usr/share/icons/breeze/devices/64/drive-multipartition.svg
-devices,drive-partition,,0,0,0,0,/usr/share/icons/breeze/devices/64/drive-partition.svg
-devices,drive-removable-media,drive-removable-media-usb; drive-removable-media-usb-pendrive,0,0,0,0,/usr/share/icons/breeze/devices/64/drive-removable-media.svg
 actions,earthquake,,0,0,0,0,/usr/share/icons/breeze/actions/24/earthquake.svg
 actions,edit-bomb,,0,0,0,0,/usr/share/icons/breeze/actions/24/edit-bomb.svg
 actions,edit-clear,document-cleanup; edit-clear-list; edit-clear-locationbar-rtl; gtk-clear,0,0,0,0,/usr/share/icons/breeze/actions/24/edit-clear.svg
@@ -363,20 +282,6 @@ actions,edit-table-insert-row-above,gnumeric-row-add; insert-table-row,0,0,0,0,/
 actions,edit-table-insert-row-below,,0,0,0,0,/usr/share/icons/breeze/actions/24/edit-table-insert-row-below.svg
 actions,edit-table-insert-row-under,,0,0,0,0,/usr/share/icons/breeze/actions/24/edit-table-insert-row-under.svg
 actions,edit-text-frame-update,,0,0,0,0,/usr/share/icons/breeze/actions/24/edit-text-frame-update.svg
-emblems,emblem-added,package-install; unrequired,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-added.svg
-emblems,emblem-checked,emblem-success; installed; package-installed-updated,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-checked.svg
-emblems,emblem-encrypted-locked,,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-encrypted-locked.svg
-emblems,emblem-error,package-broken,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-error.svg
-emblems,emblem-information,,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-information.svg
-emblems,emblem-locked,package-installed-locked,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-locked.svg
-emblems,emblem-mounted,,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-mounted.svg
-emblems,emblem-pause,,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-pause.svg
-emblems,emblem-question,,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-question.svg
-emblems,emblem-remove,,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-remove.svg
-emblems,emblem-shared,,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-shared.svg
-emblems,emblem-unavailable,,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-unavailable.svg
-emblems,emblem-unlocked,emblem-encrypted-unlocked,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-unlocked.svg
-emblems,emblem-unmounted,,0,0,0,0,/usr/share/icons/breeze/emblems/24/emblem-unmounted.svg
 actions,embosstool,,0,0,0,0,/usr/share/icons/breeze/actions/24/embosstool.svg
 actions,entity,,0,0,0,0,/usr/share/icons/breeze/actions/24/entity.svg
 actions,entrance_animations,,0,0,0,0,/usr/share/icons/breeze/actions/24/entrance_animations.svg
@@ -438,56 +343,9 @@ actions,flash,,0,0,0,0,/usr/share/icons/breeze/actions/32/flash.svg
 actions,flashlight-off,,0,0,0,0,/usr/share/icons/breeze/actions/32/flashlight-off.svg
 actions,flashlight-on,,0,0,0,0,/usr/share/icons/breeze/actions/32/flashlight-on.svg
 actions,flower-shape,,0,0,0,0,/usr/share/icons/breeze/actions/24/flower-shape.svg
-places,folder-activities,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-activities.svg
-places,folder-android,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-android.svg
-places,folder-appimage,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-appimage.svg
-places,folder-blender,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-blender.svg
-places,folder-book,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-book.svg
-places,folder-build,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-build.svg
-places,folder-calculate,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-calculate.svg
-places,folder-chart,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-chart.svg
-places,folder-comic,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-comic.svg
-places,folder-crash,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-crash.svg
-places,folder-database,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-database.svg
-places,folder-deb,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-deb.svg
-places,folder-decrypted,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-decrypted.svg
-places,folder-design,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-design.svg
-places,folder-desktop,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-desktop.svg
-places,folder-docker,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-docker.svg
-places,folder-drawing,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-drawing.svg
 actions,folder-edit-sign-decrypted,,0,0,0,0,/usr/share/icons/breeze/actions/24/folder-edit-sign-decrypted.svg
 actions,folder-edit-sign-encrypt,,0,0,0,0,/usr/share/icons/breeze/actions/32/folder-edit-sign-encrypt.svg
-places,folder-encrypted,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-encrypted.svg
-places,folder-extension,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-extension.svg
-places,folder-favorites,favorites,0,0,0,0,/usr/share/icons/breeze/places/48/folder-favorites.svg
-places,folder-flatpak,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-flatpak.svg
-places,folder-gdrive,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-gdrive.svg
-places,folder-git,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-git.svg
-places,folder-godot,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-godot.svg
-places,folder-html,folder_html,0,0,0,0,/usr/share/icons/breeze/places/48/folder-html.svg
-places,folder-image,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-image.svg
-places,folder-image-people,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-image-people.svg
-places,folder-java,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-java.svg
-places,folder-language,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-language.svg
-places,folder-library,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-library.svg
-places,folder-locked,certificate-server,0,0,0,0,/usr/share/icons/breeze/places/48/folder-locked.svg
-places,folder-log,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-log.svg
-places,folder-mac,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-mac.svg
-places,folder-notes,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-notes.svg
-places,folder-paint,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-paint.svg
-places,folder-podcast,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-podcast.svg
-places,folder-presentation,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-presentation.svg
-places,folder-root,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-root.svg
-places,folder-rpm,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-rpm.svg
-places,folder-script,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-script.svg
-places,folder-sign,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-sign.svg
-places,folder-snap,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-snap.svg
 actions,folder-sync,dirsync,0,0,0,0,/usr/share/icons/breeze/actions/32/folder-sync.svg
-places,folder-table,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-table.svg
-places,folder-trash,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-trash.svg
-places,folder-txt,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-txt.svg
-places,folder-unlocked,,0,0,0,0,/usr/share/icons/breeze/places/48/folder-unlocked.svg
-places,folder-windows,,0,0,0,0,/usr/share/icons/breeze/places/32/folder-windows.svg
 actions,font-disable,,0,0,0,0,/usr/share/icons/breeze/actions/24/font-disable.svg
 actions,font-enable,,0,0,0,0,/usr/share/icons/breeze/actions/24/font-enable.svg
 actions,food,,0,0,0,0,/usr/share/icons/breeze/actions/24/food.svg
@@ -671,26 +529,18 @@ actions,im-msn,,0,0,0,0,/usr/share/icons/breeze/actions/24/im-msn.svg
 actions,im-qq,,0,0,0,0,/usr/share/icons/breeze/actions/24/im-qq.svg
 actions,im-skype,,0,0,0,0,/usr/share/icons/breeze/actions/24/im-skype.svg
 actions,im-twitter,,0,0,0,0,/usr/share/icons/breeze/actions/24/im-twitter.svg
-actions,im-user,actor; amarok_artist; filename-artist-amarok; gearhead-shape; lastfm-personal; math9; presence_unknown; social; umbrello_diagram_usecase; user; user-identity; view-media-artist; view-process-own; x-clementine-artist,0,0,0,0,/usr/share/icons/breeze/actions/24/im-user.svg
+actions,im-user,actor; amarok_artist; filename-artist-amarok; gearhead-shape; lastfm-personal; math9; presence_unknown; social; umbrello_diagram_usecase; user; view-media-artist; view-process-own; x-clementine-artist,0,0,0,0,/usr/share/icons/breeze/actions/24/im-user.svg
 actions,im-user-away,presence_away,0,0,0,0,/usr/share/icons/breeze/actions/24/im-user-away.svg
 actions,im-user-busy,,0,0,0,0,/usr/share/icons/breeze/actions/24/im-user-busy.svg
 actions,im-user-offline,presence_offline,0,0,0,0,/usr/share/icons/breeze/actions/24/im-user-offline.svg
 actions,im-user-online,presence_online,0,0,0,0,/usr/share/icons/breeze/actions/24/im-user-online.svg
 actions,im-yahoo,,0,0,0,0,/usr/share/icons/breeze/actions/24/im-yahoo.svg
 actions,im-youtube,,0,0,0,0,/usr/share/icons/breeze/actions/24/im-youtube.svg
-mimetypes,image-vnd.dgn,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/image-vnd.dgn.svg
-mimetypes,image-x-psd,image-x-psdimage-x-psd,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/image-x-psd.svg
-mimetypes,image-x-vnd.trolltech.qpicture,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/image-x-vnd.trolltech.qpicture.svg
-devices,input-dialpad,,0,0,0,0,/usr/share/icons/breeze/devices/24/input-dialpad.svg
-devices,input-gaming,input-gamepad,0,0,0,0,/usr/share/icons/breeze/devices/64/input-gaming.svg
 actions,input-keyboard-virtual-hide,,0,0,0,0,/usr/share/icons/breeze/actions/24/input-keyboard-virtual-hide.svg
 actions,input-keyboard-virtual-show,,0,0,0,0,/usr/share/icons/breeze/actions/24/input-keyboard-virtual-show.svg
 actions,input-mouse-click-left,,0,0,0,0,/usr/share/icons/breeze/actions/24/input-mouse-click-left.svg
 actions,input-mouse-click-middle,,0,0,0,0,/usr/share/icons/breeze/actions/24/input-mouse-click-middle.svg
 actions,input-mouse-click-right,,0,0,0,0,/usr/share/icons/breeze/actions/24/input-mouse-click-right.svg
-devices,input-touchpad,,0,0,0,0,/usr/share/icons/breeze/devices/64/input-touchpad.svg
-devices,input-touchscreen,,0,0,0,0,/usr/share/icons/breeze/devices/64/input-touchscreen.svg
-devices,input-tvremote,,0,0,0,0,/usr/share/icons/breeze/devices/64/input-tvremote.svg
 actions,insert-button,,0,0,0,0,/usr/share/icons/breeze/actions/24/insert-button.svg
 actions,insert-endnote,,0,0,0,0,/usr/share/icons/breeze/actions/24/insert-endnote.svg
 actions,insert-footnote,,0,0,0,0,/usr/share/icons/breeze/actions/24/insert-footnote.svg
@@ -734,11 +584,6 @@ actions,kdenlive-slip,,0,0,0,0,/usr/share/icons/breeze/actions/24/kdenlive-slip.
 actions,kdenlive-split-audio,,0,0,0,0,/usr/share/icons/breeze/actions/24/kdenlive-split-audio.svg
 actions,kdenlive-track_has_effect,exit_animations,0,0,0,0,/usr/share/icons/breeze/actions/24/kdenlive-track_has_effect.svg
 actions,key-enter,,0,0,0,0,/usr/share/icons/breeze/actions/24/key-enter.svg
-devices,keyboard-caps-disabled,,0,0,0,0,/usr/share/icons/breeze/devices/24/keyboard-caps-disabled.svg
-devices,keyboard-caps-enabled,,0,0,0,0,/usr/share/icons/breeze/devices/24/keyboard-caps-enabled.svg
-devices,keyboard-caps-locked,,0,0,0,0,/usr/share/icons/breeze/devices/24/keyboard-caps-locked.svg
-devices,keyboard-enter,,0,0,0,0,/usr/share/icons/breeze/devices/24/keyboard-enter.svg
-devices,keyboard-spacebar,,0,0,0,0,/usr/share/icons/breeze/devices/24/keyboard-spacebar.svg
 actions,keyframe,,0,0,0,0,/usr/share/icons/breeze/actions/24/keyframe.svg
 actions,keyframe-add,,0,0,0,0,/usr/share/icons/breeze/actions/24/keyframe-add.svg
 actions,keyframe-disable,,0,0,0,0,/usr/share/icons/breeze/actions/24/keyframe-disable.svg
@@ -840,9 +685,6 @@ actions,layer-visible-off,object-hidden,0,0,0,0,/usr/share/icons/breeze/actions/
 actions,layer-visible-on,object-visible,0,0,0,0,/usr/share/icons/breeze/actions/24/layer-visible-on.svg
 actions,lensautofix,,0,0,0,0,/usr/share/icons/breeze/actions/24/lensautofix.svg
 actions,lensdistortion,,0,0,0,0,/usr/share/icons/breeze/actions/24/lensdistortion.svg
-places,library-music,,0,0,0,0,/usr/share/icons/breeze/places/48/library-music.svg
-mimetypes,libreoffice-oasis-presentation-template,libreoffice-presentation-template,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/libreoffice-oasis-presentation-template.svg
-mimetypes,libreoffice-oasis-text-template,libreoffice-text-template,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/libreoffice-oasis-text-template.svg
 actions,license,,0,0,0,0,/usr/share/icons/breeze/actions/24/license.svg
 actions,linear,,0,0,0,0,/usr/share/icons/breeze/actions/24/linear.svg
 actions,lines-connector,,0,0,0,0,/usr/share/icons/breeze/actions/24/lines-connector.svg
@@ -858,8 +700,6 @@ actions,mail-deleted,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-deleted.sv
 actions,mail-encrypted-full,mail-encrypted,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-encrypted-full.svg
 actions,mail-encrypted-part,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-encrypted-part.svg
 actions,mail-flag,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-flag.svg
-places,mail-folder-inbox,,0,0,0,0,/usr/share/icons/breeze/places/24/mail-folder-inbox.svg
-places,mail-folder-outbox,,0,0,0,0,/usr/share/icons/breeze/places/24/mail-folder-outbox.svg
 actions,mail-forward,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-forward.svg
 actions,mail-forward-custom,,0,0,0,0,/usr/share/icons/breeze/actions/16/mail-forward-custom.svg
 actions,mail-forwarded,umbr-coll-message-synchronous; umbr-message-synchronous,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-forwarded.svg
@@ -873,7 +713,6 @@ actions,mail-mark-task,mail-task,0,0,0,0,/usr/share/icons/breeze/actions/24/mail
 actions,mail-mark-unread,gnumeric-link-email; mail-unread; postalcode; view-pim-mail,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-mark-unread.svg
 actions,mail-mark-unread-new,mail-unread-new,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-mark-unread-new.svg
 actions,mail-meeting-request-reply,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-meeting-request-reply.svg
-places,mail-message,,0,0,0,0,/usr/share/icons/breeze/places/24/mail-message.svg
 actions,mail-message-new,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-message-new.svg
 actions,mail-message-new-list,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-message-new-list.svg
 actions,mail-queue,mail-queued,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-queue.svg
@@ -885,7 +724,7 @@ actions,mail-reply-custom,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-reply
 actions,mail-reply-custom-all,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-reply-custom-all.svg
 actions,mail-reply-list,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-reply-list.svg
 actions,mail-reply-sender,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-reply-sender.svg
-actions,mail-send,mail-folder-sent; mail-sent,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-send.svg
+actions,mail-send,mail-sent,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-send.svg
 actions,mail-signature-unknown,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-signature-unknown.svg
 actions,mail-signed-full,mail-signed; mail-signed-fully,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-signed-full.svg
 actions,mail-signed-part,,0,0,0,0,/usr/share/icons/breeze/actions/32/mail-signed-part.svg
@@ -901,15 +740,7 @@ actions,media-album-track,,0,0,0,0,/usr/share/icons/breeze/actions/24/media-albu
 actions,media-default-album,,0,0,0,0,/usr/share/icons/breeze/actions/64/media-default-album.svg
 actions,media-default-track,,0,0,0,0,/usr/share/icons/breeze/actions/64/media-default-track.svg
 actions,media-eject,,0,0,0,0,/usr/share/icons/breeze/actions/32/media-eject.svg
-devices,media-flash-memory-stick,,0,0,0,0,/usr/share/icons/breeze/devices/64/media-flash-memory-stick.svg
-devices,media-flash-sd-mmc,media-flash; media-flash-smart-media,0,0,0,0,/usr/share/icons/breeze/devices/64/media-flash-sd-mmc.svg
 actions,media-mount,,0,0,0,0,/usr/share/icons/breeze/actions/24/media-mount.svg
-devices,media-optical-blu-ray,,0,0,0,0,/usr/share/icons/breeze/devices/64/media-optical-blu-ray.svg
-devices,media-optical-data,,0,0,0,0,/usr/share/icons/breeze/devices/64/media-optical-data.svg
-devices,media-optical-dvd,,0,0,0,0,/usr/share/icons/breeze/devices/64/media-optical-dvd.svg
-devices,media-optical-mixed-cd,,0,0,0,0,/usr/share/icons/breeze/devices/24/media-optical-mixed-cd.svg
-devices,media-optical-recordable,,0,0,0,0,/usr/share/icons/breeze/devices/64/media-optical-recordable.svg
-devices,media-optical-video,,0,0,0,0,/usr/share/icons/breeze/devices/64/media-optical-video.svg
 actions,media-playlist-append,,0,0,0,0,/usr/share/icons/breeze/actions/24/media-playlist-append.svg
 actions,media-playlist-append-next,,0,0,0,0,/usr/share/icons/breeze/actions/24/media-playlist-append-next.svg
 actions,media-playlist-normal,media-playlist-no-shuffle,0,0,0,0,/usr/share/icons/breeze/actions/32/media-playlist-normal.svg
@@ -929,11 +760,8 @@ actions,media-skip-backward,initial_state,0,0,0,0,/usr/share/icons/breeze/action
 actions,media-skip-forward,end_state,0,0,0,0,/usr/share/icons/breeze/actions/32/media-skip-forward.svg
 actions,media-track-queue-amarok,,0,0,0,0,/usr/share/icons/breeze/actions/24/media-track-queue-amarok.svg
 actions,media-track-show-active,media-show-active-track-amarok; music-amarok,0,0,0,0,/usr/share/icons/breeze/actions/24/media-track-show-active.svg
-devices,media-write-cd,,0,0,0,0,/usr/share/icons/breeze/devices/64/media-write-cd.svg
-devices,media-write-dvd,,0,0,0,0,/usr/share/icons/breeze/devices/64/media-write-dvd.svg
 actions,meeting-participant-no-response,,0,0,0,0,/usr/share/icons/breeze/actions/24/meeting-participant-no-response.svg
 actions,meeting-participant-request-response,,0,0,0,0,/usr/share/icons/breeze/actions/24/meeting-participant-request-response.svg
-devices,memory,,0,0,0,0,/usr/share/icons/breeze/devices/64/memory.svg
 actions,menu_new_sep,gnumeric-object-line,0,0,0,0,/usr/share/icons/breeze/actions/24/menu_new_sep.svg
 actions,merge,,0,0,0,0,/usr/share/icons/breeze/actions/24/merge.svg
 actions,mergecell,,0,0,0,0,/usr/share/icons/breeze/actions/16/mergecell.svg
@@ -953,19 +781,10 @@ actions,mode3,,0,0,0,0,/usr/share/icons/breeze/actions/24/mode3.svg
 actions,mode4,,0,0,0,0,/usr/share/icons/breeze/actions/24/mode4.svg
 actions,mode5,,0,0,0,0,/usr/share/icons/breeze/actions/24/mode5.svg
 actions,motion_path_animations,,0,0,0,0,/usr/share/icons/breeze/actions/24/motion_path_animations.svg
-devices,multimedia-player,,0,0,0,0,/usr/share/icons/breeze/devices/64/multimedia-player.svg
-devices,multimedia-player-ipod-mini-blue,,0,0,0,0,/usr/share/icons/breeze/devices/24/multimedia-player-ipod-mini-blue.svg
 actions,multiple,,0,0,0,0,/usr/share/icons/breeze/actions/32/multiple.svg
 actions,music-note-16th,lilypond,0,0,0,0,/usr/share/icons/breeze/actions/24/music-note-16th.svg
-devices,network-bluetooth,,0,0,0,0,/usr/share/icons/breeze/devices/24/network-bluetooth.svg
-devices,network-card,,0,0,0,0,/usr/share/icons/breeze/devices/64/network-card.svg
 actions,network-connect,gtk-connect; offline-settings; online; relationship,0,0,0,0,/usr/share/icons/breeze/actions/24/network-connect.svg
 actions,network-disconnect,gtk-disconnect; offline,0,0,0,0,/usr/share/icons/breeze/actions/24/network-disconnect.svg
-devices,network-modem,,0,0,0,0,/usr/share/icons/breeze/devices/24/network-modem.svg
-devices,network-rj11-female,,0,0,0,0,/usr/share/icons/breeze/devices/64/network-rj11-female.svg
-devices,network-rj45-female,,0,0,0,0,/usr/share/icons/breeze/devices/64/network-rj45-female.svg
-places,network-server,,0,0,0,0,/usr/share/icons/breeze/places/48/network-server.svg
-places,network-server-database,dblatex; repository; server-database,0,0,0,0,/usr/share/icons/breeze/places/24/network-server-database.svg
 actions,new-audio-alarm,,0,0,0,0,/usr/share/icons/breeze/actions/24/new-audio-alarm.svg
 actions,newline,smartnewline,0,0,0,0,/usr/share/icons/breeze/actions/24/newline.svg
 actions,news-subscribe,view-pim-news,0,0,0,0,/usr/share/icons/breeze/actions/24/news-subscribe.svg
@@ -1018,22 +837,10 @@ actions,office-chart-scatter,labplot-xy-curve-points,0,0,0,0,/usr/share/icons/br
 actions,oilpaint,,0,0,0,0,/usr/share/icons/breeze/actions/24/oilpaint.svg
 actions,open-link,,0,0,0,0,/usr/share/icons/breeze/actions/24/open-link.svg
 actions,open-link-rtl,,0,0,0,0,/usr/share/icons/breeze/actions/24/open-link-rtl.svg
-places,org.xfce.gigolo,,0,0,0,0,/usr/share/icons/breeze/places/24/org.xfce.gigolo.svg
 actions,overexposure,,0,0,0,0,/usr/share/icons/breeze/actions/24/overexposure.svg
 actions,overflow-menu,,0,0,0,0,/usr/share/icons/breeze/actions/32/overflow-menu.svg
 actions,overflow-menu-left,handle-left,0,0,0,0,/usr/share/icons/breeze/actions/24/overflow-menu-left.svg
 actions,overflow-menu-right,handle-right,0,0,0,0,/usr/share/icons/breeze/actions/24/overflow-menu-right.svg
-emblems,package-available,noninstalled,0,0,0,0,/usr/share/icons/breeze/emblems/16/package-available.svg
-emblems,package-available-locked,,0,0,0,0,/usr/share/icons/breeze/emblems/16/package-available-locked.svg
-emblems,package-downgrade,,0,0,0,0,/usr/share/icons/breeze/emblems/16/package-downgrade.svg
-emblems,package-install-auto,,0,0,0,0,/usr/share/icons/breeze/emblems/16/package-install-auto.svg
-emblems,package-installed-outdated,outdated,0,0,0,0,/usr/share/icons/breeze/emblems/16/package-installed-outdated.svg
-emblems,package-new,,0,0,0,0,/usr/share/icons/breeze/emblems/16/package-new.svg
-emblems,package-reinstall,,0,0,0,0,/usr/share/icons/breeze/emblems/16/package-reinstall.svg
-emblems,package-remove,package-purge,0,0,0,0,/usr/share/icons/breeze/emblems/16/package-remove.svg
-emblems,package-remove-auto,,0,0,0,0,/usr/share/icons/breeze/emblems/16/package-remove-auto.svg
-emblems,package-upgrade,newer,0,0,0,0,/usr/share/icons/breeze/emblems/16/package-upgrade.svg
-emblems,package-upgrade-auto,,0,0,0,0,/usr/share/icons/breeze/emblems/16/package-upgrade-auto.svg
 actions,page-2sides,,0,0,0,0,/usr/share/icons/breeze/actions/24/page-2sides.svg
 actions,page-3sides,,0,0,0,0,/usr/share/icons/breeze/actions/24/page-3sides.svg
 actions,page-4sides,,0,0,0,0,/usr/share/icons/breeze/actions/24/page-4sides.svg
@@ -1070,8 +877,6 @@ actions,path-union,,0,0,0,0,/usr/share/icons/breeze/actions/16/path-union.svg
 actions,pathshape,,0,0,0,0,/usr/share/icons/breeze/actions/24/pathshape.svg
 actions,percent,,0,0,0,0,/usr/share/icons/breeze/actions/32/percent.svg
 actions,perspective,,0,0,0,0,/usr/share/icons/breeze/actions/24/perspective.svg
-devices,phone-apple-iphone,,0,0,0,0,/usr/share/icons/breeze/devices/64/phone-apple-iphone.svg
-devices,phone-battery,,0,0,0,0,/usr/share/icons/breeze/devices/32/phone-battery.svg
 actions,pixelart-trace,,0,0,0,0,/usr/share/icons/breeze/actions/16/pixelart-trace.svg
 actions,pixelate,,0,0,0,0,/usr/share/icons/breeze/actions/24/pixelate.svg
 actions,player-volume,,0,0,0,0,/usr/share/icons/breeze/actions/24/player-volume.svg
@@ -1089,7 +894,6 @@ actions,preview-render-off,,0,0,0,0,/usr/share/icons/breeze/actions/24/preview-r
 actions,preview-render-on,,0,0,0,0,/usr/share/icons/breeze/actions/24/preview-render-on.svg
 actions,prevuntranslated,,0,0,0,0,/usr/share/icons/breeze/actions/24/prevuntranslated.svg
 actions,primarykey_constraint,,0,0,0,0,/usr/share/icons/breeze/actions/24/primarykey_constraint.svg
-devices,printer-laser,,0,0,0,0,/usr/share/icons/breeze/devices/64/printer-laser.svg
 actions,project-defaults,,0,0,0,0,/usr/share/icons/breeze/actions/24/project-defaults.svg
 actions,project-development-close,project-development-close-all,0,0,0,0,/usr/share/icons/breeze/actions/24/project-development-close.svg
 actions,project-development-new-template,,0,0,0,0,/usr/share/icons/breeze/actions/24/project-development-new-template.svg
@@ -1101,10 +905,6 @@ actions,quickopen-class,,0,0,0,0,/usr/share/icons/breeze/actions/24/quickopen-cl
 actions,quickopen-file,,0,0,0,0,/usr/share/icons/breeze/actions/24/quickopen-file.svg
 actions,quickopen-function,quick,0,0,0,0,/usr/share/icons/breeze/actions/24/quickopen-function.svg
 actions,raindrop,,0,0,0,0,/usr/share/icons/breeze/actions/24/raindrop.svg
-emblems,rating,emblem-favorite,0,0,0,0,/usr/share/icons/breeze/emblems/24/rating.svg
-emblems,rating-half,,0,0,0,0,/usr/share/icons/breeze/emblems/24/rating-half.svg
-emblems,rating-half-rtl,,0,0,0,0,/usr/share/icons/breeze/emblems/24/rating-half-rtl.svg
-emblems,rating-unrated,,0,0,0,0,/usr/share/icons/breeze/emblems/24/rating-unrated.svg
 actions,realization,,0,0,0,0,/usr/share/icons/breeze/actions/24/realization.svg
 actions,rectangle-make-corners-sharp,,0,0,0,0,/usr/share/icons/breeze/actions/16/rectangle-make-corners-sharp.svg
 actions,redeyes,,0,0,0,0,/usr/share/icons/breeze/actions/24/redeyes.svg
@@ -1127,7 +927,6 @@ actions,run-build-file,,0,0,0,0,/usr/share/icons/breeze/actions/24/run-build-fil
 actions,run-build-install,run-install,0,0,0,0,/usr/share/icons/breeze/actions/24/run-build-install.svg
 actions,run-build-install-root,,0,0,0,0,/usr/share/icons/breeze/actions/24/run-build-install-root.svg
 actions,run-build-prune,,0,0,0,0,/usr/share/icons/breeze/actions/24/run-build-prune.svg
-devices,scanner,,0,0,0,0,/usr/share/icons/breeze/devices/64/scanner.svg
 actions,select-rectangular,inpainting; kdenlive-select-rects; tool_rect_selection,0,0,0,0,/usr/share/icons/breeze/actions/24/select-rectangular.svg
 actions,selection-move-to-layer-above,,0,0,0,0,/usr/share/icons/breeze/actions/16/selection-move-to-layer-above.svg
 actions,selection-move-to-layer-below,,0,0,0,0,/usr/share/icons/breeze/actions/16/selection-move-to-layer-below.svg
@@ -1183,11 +982,9 @@ actions,special_paste,,0,0,0,0,/usr/share/icons/breeze/actions/24/special_paste.
 actions,split,,0,0,0,0,/usr/share/icons/breeze/actions/24/split.svg
 actions,sqrt,,0,0,0,0,/usr/share/icons/breeze/actions/24/sqrt.svg
 actions,standard-connector,,0,0,0,0,/usr/share/icons/breeze/actions/24/standard-connector.svg
-places,start-here-kubuntu,,0,0,0,0,/usr/share/icons/breeze/places/16/start-here-kubuntu.svg
 actions,state-fork,,0,0,0,0,/usr/share/icons/breeze/actions/24/state-fork.svg
 actions,stateshape,statetool,0,0,0,0,/usr/share/icons/breeze/actions/24/stateshape.svg
 actions,stickers,,0,0,0,0,/usr/share/icons/breeze/actions/24/stickers.svg
-places,stock_folder,,0,0,0,0,/usr/share/icons/breeze/places/48/stock_folder.svg
 actions,story-editor,,0,0,0,0,/usr/share/icons/breeze/actions/24/story-editor.svg
 actions,stroke-cap-butt,,0,0,0,0,/usr/share/icons/breeze/actions/24/stroke-cap-butt.svg
 actions,stroke-cap-round,,0,0,0,0,/usr/share/icons/breeze/actions/24/stroke-cap-round.svg
@@ -1210,14 +1007,12 @@ actions,system-upgrade,,0,0,0,0,/usr/share/icons/breeze/actions/24/system-upgrad
 actions,system-user-list,,0,0,0,0,/usr/share/icons/breeze/actions/32/system-user-list.svg
 actions,tab-duplicate,gtk-tab-duplicate,0,0,0,0,/usr/share/icons/breeze/actions/24/tab-duplicate.svg
 actions,tab-new-background,,0,0,0,0,/usr/share/icons/breeze/actions/24/tab-new-background.svg
-devices,tablet,,0,0,0,0,/usr/share/icons/breeze/devices/24/tablet.svg
 actions,tag-edit,,0,0,0,0,/usr/share/icons/breeze/actions/24/tag-edit.svg
 actions,tag-new,,0,0,0,0,/usr/share/icons/breeze/actions/24/tag-new.svg
 actions,tag-recents,,0,0,0,0,/usr/share/icons/breeze/actions/24/tag-recents.svg
 actions,task-new,view-task-add,0,0,0,0,/usr/share/icons/breeze/actions/24/task-new.svg
 actions,taxes-finances,,0,0,0,0,/usr/share/icons/breeze/actions/32/taxes-finances.svg
 actions,texlion,animal; dvisearch; latex,0,0,0,0,/usr/share/icons/breeze/actions/24/texlion.svg
-mimetypes,text-dockerfile,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/text-dockerfile.svg
 actions,text-field,text-field-frameless; tool-text; tool_text,0,0,0,0,/usr/share/icons/breeze/actions/24/text-field.svg
 actions,text-field-framed,,0,0,0,0,/usr/share/icons/breeze/actions/24/text-field-framed.svg
 actions,text-flow-into-frame,,0,0,0,0,/usr/share/icons/breeze/actions/24/text-flow-into-frame.svg
@@ -1228,11 +1023,7 @@ actions,text-remove-from-path,,0,0,0,0,/usr/share/icons/breeze/actions/16/text-r
 actions,text-speak,,0,0,0,0,/usr/share/icons/breeze/actions/24/text-speak.svg
 actions,text-unflow,,0,0,0,0,/usr/share/icons/breeze/actions/24/text-unflow.svg
 actions,text-unkern,,0,0,0,0,/usr/share/icons/breeze/actions/16/text-unkern.svg
-mimetypes,text-wiki,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/text-wiki.svg
 actions,text-wrap,multirow,0,0,0,0,/usr/share/icons/breeze/actions/24/text-wrap.svg
-mimetypes,text-x-po,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-po.svg
-mimetypes,text-x-r,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-r.svg
-mimetypes,text-x-tcl,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/text-x-tcl.svg
 actions,text_horz_kern,,0,0,0,0,/usr/share/icons/breeze/actions/24/text_horz_kern.svg
 actions,text_letter_spacing,,0,0,0,0,/usr/share/icons/breeze/actions/24/text_letter_spacing.svg
 actions,text_line_spacing,,0,0,0,0,/usr/share/icons/breeze/actions/24/text_line_spacing.svg
@@ -1292,7 +1083,6 @@ actions,transport-mode-flight,,0,0,0,0,/usr/share/icons/breeze/actions/24/transp
 actions,trim-margins,,0,0,0,0,/usr/share/icons/breeze/actions/32/trim-margins.svg
 actions,trim-to-selection,,0,0,0,0,/usr/share/icons/breeze/actions/32/trim-to-selection.svg
 actions,typewriter,,0,0,0,0,/usr/share/icons/breeze/actions/24/typewriter.svg
-devices,uav-quadcopter,uav,0,0,0,0,/usr/share/icons/breeze/devices/24/uav-quadcopter.svg
 actions,umbrello_diagram_deployment,,0,0,0,0,/usr/share/icons/breeze/actions/24/umbrello_diagram_deployment.svg
 actions,underexposure,,0,0,0,0,/usr/share/icons/breeze/actions/24/underexposure.svg
 actions,uniassociation,math3,0,0,0,0,/usr/share/icons/breeze/actions/24/uniassociation.svg
@@ -1307,29 +1097,21 @@ actions,user-group-properties,user-properties,0,0,0,0,/usr/share/icons/breeze/ac
 actions,user-others,,0,0,0,0,/usr/share/icons/breeze/actions/24/user-others.svg
 actions,username-copy,,0,0,0,0,/usr/share/icons/breeze/actions/24/username-copy.svg
 actions,value-decrease,spinbox-decrease; zoom-out-map,0,0,0,0,/usr/share/icons/breeze/actions/24/value-decrease.svg
-emblems,vcs-added,,0,0,0,0,/usr/share/icons/breeze/emblems/24/vcs-added.svg
 actions,vcs-branch,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-branch.svg
 actions,vcs-branch-delete,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-branch-delete.svg
 actions,vcs-commit,svn-commit,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-commit.svg
 actions,vcs-commit-cvs-cervisia,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-commit-cvs-cervisia.svg
-emblems,vcs-conflicting,,0,0,0,0,/usr/share/icons/breeze/emblems/24/vcs-conflicting.svg
 actions,vcs-diff,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-diff.svg
 actions,vcs-diff-cvs-cervisia,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-diff-cvs-cervisia.svg
-emblems,vcs-locally-modified,,0,0,0,0,/usr/share/icons/breeze/emblems/24/vcs-locally-modified.svg
-emblems,vcs-locally-modified-unstaged,,0,0,0,0,/usr/share/icons/breeze/emblems/24/vcs-locally-modified-unstaged.svg
 actions,vcs-merge,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-merge.svg
 actions,vcs-merge-request,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-merge-request.svg
-emblems,vcs-normal,,0,0,0,0,/usr/share/icons/breeze/emblems/24/vcs-normal.svg
 actions,vcs-pull,svn-update,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-pull.svg
 actions,vcs-push,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-push.svg
 actions,vcs-remove-cvs-cervisia,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-remove-cvs-cervisia.svg
-emblems,vcs-removed,,0,0,0,0,/usr/share/icons/breeze/emblems/24/vcs-removed.svg
 actions,vcs-stash,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-stash.svg
 actions,vcs-stash-pop,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-stash-pop.svg
 actions,vcs-status-cvs-cervisia,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-status-cvs-cervisia.svg
 actions,vcs-update-cvs-cervisia,,0,0,0,0,/usr/share/icons/breeze/actions/24/vcs-update-cvs-cervisia.svg
-emblems,vcs-update-required,,0,0,0,0,/usr/share/icons/breeze/emblems/24/vcs-update-required.svg
-devices,video-television,,0,0,0,0,/usr/share/icons/breeze/devices/64/video-television.svg
 actions,view-barcode,,0,0,0,0,/usr/share/icons/breeze/actions/24/view-barcode.svg
 actions,view-barcode-add,,0,0,0,0,/usr/share/icons/breeze/actions/24/view-barcode-add.svg
 actions,view-barcode-qr,,0,0,0,0,/usr/share/icons/breeze/actions/32/view-barcode-qr.svg
@@ -1462,9 +1244,6 @@ actions,window-previous,,0,0,0,0,/usr/share/icons/breeze/actions/16/window-previ
 actions,window-restore,,0,0,0,0,/usr/share/icons/breeze/actions/24/window-restore.svg
 actions,window-restore-pip,,0,0,0,0,/usr/share/icons/breeze/actions/24/window-restore-pip.svg
 actions,window-unpin,,0,0,0,0,/usr/share/icons/breeze/actions/24/window-unpin.svg
-mimetypes,x-media-podcast,podcast,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/x-media-podcast.svg
-mimetypes,x-office-address-book,,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/x-office-address-book.svg
-mimetypes,x-office-calendar,text-vcalendar,0,0,0,0,/usr/share/icons/breeze/mimetypes/32/x-office-calendar.svg
 actions,xml-attribute-delete,tag-delete,0,0,0,0,/usr/share/icons/breeze/actions/24/xml-attribute-delete.svg
 actions,xml-element-new,,0,0,0,0,/usr/share/icons/breeze/actions/24/xml-element-new.svg
 actions,xml-node-delete,,0,0,0,0,/usr/share/icons/breeze/actions/24/xml-node-delete.svg

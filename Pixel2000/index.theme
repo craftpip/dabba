@@ -3,7 +3,7 @@ Name=Pixel2000
 Comment=Chunky pixel-art icons in the spirit of the classic 2000-era desktop
 Inherits=hicolor
 Example=folder
-Directories=16x16/mimetypes,24x24/mimetypes,scalable/actions,scalable/apps,scalable/devices,scalable/mimetypes,scalable/places,scalable/status
+Directories=16x16/mimetypes,24x24/mimetypes,scalable/actions,scalable/apps,scalable/devices,scalable/emblems,scalable/mimetypes,scalable/places,scalable/status
 
 [16x16/mimetypes]
 Size=16
@@ -34,6 +34,13 @@ Size=48
 MinSize=8
 MaxSize=512
 Context=Devices
+Type=Scalable
+
+[scalable/emblems]
+Size=48
+MinSize=8
+MaxSize=512
+Context=Emblems
 Type=Scalable
 
 [scalable/mimetypes]

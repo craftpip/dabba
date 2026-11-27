@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>vcs-removed</title>
+  <path fill="#262f3b" d="M22 18h4v1H22zM20 19h2v1H20zM26 19h2v1H26zM19 20h1v1H19zM28 20h1v1H28zM19 21h1v1H19zM28 21h1v1H28zM18 22h1v1H18zM29 22h1v1H29zM18 23h1v1H18zM29 23h1v1H29zM18 24h1v1H18zM29 24h1v1H29zM18 25h1v1H18zM29 25h1v1H29zM19 26h1v1H19zM28 26h1v1H28zM19 27h1v1H19zM28 27h1v1H28zM20 28h2v1H20zM26 28h2v1H26zM22 29h4v1H22z"/>
+  <path fill="#e48a86" d="M22 19h4v1H22z"/>
+  <path fill="#b45459" d="M20 20h8v1H20zM20 21h8v1H20zM19 22h10v1H19zM19 23h2v1H19zM27 23h2v1H27zM19 24h2v1H19zM27 24h2v1H27zM19 25h10v1H19zM20 26h8v1H20zM20 27h8v1H20z"/>
+  <path fill="#fff7e6" d="M21 23h6v1H21zM21 24h6v1H21z"/>
+  <path fill="#783d51" d="M22 28h4v1H22z"/>
+</svg>
