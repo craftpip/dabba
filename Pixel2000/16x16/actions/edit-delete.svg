@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>edit-delete</title>
+  <path fill="#253244" d="M6 2h4v1H6zM6 3h4v1H6zM4 6h8v1H4zM4 7h1v1H4zM11 7h1v1H11zM4 8h1v1H4zM11 8h1v1H11zM4 9h1v1H4zM11 9h1v1H11zM4 10h1v1H4zM11 10h1v1H11zM4 11h1v1H4zM11 11h1v1H11zM4 12h1v1H4zM11 12h1v1H11zM4 13h6v1H4zM11 13h1v1H11z"/>
+  <path fill="#aa424a" d="M2 4h12v1H2zM2 5h12v1H2z"/>
+  <path fill="#b0bdc3" d="M5 7h5v1H5zM5 8h5v1H5zM5 9h1v1H5zM7 9h2v1H7zM5 10h1v1H5zM7 10h2v1H7zM5 11h1v1H5zM7 11h2v1H7zM5 12h5v1H5z"/>
+  <path fill="#6d7b88" d="M10 7h1v1H10zM10 8h1v1H10zM6 9h1v1H6zM9 9h2v1H9zM6 10h1v1H6zM9 10h2v1H9zM6 11h1v1H6zM9 11h2v1H9zM10 12h1v1H10zM10 13h1v1H10z"/>
+</svg>

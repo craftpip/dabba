@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>document-edit</title>
+  <path fill="#253244" d="M10 4h3v1H10zM9 5h2v1H9zM12 5h1v1H12zM8 6h2v1H8zM12 6h1v1H12zM7 7h2v1H7zM11 7h1v1H11zM6 8h1v1H6zM10 8h1v1H10zM5 9h1v1H5zM8 9h2v1H8zM4 10h1v1H4zM7 10h2v1H7zM3 11h5v1H3zM3 12h4v1H3z"/>
+  <path fill="#b9804e" d="M11 5h1v1H11zM10 6h1v1H10zM9 7h1v1H9zM7 8h1v1H7zM6 9h1v1H6zM5 10h1v1H5z"/>
+  <path fill="#eed28a" d="M11 6h1v1H11zM10 7h1v1H10zM8 8h2v1H8zM7 9h1v1H7zM6 10h1v1H6z"/>
+</svg>

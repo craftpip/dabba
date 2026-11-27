@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>document-open-folder</title>
+  <path fill="#253244" d="M4 10h13v1H4zM4 11h13v1H4zM3 12h26v1H3zM3 13h1v1H3zM28 13h1v1H28zM3 14h1v1H3zM28 14h1v1H28zM3 15h1v1H3zM28 15h1v1H28zM3 16h1v1H3zM28 16h1v1H28zM3 17h1v1H3zM28 17h1v1H28zM3 18h1v1H3zM28 18h1v1H28zM3 19h1v1H3zM28 19h1v1H28zM3 20h1v1H3zM28 20h1v1H28zM3 21h1v1H3zM28 21h1v1H28zM3 22h1v1H3zM28 22h1v1H28zM3 23h1v1H3zM28 23h1v1H28zM3 24h1v1H3zM28 24h1v1H28zM3 25h1v1H3zM28 25h1v1H28zM3 26h26v1H3z"/>
+  <path fill="#faf2dc" d="M4 13h23v1H4z"/>
+  <path fill="#eed28a" d="M27 13h1v1H27zM4 14h24v1H4zM4 15h24v1H4zM4 16h24v1H4zM4 17h24v1H4zM4 18h24v1H4zM4 19h24v1H4zM4 20h24v1H4zM4 21h24v1H4zM4 22h24v1H4zM4 23h24v1H4zM4 24h24v1H4z"/>
+  <path fill="#b9804e" d="M4 25h24v1H4z"/>
+</svg>

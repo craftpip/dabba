@@ -30,6 +30,6 @@ Remaining symbolic names are deferred pending a style decision.
 | places | 0 |
 | mimetypes | 0 |
 | devices | 0 |
-| actions | 2165 |
+| actions | 1928 |
 | emblems | 0 |
 | categories | 18 |

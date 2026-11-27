@@ -1,8 +1,4 @@
 context,name,aliases,launchers,MIME,Dolphin,files on disk,Breeze path
-actions,edit-copy,document-duplicate; edit-duplicate; msgid2msgstr; specific-setup,0,0,9,0,/usr/share/icons/breeze/actions/24/edit-copy.svg
-actions,configure-shortcuts,help-keybord-shortcuts; view-media-config,0,0,3,0,/usr/share/icons/breeze/actions/32/configure-shortcuts.svg
-actions,go-up,bqm-commit; collapse; draw-arrow-up; go-up-search; usermenu-up; window-maximize,0,0,3,0,/usr/share/icons/breeze/actions/32/go-up.svg
-actions,document-open-folder,,0,0,2,0,/usr/share/icons/breeze/actions/32/document-open-folder.svg
 categories,applications-other,,2,0,0,0,/usr/share/icons/breeze/categories/32/applications-other.svg
 actions,accept_signal,,0,0,0,0,/usr/share/icons/breeze/actions/24/accept_signal.svg
 actions,acrobat,dvipdf; pdflatex; ps2pdf,0,0,0,0,/usr/share/icons/breeze/actions/32/acrobat.svg
@@ -17,7 +13,6 @@ actions,adjustlevels,,0,0,0,0,/usr/share/icons/breeze/actions/24/adjustlevels.sv
 actions,adjustrgb,,0,0,0,0,/usr/share/icons/breeze/actions/24/adjustrgb.svg
 actions,adjustrow,,0,0,0,0,/usr/share/icons/breeze/actions/16/adjustrow.svg
 actions,aggregation,,0,0,0,0,/usr/share/icons/breeze/actions/24/aggregation.svg
-actions,akonadi-phone-home,go-home-large; lastfm-neighbour,0,0,0,0,/usr/share/icons/breeze/actions/24/akonadi-phone-home.svg
 actions,akonadiconsole,,0,0,0,0,/usr/share/icons/breeze/actions/24/akonadiconsole.svg
 actions,align-horizontal-baseline,,0,0,0,0,/usr/share/icons/breeze/actions/24/align-horizontal-baseline.svg
 actions,align-horizontal-bottom-out,,0,0,0,0,/usr/share/icons/breeze/actions/32/align-horizontal-bottom-out.svg
@@ -189,7 +184,6 @@ actions,document-edit-sign-encrypt,,0,0,0,0,/usr/share/icons/breeze/actions/32/d
 actions,document-export,document-export-ocal; document-export-table,0,0,0,0,/usr/share/icons/breeze/actions/32/document-export.svg
 actions,document-import,albumfolder-importimages; document-import-ocal; media-import-audio-cd,0,0,0,0,/usr/share/icons/breeze/actions/32/document-import.svg
 actions,document-new-from-template,template,0,0,0,0,/usr/share/icons/breeze/actions/32/document-new-from-template.svg
-actions,document-open,,0,0,0,0,/usr/share/icons/breeze/actions/32/document-open.svg
 actions,document-open-data,scriptopen; tag-folder,0,0,0,0,/usr/share/icons/breeze/actions/24/document-open-data.svg
 actions,document-open-remote,,0,0,0,0,/usr/share/icons/breeze/actions/32/document-open-remote.svg
 actions,document-preview-archive,dialog-icon-preview; document-edit-verify; document-preview; document-print-preview; preview; project_show; wizard_pdftools,0,0,0,0,/usr/share/icons/breeze/actions/32/document-preview-archive.svg
@@ -197,9 +191,7 @@ actions,document-print,document-print-frame; dvips; pdftex; wizard_pstools,0,0,0
 actions,document-print-direct,,0,0,0,0,/usr/share/icons/breeze/actions/32/document-print-direct.svg
 actions,document-replace,,0,0,0,0,/usr/share/icons/breeze/actions/32/document-replace.svg
 actions,document-revert,kt-restore-defaults,0,0,0,0,/usr/share/icons/breeze/actions/32/document-revert.svg
-actions,document-save,gtk-floppy; modified,0,0,0,0,/usr/share/icons/breeze/actions/32/document-save.svg
 actions,document-save-all,geany-save-all,0,0,0,0,/usr/share/icons/breeze/actions/32/document-save-all.svg
-actions,document-save-as,,0,0,0,0,/usr/share/icons/breeze/actions/32/document-save-as.svg
 actions,document-save-as-template,,0,0,0,0,/usr/share/icons/breeze/actions/24/document-save-as-template.svg
 actions,document-scan,,0,0,0,0,/usr/share/icons/breeze/actions/24/document-scan.svg
 actions,document-send,,0,0,0,0,/usr/share/icons/breeze/actions/24/document-send.svg
@@ -249,7 +241,6 @@ actions,draw-triangle4,,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-triangle
 actions,draw-watercolor,,0,0,0,0,/usr/share/icons/breeze/actions/24/draw-watercolor.svg
 actions,earthquake,,0,0,0,0,/usr/share/icons/breeze/actions/24/earthquake.svg
 actions,edit-bomb,,0,0,0,0,/usr/share/icons/breeze/actions/24/edit-bomb.svg
-actions,edit-clear,document-cleanup; edit-clear-list; edit-clear-locationbar-rtl; gtk-clear,0,0,0,0,/usr/share/icons/breeze/actions/24/edit-clear.svg
 actions,edit-clear-locationbar-ltr,,0,0,0,0,/usr/share/icons/breeze/actions/24/edit-clear-locationbar-ltr.svg
 actions,edit-clone,entry-clone; umbrello_diagram_entityrelationship,0,0,0,0,/usr/share/icons/breeze/actions/24/edit-clone.svg
 actions,edit-clone-unlink,,0,0,0,0,/usr/share/icons/breeze/actions/24/edit-clone-unlink.svg
@@ -474,13 +465,10 @@ actions,gnumeric-protection-no,,0,0,0,0,/usr/share/icons/breeze/actions/24/gnume
 actions,gnumeric-protection-yes,,0,0,0,0,/usr/share/icons/breeze/actions/24/gnumeric-protection-yes.svg
 actions,gnumeric-row-size,,0,0,0,0,/usr/share/icons/breeze/actions/24/gnumeric-row-size.svg
 actions,go-bottom,,0,0,0,0,/usr/share/icons/breeze/actions/32/go-bottom.svg
-actions,go-down,bqm-update; draw-arrow-down; expand; go-down-search; usermenu-down; window-minimize,0,0,0,0,/usr/share/icons/breeze/actions/32/go-down.svg
 actions,go-down-skip,arrow-down-double; window-keep-below,0,0,0,0,/usr/share/icons/breeze/actions/32/go-down-skip.svg
-actions,go-first,go-first-view; go-first-view-page,0,0,0,0,/usr/share/icons/breeze/actions/32/go-first.svg
 actions,go-jump,go-jump-locationbar; kr_jumpback,0,0,0,0,/usr/share/icons/breeze/actions/32/go-jump.svg
 actions,go-jump-declaration,,0,0,0,0,/usr/share/icons/breeze/actions/24/go-jump-declaration.svg
 actions,go-jump-definition,kr_setjumpback,0,0,0,0,/usr/share/icons/breeze/actions/24/go-jump-definition.svg
-actions,go-last,go-last-view; go-last-view-page,0,0,0,0,/usr/share/icons/breeze/actions/32/go-last.svg
 actions,go-next-context,,0,0,0,0,/usr/share/icons/breeze/actions/24/go-next-context.svg
 actions,go-next-skip,arrow-right-double,0,0,0,0,/usr/share/icons/breeze/actions/32/go-next-skip.svg
 actions,go-next-use,,0,0,0,0,/usr/share/icons/breeze/actions/24/go-next-use.svg
@@ -998,10 +986,7 @@ actions,symbols,,0,0,0,0,/usr/share/icons/breeze/actions/16/symbols.svg
 actions,system-log-out-rtl,,0,0,0,0,/usr/share/icons/breeze/actions/32/system-log-out-rtl.svg
 actions,system-reboot-update,,0,0,0,0,/usr/share/icons/breeze/actions/32/system-reboot-update.svg
 actions,system-save-session,,0,0,0,0,/usr/share/icons/breeze/actions/32/system-save-session.svg
-actions,system-search,,0,0,0,0,/usr/share/icons/breeze/actions/32/system-search.svg
-actions,system-shutdown,,0,0,0,0,/usr/share/icons/breeze/actions/32/system-shutdown.svg
 actions,system-shutdown-update,,0,0,0,0,/usr/share/icons/breeze/actions/32/system-shutdown-update.svg
-actions,system-suspend,,0,0,0,0,/usr/share/icons/breeze/actions/32/system-suspend.svg
 actions,system-suspend-hibernate,system-hibernate; xfsm-hibernate,0,0,0,0,/usr/share/icons/breeze/actions/32/system-suspend-hibernate.svg
 actions,system-upgrade,,0,0,0,0,/usr/share/icons/breeze/actions/24/system-upgrade.svg
 actions,system-user-list,,0,0,0,0,/usr/share/icons/breeze/actions/32/system-user-list.svg
