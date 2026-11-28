@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>ChatGPT</title>
+  <path fill="#283337" fill-rule="evenodd" d="M12 2h7v1h3v2h4v2h2v4h1v3h1v7h-1v3h-3v3h-4v2h-3v1h-7v-1H9v-2H5v-2H3v-4H2v-3H1v-7h1V8h3V5h4V3h3z M12 6h6v1h2v1h-3v1h-3v2h-2z M22 8h2v2h1v4h-2v-1h-3v-2h-2V9h4z M25 17h2v4h-1v2h-3v1h-2v-3h2v-2h2z M20 24v3h-6v-1h-2v-1h3v-1h3v-2h2z M9 24H7v-2H6v-4h2v1h3v2h2v2H9z M6 15H4v-4h1V9h3V8h2v3H8v2H6z M14 13h4v2h2v4h-2v2h-4v-2h-2v-4h2z"/>
+  <path fill="#8b9b9c" fill-rule="evenodd" d="M12 3h7v1h3v2h4v2h1v4h1v3h1v6h-1v3h-3v2h-3v2h-3v1h-7v-1H9v-2H6v-2H4v-4H3v-3H2v-6h1V8h3V6h4V4h2z M12 6h6v1h2v1h-3v1h-3v2h-2z M22 8h2v2h1v4h-2v-1h-3v-2h-2V9h4z M25 17h2v4h-1v2h-3v1h-2v-3h2v-2h2z M20 24v3h-6v-1h-2v-1h3v-1h3v-2h2z M9 24H7v-2H6v-4h2v1h3v2h2v2H9z M6 15H4v-4h1V9h3V8h2v3H8v2H6z M14 13h4v2h2v4h-2v2h-4v-2h-2v-4h2z"/>
+  <path fill="#d6dfdc" d="M12 3h7v1h3v2h-3V5h-7v1h-2V4h2z M3 9h2v2H4v6H3v-3H2v-3h1z M25 24h3v-3h1v3h-2v2h-5v-1h3z"/>
+  <path fill="#56696b" d="M10 12h2v6h2v2h4v2h-4v-1h-2v-2h-2z M20 9h2v2h2v2h-2v-1h-2z M7 23h2v2h3v1h-3v-1H7z"/>
+</svg>
