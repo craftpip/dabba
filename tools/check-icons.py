@@ -293,6 +293,35 @@ def check_tile(path):
         raise ValueError("drawn on a square tile; draw the emblem alone, or add a real box logo to TILE_LOGOS")
 
 
+# These names represent the same file type. Keep their drawings synchronized
+# so reviewing one key also checks the key used by the MIME database.
+MIME_EQUIVALENTS = (
+    ("android-package-archive", "application-vnd.android.package-archive"),
+    ("application-msword", "application-vnd.ms-word"),
+    ("application-rtf", "text-rtf"),
+    ("application-sql", "text-x-sql"),
+)
+
+
+def check_mime_equivalents():
+    errors = []
+    for folder in ("scalable", "16x16", "22x22", "24x24"):
+        for names in MIME_EQUIVALENTS:
+            drawings = {}
+            for name in names:
+                path = THEME / folder / "mimetypes" / f"{name}.svg"
+                if path.exists():
+                    root = ET.parse(path).getroot()
+                    drawings[name] = [
+                        (element.tag, sorted(element.attrib.items()))
+                        for element in root if element.tag != SVG + "title"
+                    ]
+            if drawings and any(art != next(iter(drawings.values()))
+                                for art in drawings.values()):
+                errors.append(f"{folder}/mimetypes: equivalent MIME drawings differ: {', '.join(drawings)}")
+    return errors
+
+
 def main():
     paths = sorted(path for path in APPS.glob("*.svg") if path.name not in TRAY_EXCEPTIONS)
     links = []
@@ -307,6 +336,9 @@ def main():
         print(f"index.theme: {error}", file=sys.stderr)
         failures += 1
     for error in check_markup():
+        print(error, file=sys.stderr)
+        failures += 1
+    for error in check_mime_equivalents():
         print(error, file=sys.stderr)
         failures += 1
     for path in sorted(links):
