@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>text-x-install</title>
-  <path fill="#123b32" d="M6 3h20v2h2v3h2v22h-1v1H3v-1H2V8h2V5h2z"/>
-  <path fill="#247854" d="M6 4h20v2h1v3h2v21H3V9h2V6h1z"/>
-  <path fill="#59a97f" d="M6 4h20v2H6z M3 9h2v20H3z"/>
-  <path fill="#b0ead0" d="M13 4h6v4h-6z"/>
-  <path fill="#123b32" d="M4 8h24v17h-24z"/>
-  <path fill="#f1fff5" d="M5 9h22v15h-22z"/>
-  <path fill="#123b32" d="M13 9h6v2h-6z M13 11h6v2h-6z M13 13h6v2h-6z M7 15h18v2h-18z M9 17h14v2h-14z M11 19h10v2h-10z M13 21h6v2h-6z"/>
-  <path fill="#b0ead0" d="M6 25h3v1h-3z M7 26h1v1h-1z M7 27h1v1h-1z M7 28h1v1h-1z M6 29h3v1h-3z M10 25h1v1h-1z M13 25h1v1h-1z M10 26h2v1h-2z M13 26h1v1h-1z M10 27h1v1h-1z M12 27h2v1h-2z M10 28h1v1h-1z M13 28h1v1h-1z M10 29h1v1h-1z M13 29h1v1h-1z M16 25h3v1h-3z M15 26h1v1h-1z M16 27h2v1h-2z M18 28h1v1h-1z M15 29h3v1h-3z M20 25h5v1h-5z M22 26h1v1h-1z M22 27h1v1h-1z M22 28h1v1h-1z M22 29h1v1h-1z"/>
+  <path fill="#283443" d="M10 3h12v2h4v3h3v21H3V8h3V5h4z"/>
+  <path fill="#c59550" d="M10 4h12v2h3v3h3v19H4V9h3V6h3z"/>
+  <path fill="#ffd178" d="M13 4h6v5h-6z M13 10h6v4h-6z"/>
+  <path fill="#9d6636" d="M23 11h5v17h-5z"/>
+  <path fill="#fffaf0" d="M6 15h15v10h-15z"/>
+  <path fill="#3264aa" d="M10 17h7v2h2v4h-2v1h-7v-1H8v-4h2z"/>
+  <path fill="#87b5e8" d="M10 18h7v2h-7z"/>
 </svg>

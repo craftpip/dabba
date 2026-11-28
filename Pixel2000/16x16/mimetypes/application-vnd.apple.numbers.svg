@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
-  <title>NUMBERS — Spreadsheet</title>
-  <path fill="#20532b" d="M0 0h11v1h1v1h1v1h1v1h1v12H0z"/>
-  <path fill="#fffdf6" d="M1 1h9v4h5v10H1z"/>
-  <path fill="#398644" d="M2 3h7v2H2z"/>
-  <path fill="#fffdf6" d="M0 2h16v13H0z"/>
-  <path fill="#241e28" d="M3 3h1v1h-1zM4 3h1v1h-1zM3 4h1v1h-1zM5 4h1v1h-1zM3 5h1v1h-1zM5 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM3 7h1v1h-1zM5 7h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM11 3h1v1h-1zM13 3h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM11 6h1v1h-1zM13 6h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM1 10h1v1h-1zM3 10h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM1 12h1v1h-1zM3 12h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM5 10h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM5 12h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM9 10h1v1h-1zM11 10h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM9 12h1v1h-1zM11 12h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM13 10h1v1h-1zM14 11h1v1h-1zM15 12h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>application-vnd.apple.numbers</title>
+  <path fill="#283443" d="M4 5h14V3h9v3h3v23H2V7h2z"/>
+  <path fill="#347955" d="M3 8h26v20h-26z M5 6h21v2h-21z M19 4h7v3h-7z"/>
+  <path fill="#85b98a" d="M4 9h2v18h-2z M19 4h7v2h-7z"/>
+  <path fill="#283443" d="M7 10h20v16h-20z"/>
+  <path fill="#fffaf0" d="M8 11h18v3h-18z"/>
+  <path fill="#b3ddbd" d="M8 15h5v4h-5z M14 15h5v4h-5z M20 15h6v4h-6z M8 20h5v5h-5z M14 20h5v5h-5z"/>
+  <path fill="#ffd178" d="M20 20h6v5h-6z"/>
 </svg>

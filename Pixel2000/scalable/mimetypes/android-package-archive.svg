@@ -1,13 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>android-package-archive</title>
-  <path fill="#123b32" d="M6 3h20v2h2v3h2v22h-1v1H3v-1H2V8h2V5h2z"/>
-  <path fill="#247854" d="M6 4h20v2h1v3h2v21H3V9h2V6h1z"/>
-  <path fill="#59a97f" d="M6 4h20v2H6z M3 9h2v20H3z"/>
-  <path fill="#b0ead0" d="M13 4h6v4h-6z"/>
-  <path fill="#123b32" d="M4 8h24v17h-24z"/>
-  <path fill="#f1fff5" d="M5 9h22v15h-22z"/>
-  <path fill="#123b32" d="M13 9h2v2h-2z M17 9h2v2h-2z M11 13h10v2h-10z M9 15h2v2h-2z M13 15h6v2h-6z M21 15h2v2h-2z M9 17h14v2h-14z"/>
-  <path fill="#247854" d="M9 19h14v2h-14z M9 21h14v2h-14z"/>
-  <path fill="#b0ead0" d="M11 15h2v2h-2z M19 15h2v2h-2z"/>
-  <path fill="#b0ead0" d="M10 25h2v1h-2z M9 26h1v1h-1z M12 26h1v1h-1z M9 27h4v1h-4z M9 28h1v1h-1z M12 28h1v1h-1z M9 29h1v1h-1z M12 29h1v1h-1z M14 25h3v1h-3z M14 26h1v1h-1z M17 26h1v1h-1z M14 27h3v1h-3z M14 28h1v1h-1z M14 29h1v1h-1z M19 25h1v1h-1z M22 25h1v1h-1z M19 26h1v1h-1z M21 26h1v1h-1z M19 27h2v1h-2z M19 28h1v1h-1z M21 28h1v1h-1z M19 29h1v1h-1z M22 29h1v1h-1z"/>
+  <path fill="#283443" d="M10 3h12v2h4v3h3v21H3V8h3V5h4z"/>
+  <path fill="#c59550" d="M10 4h12v2h3v3h3v19H4V9h3V6h3z"/>
+  <path fill="#ffd178" d="M13 4h6v5h-6z M13 10h6v4h-6z"/>
+  <path fill="#9d6636" d="M23 11h5v17h-5z"/>
+  <path fill="#fffaf0" d="M6 15h15v10h-15z"/>
+  <path fill="#347955" d="M8 19h11v5h-11z M10 17h7v2h-7z M8 16h2v2h-2z M17 16h2v2h-2z"/>
+  <path fill="#fffaf0" d="M10 20h2v2h-2z M15 20h2v2h-2z"/>
 </svg>
