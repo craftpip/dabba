@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>ZIP archive</title>
-  <path fill="#302214" d="M2 9h3V7h4V5h5V3h15v21h-2v2h-2v2h-2v2H2z"/>
-  <path fill="#e38d39" d="M4 9h3V7h4V5h4V4h13v2h-2v2h-3v2H4z"/>
-  <path fill="#9c5b27" d="M25 9h2V7h1v16h-2v2h-2v2h-1V11h2z"/>
-  <path fill="#db842f" d="M3 10h20v19H3z"/>
-  <path fill="#ffcd73" d="M4 11h18v17H4z"/>
-  <path fill="#ffe3a0" d="M4 12h18v3H4z"/>
-  <path fill="#e8aa4d" d="M4 26h18v2H4z"/>
-  <path fill="#fff0c1" d="M2 15h24v12H2z"/>
-  <path fill="#2b2217" d="M3 16h2v2h-2zM5 16h2v2h-2zM7 16h2v2h-2zM7 18h2v2h-2zM5 20h2v2h-2zM3 22h2v2h-2zM3 24h2v2h-2zM5 24h2v2h-2zM7 24h2v2h-2zM11 16h2v2h-2zM13 16h2v2h-2zM15 16h2v2h-2zM13 18h2v2h-2zM13 20h2v2h-2zM13 22h2v2h-2zM11 24h2v2h-2zM13 24h2v2h-2zM15 24h2v2h-2zM19 16h2v2h-2zM21 16h2v2h-2zM19 18h2v2h-2zM23 18h2v2h-2zM19 20h2v2h-2zM21 20h2v2h-2zM19 22h2v2h-2zM19 24h2v2h-2z"/>
+  <path fill="#482714" d="M5 2h22v2h2v16h1v9h-1v1H3v-1H2v-9h1V4h2z"/>
+  <path fill="#ad641f" d="M5 3h22v2h1v15H4V5h1z"/>
+  <path fill="#d18b35" d="M6 3h20v1h1v2H5V4h1z M4 6h2v12H4z"/>
+  <path fill="#884710" d="M26 6h2v13h-2z M7 7h18v2h-18z M7 17h4v2h-4z M21 17h4v2h-4z"/>
+  <path fill="#ffdb88" d="M13 4h6v14h-6z"/>
+  <path fill="#482714" d="M13 6h3v2h-3z M16 8h3v2h-3z M13 10h3v2h-3z M13 12h6v6h-6z"/>
+  <path fill="#fff1c5" d="M15 13h2v2h-2z"/>
+  <path fill="#d18b35" d="M15 16h2v1h-2z"/>
+  <path fill="#884710" d="M3 19h26v10h-26z"/>
+  <path fill="#d18b35" d="M3 19h26v1h-26z"/>
+  <path fill="#fff1c5" d="M6 21h6v1h-6z M6 22h6v1h-6z M9 23h2v1h-2z M8 24h2v1h-2z M8 25h2v1h-2z M7 26h2v1h-2z M6 27h6v1h-6z M6 28h6v1h-6z M13 21h6v1h-6z M13 22h6v1h-6z M15 23h2v1h-2z M15 24h2v1h-2z M15 25h2v1h-2z M15 26h2v1h-2z M13 27h6v1h-6z M13 28h6v1h-6z M20 21h5v1h-5z M20 22h6v1h-6z M20 23h2v1h-2z M24 23h2v1h-2z M20 24h2v1h-2z M24 24h2v1h-2z M20 25h6v1h-6z M20 26h5v1h-5z M20 27h2v1h-2z M20 28h2v1h-2z"/>
 </svg>

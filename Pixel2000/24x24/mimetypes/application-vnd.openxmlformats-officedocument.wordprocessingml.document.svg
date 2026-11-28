@@ -1,8 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" shape-rendering="crispEdges">
-  <title>DOCX — Document</title>
-  <path fill="#1d488d" d="M0 0h19v1h1v1h1v1h1v1h1v20H0z"/>
-  <path fill="#fffdf6" d="M1 1h17v4h5v18H1z"/>
-  <path fill="#3d70c8" d="M2 3h15v2H2zM3 7h17v1H3z M3 9h15v1H3z"/>
-  <path fill="#fffdf6" d="M0 16h24v7H0z"/>
-  <path fill="#241e28" d="M5 17h1v1h-1zM6 17h1v1h-1zM5 18h1v1h-1zM7 18h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM5 20h1v1h-1zM7 20h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM10 17h1v1h-1zM9 18h1v1h-1zM11 18h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM9 20h1v1h-1zM11 20h1v1h-1zM10 21h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM13 18h1v1h-1zM13 19h1v1h-1zM13 20h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM17 17h1v1h-1zM19 17h1v1h-1zM17 18h1v1h-1zM19 18h1v1h-1zM18 19h1v1h-1zM17 20h1v1h-1zM19 20h1v1h-1zM17 21h1v1h-1zM19 21h1v1h-1z"/>
+  <title>DOCX document</title>
+  <path fill="#172b51" d="M4 1h12v1h2v2h2v2h1v8h2v8h-1v1H2v-1H1v-8h2V2h1z"/>
+  <path fill="#315eae" d="M4 2h12v5h4v8H4z"/>
+  <path fill="#517bd2" d="M4 2h12v1H5v11H4z"/>
+  <path fill="#adccff" d="M16 2h1v2h2v2h1v1h-4z"/>
+  <path fill="#adccff" d="M6 5h8v1h-8z M6 8h6v1h-6z M6 11h4v1h-4z"/>
+  <path fill="#172b51" d="M15 7h3v1h1v3h-2v1h-2v2h-4v-3h2V9h2z"/>
+  <path fill="#ffc768" d="M16 8h2v2h-2v1h-2v1h-1v-2h2V9h1z"/>
+  <path fill="#f4f8ff" d="M12 12h1v1h-1z"/>
+  <path fill="#214581" d="M2 15h20v7h-20z"/>
+  <path fill="#517bd2" d="M2 15h20v1h-20z"/>
+  <path fill="#f4f8ff" d="M2 17h3v1h-3z M2 18h1v1h-1z M5 18h1v1h-1z M2 19h1v1h-1z M5 19h1v1h-1z M2 20h1v1h-1z M5 20h1v1h-1z M2 21h3v1h-3z M8 17h2v1h-2z M7 18h1v1h-1z M10 18h1v1h-1z M7 19h1v1h-1z M10 19h1v1h-1z M7 20h1v1h-1z M10 20h1v1h-1z M8 21h2v1h-2z M13 17h3v1h-3z M12 18h1v1h-1z M12 19h1v1h-1z M12 20h1v1h-1z M13 21h3v1h-3z M17 17h1v1h-1z M21 17h1v1h-1z M18 18h1v1h-1z M20 18h1v1h-1z M19 19h1v1h-1z M18 20h1v1h-1z M20 20h1v1h-1z M17 21h1v1h-1z M21 21h1v1h-1z"/>
 </svg>
