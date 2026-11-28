@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>uninstall-symbolic</title>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #232629; }</style>
-  <path class="ColorScheme-Text" fill="currentColor" d="M3 6h26v1H3zM2 7h28v1H2zM2 8h28v1H2zM2 9h28v1H2zM2 10h28v1H2zM2 11h28v1H2zM3 12h26v1H3zM3 13h1v1H3zM27 13h1v1H27zM3 14h1v1H3zM12 14h7v1H12zM27 14h1v1H27zM3 15h1v1H3zM12 15h7v1H12zM27 15h1v1H27zM3 16h1v1H3zM12 16h7v1H12zM27 16h1v1H27zM3 17h1v1H3zM12 17h7v1H12zM27 17h1v1H27zM3 18h1v1H3zM27 18h1v1H27zM3 19h1v1H3zM27 19h1v1H27zM3 20h1v1H3zM27 20h1v1H27zM3 21h1v1H3zM18 21h11v1H18zM3 22h1v1H3zM17 22h13v1H17zM3 23h1v1H3zM17 23h13v1H17zM3 24h1v1H3zM17 24h13v1H17zM3 25h1v1H3zM18 25h11v1H18zM3 26h1v1H3zM27 26h1v1H27zM4 27h23v1H4z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; } .ColorScheme-NegativeText { color: #da4453; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M14 7h3v1h-3zM14 8h3v1h-3zM12 9h7v1h-7zM12 10h3v1h-3zM16 10h3v1h-3zM10 11h5v1h-5zM16 11h5v1h-5zM10 12h3v1h-3zM18 12h3v1h-3zM8 13h5v1h-5zM14 13h9v1h-9zM8 14h3v1h-3zM14 14h4v1h-4zM20 14h3v1h-3zM6 15h5v1h-5zM14 15h4v1h-4zM20 15h5v1h-5zM6 16h3v1h-3zM14 16h4v1h-4zM22 16h3v1h-3zM6 17h3v1h-3zM14 17h4v1h-4zM22 17h3v1h-3zM14 18h4v1h-4zM14 19h4v1h-4zM14 20h4v1h-4zM14 21h4v1h-4zM14 22h4v1h-4zM14 23h4v1h-4zM14 24h4v1h-4zM14 25h4v1h-4zM14 26h4v1h-4zM4 27h14v1h-14zM4 28h13v1h-13zM4 29h13v1h-13z"/>
+  <path class="ColorScheme-NegativeText" fill="currentColor" d="M25 19h3v1h-3zM25 20h3v1h-3zM25 21h3v1h-3zM19 22h11v1h-11zM19 23h11v1h-11zM19 24h11v1h-11zM25 25h3v1h-3zM25 26h3v1h-3zM25 27h3v1h-3z"/>
 </svg>

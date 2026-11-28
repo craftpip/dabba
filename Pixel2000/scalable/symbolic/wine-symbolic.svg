@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>wine-symbolic</title>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #232629; }</style>
-  <path class="ColorScheme-Text" fill="currentColor" d="M8 4h16v1H8zM8 5h16v1H8zM9 6h14v1H9zM9 7h14v1H9zM9 8h14v1H9zM9 9h14v1H9zM9 10h14v1H9zM9 11h14v1H9zM10 12h12v1H10zM10 13h12v1H10zM12 14h8v1H12zM14 15h4v1H14zM14 16h3v1H14zM14 17h3v1H14zM14 18h3v1H14zM14 19h3v1H14zM14 20h3v1H14zM14 21h3v1H14zM14 22h3v1H14zM14 23h3v1H14zM14 24h3v1H14zM9 25h13v1H9zM9 26h13v1H9z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M9 3h14v1h-14zM9 4h14v1h-14zM9 5h14v1h-14zM7 6h3v1h-3zM22 6h3v1h-3zM7 7h3v1h-3zM22 7h3v1h-3zM7 8h3v1h-3zM22 8h3v1h-3zM7 9h3v1h-3zM22 9h3v1h-3zM7 10h3v1h-3zM22 10h3v1h-3zM7 11h18v1h-18zM7 12h18v1h-18zM7 13h18v1h-18zM7 14h18v1h-18zM7 15h3v1h-3zM22 15h3v1h-3zM8 16h3v1h-3zM21 16h3v1h-3zM8 17h3v1h-3zM21 17h3v1h-3zM8 18h3v1h-3zM21 18h3v1h-3zM8 19h16v1h-16zM11 20h10v1h-10zM11 21h10v1h-10zM14 22h4v1h-4zM14 23h4v1h-4zM14 24h4v1h-4zM14 25h4v1h-4zM14 26h4v1h-4zM14 27h4v1h-4zM8 28h16v1h-16zM8 29h16v1h-16zM8 30h16v1h-16z"/>
 </svg>

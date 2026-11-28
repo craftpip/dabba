@@ -322,6 +322,32 @@ def check_mime_equivalents():
     return errors
 
 
+def check_symbolic(path):
+    """Symbolic drawings use the pixel grid and adaptive foreground classes."""
+    root = ET.parse(path).getroot()
+    if root.get("viewBox") != "0 0 32 32" or root.get("shape-rendering") != "crispEdges":
+        raise ValueError("symbolic drawing requires the crisp 32-cell grid")
+    style = root.find(SVG + "style")
+    if style is None or style.get("id") != "current-color-scheme":
+        raise ValueError("symbolic drawing requires the panel colour-scheme stylesheet")
+    if not re.search(r"\.ColorScheme-Text\s*\{\s*color:\s*#ffffff\s*;", style.text or ""):
+        raise ValueError("symbolic foreground must default to white and follow the panel text colour")
+    roles = {"ColorScheme-Text", "ColorScheme-NegativeText",
+             "ColorScheme-PositiveText", "ColorScheme-Highlight"}
+    artwork = [element for element in root if element.tag not in {SVG + "title", SVG + "style"}]
+    if not artwork:
+        raise ValueError("symbolic drawing contains no artwork")
+    for element in artwork:
+        if element.tag != SVG + "path" or set(element.attrib) != {"class", "fill", "d"}:
+            raise ValueError("symbolic artwork must use plain filled pixel paths")
+        if element.get("class") not in roles or element.get("fill") != "currentColor":
+            raise ValueError("symbolic path must follow a foreground or semantic accent class")
+        if not PATH_DATA.fullmatch(element.get("d", "")):
+            raise ValueError("symbolic path requires integer M/h/v/H/V/z geometry")
+        if any(not (0 <= x <= 32 and 0 <= y <= 32) for x, y in path_points(element.get("d"))):
+            raise ValueError("symbolic path extends outside the 32-cell canvas")
+
+
 def main():
     paths = sorted(path for path in APPS.glob("*.svg") if path.name not in TRAY_EXCEPTIONS)
     links = []
@@ -355,6 +381,14 @@ def main():
             check_scope(path)
         except (OSError, ET.ParseError, ValueError) as error:
             print(f"{path.name}: {error}", file=sys.stderr)
+            failures += 1
+    for path in sorted((THEME / "scalable/symbolic").glob("*.svg")):
+        if path.is_symlink():
+            continue
+        try:
+            check_symbolic(path)
+        except (OSError, ET.ParseError, ValueError) as error:
+            print(f"symbolic/{path.name}: {error}", file=sys.stderr)
             failures += 1
     print(f"Checked {len(paths)} app SVGs and {len(links)} symlinks: {failures} failed")
     return bool(failures)

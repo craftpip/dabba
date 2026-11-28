@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>call-missed-symbolic</title>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #232629; }</style>
-  <path class="ColorScheme-Text" fill="currentColor" d="M10 4h1v1H10zM9 5h3v1H9zM8 6h5v1H8zM7 7h7v1H7zM6 8h9v1H6zM5 9h10v1H5zM4 10h10v1H4zM5 11h9v1H5zM6 12h7v1H6zM7 13h6v1H7zM8 14h6v1H8zM9 15h6v1H9zM10 16h6v1H10zM11 17h6v1H11zM18 17h3v1H18zM22 17h2v1H22zM27 17h3v1H27zM12 18h13v1H12zM26 18h5v1H26zM13 19h18v1H13zM14 20h17v1H14zM15 21h15v1H15zM16 22h13v1H16zM17 23h11v1H17zM18 24h10v1H18zM19 25h10v1H19zM18 26h12v1H18zM17 27h14v1H17zM17 28h6v1H17zM25 28h6v1H25zM17 29h5v1H17zM26 29h5v1H26zM18 30h3v1H18zM27 30h3v1H27z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; } .ColorScheme-NegativeText { color: #da4453; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M4 16h6v1h-6zM4 17h6v1h-6zM4 18h6v1h-6zM4 19h7v1h-7zM4 20h7v1h-7zM4 21h9v1h-9zM7 22h6v1h-6zM22 22h6v1h-6zM9 23h6v1h-6zM22 23h6v1h-6zM9 24h6v1h-6zM22 24h6v1h-6zM11 25h6v1h-6zM22 25h6v1h-6zM11 26h17v1h-17zM13 27h15v1h-15zM13 28h15v1h-15zM15 29h4v1h-4zM15 30h4v1h-4z"/>
+  <path class="ColorScheme-NegativeText" fill="currentColor" d="M25 3h2v1h-2zM21 4h8v1h-8zM21 5h8v1h-8zM21 6h8v1h-8zM21 7h2v1h-2zM26 7h3v1h-3zM21 8h2v1h-2zM26 8h3v1h-3zM19 9h2v1h-2zM26 9h3v1h-3zM19 10h2v1h-2zM26 10h3v1h-3zM17 11h2v1h-2zM26 11h3v1h-3zM17 12h2v1h-2zM26 12h3v1h-3zM15 13h2v1h-2zM15 14h2v1h-2z"/>
 </svg>

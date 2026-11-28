@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>process-working-symbolic</title>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #232629; }</style>
-  <path class="ColorScheme-Text" fill="currentColor" d="M15 8h3v1H15zM15 9h3v1H15zM10 10h3v1H10zM15 10h3v1H15zM20 10h3v1H20zM10 11h3v1H10zM20 11h3v1H20zM10 12h3v1H10zM20 12h3v1H20zM8 15h3v1H8zM22 15h3v1H22zM8 16h3v1H8zM22 16h3v1H22zM8 17h3v1H8zM22 17h3v1H22zM10 20h3v1H10zM20 20h3v1H20zM10 21h3v1H10zM20 21h3v1H20zM10 22h3v1H10zM15 22h3v1H15zM20 22h3v1H20zM15 23h3v1H15zM15 24h3v1H15z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M13 2h6v1h-6zM13 3h6v1h-6zM13 4h6v1h-6zM5 5h22v1h-22zM5 6h22v1h-22zM5 7h22v1h-22zM5 8h22v1h-22zM5 9h22v1h-22zM5 10h22v1h-22zM5 11h8v1h-8zM19 11h8v1h-8zM5 12h7v1h-7zM20 12h7v1h-7zM2 13h9v1h-9zM21 13h9v1h-9zM2 14h9v1h-9zM21 14h9v1h-9zM2 15h9v1h-9zM21 15h9v1h-9zM2 16h9v1h-9zM21 16h9v1h-9zM2 17h9v1h-9zM21 17h9v1h-9zM2 18h9v1h-9zM21 18h9v1h-9zM5 19h7v1h-7zM20 19h7v1h-7zM5 20h8v1h-8zM19 20h8v1h-8zM5 21h22v1h-22zM5 22h22v1h-22zM5 23h22v1h-22zM5 24h22v1h-22zM5 25h22v1h-22zM5 26h22v1h-22zM13 27h6v1h-6zM13 28h6v1h-6zM13 29h6v1h-6z"/>
 </svg>
