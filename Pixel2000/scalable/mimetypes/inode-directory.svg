@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>B  Open folder</title>
-  <path fill="#777700" d="M5 4h11v1h2v3h8v2h2v3h3v3h-1v3h-1v3h-1v3h-1v2H3V7h1V5h1z"/>
-  <path fill="#ffcc99" d="M6 5h9v1h2v3h8v2h2v3H4V8h1V6h1z"/>
-  <path fill="#999900" d="M4 11h23v4H4z"/>
-  <path fill="#777700" d="M9 12h19v1h2v3h-1v3h-1v3h-1v3h-1v1H4v-3h1v-3h1v-3h1v-3h2z"/>
-  <path fill="#ffff99" d="M10 13h19v2h-1v3h-1v3h-1v3h-1v1H5v-2h1v-3h1v-3h1v-2h2z"/>
-  <path fill="#fffffe" d="M10 13h18v1H10z"/>
-  <path fill="#ffcc99" d="M26 20h1v1h-1v3h-1v1H6v-1h18v-2h2z"/>
+  <title>inode-directory</title>
+  <path fill="#4b3820" d="M3 6h9v2h16v2h2v4h1v14h-1v2H2v-2H1V8h2z"/>
+  <path fill="#997025" d="M3 7h8v2h17v2h1v4h1v12h-1v2H2V9h1z"/>
+  <path fill="#d3a74a" d="M3 7h8v2H3z M2 10h2v16H2z"/>
+  <path fill="#ffe192" d="M5 10h20v2H5z"/>
+  <path fill="#4b3820" d="M4 11h24v14h-24z"/>
+  <path fill="#fff7d0" d="M5 12h22v12h-22z"/>
+  <path fill="#4b3820" d="M9 11h8v2h-8z M9 13h2v2h-2z M15 13h6v2h-6z M7 15h18v2h-18z M7 17h2v2h-2z M23 17h2v2h-2z M7 19h2v2h-2z M23 19h2v2h-2z"/>
+  <path fill="#997025" d="M9 17h14v2h-14z M9 19h14v2h-14z"/>
+  <path fill="#ffe192" d="M11 13h4v2h-4z"/>
+  <path fill="#ffe192" d="M9 25h3v1h-3z M9 26h1v1h-1z M12 26h1v1h-1z M9 27h1v1h-1z M12 27h1v1h-1z M9 28h1v1h-1z M12 28h1v1h-1z M9 29h3v1h-3z M14 25h3v1h-3z M15 26h1v1h-1z M15 27h1v1h-1z M15 28h1v1h-1z M14 29h3v1h-3z M18 25h3v1h-3z M18 26h1v1h-1z M21 26h1v1h-1z M18 27h3v1h-3z M18 28h1v1h-1z M20 28h1v1h-1z M18 29h1v1h-1z M21 29h1v1h-1z"/>
 </svg>

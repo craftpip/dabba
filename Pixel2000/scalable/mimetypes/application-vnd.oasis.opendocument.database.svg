@@ -1,14 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>ODB — Database</title>
-  <path fill="#202024" d="M4 1h17v1h1v1h1v1h1v1h1v1h1v1h1v1h1v23H4z"/>
-  <path fill="#85858b" d="M4 1h17v1h-1v1H5v26H4z"/>
-  <path fill="#fffdf6" d="M5 2h15v7h7v20H5z"/>
-  <path fill="#60616a" d="M20 2h1v1h1v1h1v1h1v1h1v1h1v1h1v1h-7z"/>
-  <path fill="#e0dfdc" d="M21 4h1v1h1v1h1v1h1v1h-4z M5 29h22v1H5z"/>
-  <path fill="#345053" d="M6 5h12v3H6z M7 11h17v15H7z"/>
-  <path fill="#478187" d="M6 5h12v2H6z M8 12h15v13H8z"/>
-  <path fill="#b8ebef" d="M7 5h1v1H7z M9 5h1v1H9z M11 5h1v1h-1z"/>
-  <path fill="#b8ebef" fill-rule="evenodd" d="M11 12h9v1h2v10h-2v1h-9v-1H9V13h2z M11 14v2h9v-2z M11 18v1h9v-1z M11 21v1h9v-1z"/>
-  <path fill="#d8d8d5" d="M7 27h12v1H7z M21 27h3v1h-3z"/>
-  <path fill="#fffdf6" d="M6 23h20v6H6z"/><path fill="#211e28" d="M12 24h1v1h-1zM11 25h1v1h-1zM13 25h1v1h-1zM11 26h1v1h-1zM13 26h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM12 28h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM15 25h1v1h-1zM17 25h1v1h-1zM15 26h1v1h-1zM17 26h1v1h-1zM15 27h1v1h-1zM17 27h1v1h-1zM15 28h1v1h-1zM16 28h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM19 26h1v1h-1zM20 26h1v1h-1zM19 27h1v1h-1zM21 27h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1z"/>
+  <title>application-vnd.oasis.opendocument.database</title>
+  <path fill="#193e44" d="M3 7h16V5h2V4h7v3h2v2h1v20h-1v2H2v-2H1V9h2z"/>
+  <path fill="#337981" d="M3 8h17V6h2V5h5v3h2v2h1v18h-1v2H2V10h1z"/>
+  <path fill="#65b8b3" d="M3 8h2v21H3z M5 8h14v1H5z"/>
+  <path fill="#aee8df" d="M22 5h5v3h-5z"/>
+  <path fill="#193e44" d="M4 8h24v17h-24z"/>
+  <path fill="#e9ffff" d="M5 9h22v15h-22z"/>
+  <path fill="#193e44" d="M11 9h10v2h-10z M9 11h4v2h-4z M19 11h4v2h-4z M7 13h2v2h-2z M23 13h2v2h-2z M7 15h2v2h-2z M11 15h10v2h-10z M23 15h2v2h-2z M7 17h2v2h-2z M23 17h2v2h-2z M9 19h2v2h-2z M21 19h2v2h-2z M11 21h10v2h-10z"/>
+  <path fill="#337981" d="M9 15h2v2h-2z M21 15h2v2h-2z M11 19h10v2h-10z"/>
+  <path fill="#aee8df" d="M13 11h6v2h-6z M9 13h14v2h-14z M9 17h14v2h-14z"/>
+  <path fill="#aee8df" d="M10 25h2v1h-2z M9 26h1v1h-1z M12 26h1v1h-1z M9 27h1v1h-1z M12 27h1v1h-1z M9 28h1v1h-1z M12 28h1v1h-1z M10 29h2v1h-2z M14 25h3v1h-3z M14 26h1v1h-1z M17 26h1v1h-1z M14 27h1v1h-1z M17 27h1v1h-1z M14 28h1v1h-1z M17 28h1v1h-1z M14 29h3v1h-3z M19 25h3v1h-3z M19 26h1v1h-1z M22 26h1v1h-1z M19 27h3v1h-3z M19 28h1v1h-1z M22 28h1v1h-1z M19 29h3v1h-3z"/>
 </svg>

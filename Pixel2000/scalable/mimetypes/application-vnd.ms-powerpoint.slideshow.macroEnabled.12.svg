@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>PPSM — Presentation</title>
-  <path fill="#202024" d="M4 1h17v1h1v1h1v1h1v1h1v1h1v1h1v1h1v23H4z"/>
-  <path fill="#85858b" d="M4 1h17v1h-1v1H5v26H4z"/>
-  <path fill="#fffdf6" d="M5 2h15v7h7v20H5z"/>
-  <path fill="#60616a" d="M20 2h1v1h1v1h1v1h1v1h1v1h1v1h1v1h-7z"/>
-  <path fill="#e0dfdc" d="M21 4h1v1h1v1h1v1h1v1h-4z M5 29h22v1H5z"/>
-  <path fill="#8e2c1c" d="M6 5h12v3H6z M7 11h17v15H7z"/>
-  <path fill="#c35235" d="M6 5h12v2H6z M8 12h15v13H8z"/>
-  <path fill="#ffcfac" d="M7 5h1v1H7z M9 5h1v1H9z M11 5h1v1h-1z"/>
-  <path fill="#ffcfac" fill-rule="evenodd" d="M8 12h15v1H8z M8 22h15v1H8z M8 13h1v9H8z M22 13h1v9h-1z M14 23h3v2h2v1h-7v-1h2z M13 14h2v1h2v1h2v2h-2v1h-2v1h-2z"/>
-  <path fill="#d8d8d5" d="M7 27h12v1H7z M21 27h3v1h-3z"/>
-  <path fill="#fffdf6" d="M6 23h20v6H6z"/><path fill="#211e28" d="M9 24h1v1h-1zM10 24h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM9 27h1v1h-1zM9 28h1v1h-1zM13 24h1v1h-1zM14 24h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM13 27h1v1h-1zM13 28h1v1h-1zM18 24h1v1h-1zM19 24h1v1h-1zM17 25h1v1h-1zM18 26h1v1h-1zM19 27h1v1h-1zM17 28h1v1h-1zM18 28h1v1h-1zM21 24h1v1h-1zM23 24h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1z"/>
+  <title>application-vnd.ms-powerpoint.slideshow.macroEnabled.12</title>
+  <path fill="#562f21" d="M2 4h28v1h1v20h-2v2H27v4H5v-4H3v-2H1V5h1z"/>
+  <path fill="#a75b3b" d="M2 5h28v19h-2v2h-2v4H6v-4H4v-2H2z"/>
+  <path fill="#dc8b5f" d="M2 5h28v2H4v17H2z"/>
+  <path fill="#ffd1ad" d="M8 6h16v1H8z"/>
+  <path fill="#562f21" d="M4 7h24v18h-24z"/>
+  <path fill="#fff0e3" d="M5 8h22v16h-22z"/>
+  <path fill="#562f21" d="M7 9h18v2h-18z M7 11h2v2h-2z M23 11h2v2h-2z M7 13h2v2h-2z M23 13h2v2h-2z M7 15h2v2h-2z M23 15h2v2h-2z M7 17h18v2h-18z M13 19h6v2h-6z M11 21h4v2h-4z M17 21h4v2h-4z"/>
+  <path fill="#a75b3b" d="M11 13h4v2h-4z M9 15h6v2h-6z"/>
+  <path fill="#ffd37d" d="M15 11h2v2h-2z"/>
+  <path fill="#ffd1ad" d="M9 11h6v2h-6z M17 11h6v2h-6z M9 13h2v2h-2z M15 13h8v2h-8z M15 15h8v2h-8z"/>
+  <path fill="#ffd1ad" d="M6 25h3v1h-3z M6 26h1v1h-1z M9 26h1v1h-1z M6 27h3v1h-3z M6 28h1v1h-1z M6 29h1v1h-1z M11 25h3v1h-3z M11 26h1v1h-1z M14 26h1v1h-1z M11 27h3v1h-3z M11 28h1v1h-1z M11 29h1v1h-1z M17 25h3v1h-3z M16 26h1v1h-1z M17 27h2v1h-2z M19 28h1v1h-1z M16 29h3v1h-3z M21 25h1v1h-1z M25 25h1v1h-1z M21 26h2v1h-2z M24 26h2v1h-2z M21 27h1v1h-1z M23 27h1v1h-1z M25 27h1v1h-1z M21 28h1v1h-1z M25 28h1v1h-1z M21 29h1v1h-1z M25 29h1v1h-1z"/>
 </svg>
