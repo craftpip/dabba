@@ -68,15 +68,6 @@ cc.arduino.IDE2
 cervisia
 chat.rocket.RocketChat
 choqok
-chrome-aeglfngeholbhgjgemhmfcnlpddebmjf-Default
-chrome-caidcmannjgahlnbpmidmiecjcoiiigg-Default
-chrome-cinhimbnkkaeohfgghhklpknlkffjgod-Default
-chrome-comkdlimbkhemidbbpchhepidbmjpnhh-Default
-chrome-fnghjoadaepmmecgjnmamlecfglakgjc-Default
-chrome-ibblmnobmgdmpoeblocemifbpglakpoi-Default
-chrome-kajebgjangihfbkjfejcanhanjmmbcfd-Default
-chrome-lodlkdfmihgonocnmddehnfgiljnadcf-Default
-chrome-okkolgldfknecfjnhhglfopimelbaceh-Default
 chromium
 cockos-reaper
 com.anydesk.Anydesk

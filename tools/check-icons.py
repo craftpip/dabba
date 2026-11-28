@@ -254,6 +254,16 @@ MAX_APP_COLOURS = 6
 LEGACY_STYLE = set((Path(__file__).resolve().parent / "legacy-style.txt").read_text().split())
 
 
+# Browser web apps and extensions (chrome-<id>-Default and the like) are out
+# of scope: never draw them.
+BROWSER_WEBAPP = re.compile(r"(chrome|msedge|brave|chromium)-[a-p]{32}-.*")
+
+
+def check_scope(path):
+    if BROWSER_WEBAPP.fullmatch(path.stem):
+        raise ValueError("browser web app/extension icon; these are out of scope, git rm it")
+
+
 def check_style(path):
     """Fail app icons with more than MAX_APP_COLOURS colours or any lone pixel."""
     if path.stem in LEGACY_STYLE or path.is_symlink():
@@ -304,6 +314,7 @@ def main():
             check(path)
             check_tile(path)
             check_style(path)
+            check_scope(path)
         except (OSError, ET.ParseError, ValueError) as error:
             print(f"{path.name}: {error}", file=sys.stderr)
             failures += 1
