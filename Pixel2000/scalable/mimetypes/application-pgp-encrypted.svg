@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-pgp-encrypted</title>
-  <path fill="#273744" d="M4 1h17v1h2v2h2v2h2v2h2v2h1v20h-1v1H3v-1H2V3h2z"/>
-  <path fill="#536b7c" d="M4 2h17v8h8v20H3V4h1z"/>
-  <path fill="#8aafbd" d="M4 2h17v1H5v26H3V4h1z"/>
-  <path fill="#bddae5" d="M22 3h1v2h2v2h2v2h2v1h-7z"/>
-  <path fill="#273744" d="M4 8h24v17h-24z"/>
-  <path fill="#f0f8f7" d="M5 9h22v15h-22z"/>
-  <path fill="#273744" d="M11 9h10v2h-10z M11 11h2v2h-2z M19 11h2v2h-2z M11 13h2v2h-2z M19 13h2v2h-2z M9 15h14v2h-14z M9 17h2v2h-2z M21 17h2v2h-2z M9 19h2v2h-2z M15 19h2v2h-2z M21 19h2v2h-2z M9 21h14v2h-14z"/>
-  <path fill="#ffd37d" d="M11 17h10v2h-10z M11 19h4v2h-4z M17 19h4v2h-4z"/>
-  <path fill="#bddae5" d="M13 11h6v2h-6z M13 13h6v2h-6z"/>
-  <path fill="#bddae5" d="M9 25h3v1h-3z M9 26h1v1h-1z M12 26h1v1h-1z M9 27h3v1h-3z M9 28h1v1h-1z M9 29h1v1h-1z M15 25h3v1h-3z M14 26h1v1h-1z M14 27h1v1h-1z M16 27h2v1h-2z M14 28h1v1h-1z M17 28h1v1h-1z M15 29h3v1h-3z M19 25h3v1h-3z M19 26h1v1h-1z M22 26h1v1h-1z M19 27h3v1h-3z M19 28h1v1h-1z M19 29h1v1h-1z"/>
+  <path fill="#193e44" d="M4 1h17v1h2v2h2v2h2v2h2v2h1v20h-1v1H3v-1H2V3h2z"/>
+  <path fill="#337981" d="M4 2h17v8h8v20H3V4h1z"/>
+  <path fill="#65b8b3" d="M4 2h17v1H5v26H3V4h1z"/>
+  <path fill="#aee8df" d="M22 3h1v2h2v2h2v2h2v1h-7z"/>
+  <path fill="#193e44" d="M4 8h24v16h-24z"/>
+  <path fill="#e9ffff" d="M5 9h22v14h-22z"/>
+  <path fill="#337981" d="M7 11h9v2h-9z M7 15h7v2h-7z M7 19h5v2h-5z"/>
+  <path fill="#193e44" d="M20 10h4v2h2v5h1v6H15v-6h1v-5h2v-2h2z"/>
+  <path fill="#aee8df" d="M18 13h6v4h-6z"/>
+  <path fill="#ffd37d" d="M16 18h10v4h-10z"/>
+  <path fill="#193e44" d="M20 19h2v3h-2z"/>
+  <path fill="#aee8df" d="M9 25h3v1h-3z M9 26h1v1h-1z M12 26h1v1h-1z M9 27h3v1h-3z M9 28h1v1h-1z M9 29h1v1h-1z M15 25h3v1h-3z M14 26h1v1h-1z M14 27h1v1h-1z M16 27h2v1h-2z M14 28h1v1h-1z M17 28h1v1h-1z M15 29h3v1h-3z M19 25h3v1h-3z M19 26h1v1h-1z M22 26h1v1h-1z M19 27h3v1h-3z M19 28h1v1h-1z M19 29h1v1h-1z"/>
 </svg>

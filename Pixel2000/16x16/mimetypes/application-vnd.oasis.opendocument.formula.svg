@@ -4,8 +4,8 @@
   <path fill="#784d9b" d="M4 2h17v8h8v20H3V4h1z"/>
   <path fill="#aa77cb" d="M4 2h17v1H5v26H3V4h1z"/>
   <path fill="#deb8ef" d="M22 3h1v2h2v2h2v2h2v1h-7z"/>
-  <path fill="#3a2452" d="M4 8h24v17h-24z"/>
-  <path fill="#f9efff" d="M5 9h22v15h-22z"/>
-  <path fill="#3a2452" d="M7 9h16v2h-16z M9 11h4v2h-4z M11 13h4v2h-4z M13 15h4v2h-4z M11 17h4v2h-4z M9 19h4v2h-4z M7 21h16v2h-16z"/>
+  <path fill="#3a2452" d="M4 8h24v16h-24z"/>
+  <path fill="#f9efff" d="M5 9h22v14h-22z"/>
+  <path fill="#784d9b" d="M9 10h15v3H14v2h2v2h2v2h-2v1h8v2H9v-3h2v-2h2v-1h-2v-2H9z"/>
   <path fill="#deb8ef" d="M10 25h2v1h-2z M9 26h1v1h-1z M12 26h1v1h-1z M9 27h1v1h-1z M12 27h1v1h-1z M9 28h1v1h-1z M12 28h1v1h-1z M10 29h2v1h-2z M14 25h3v1h-3z M14 26h1v1h-1z M17 26h1v1h-1z M14 27h1v1h-1z M17 27h1v1h-1z M14 28h1v1h-1z M17 28h1v1h-1z M14 29h3v1h-3z M19 25h4v1h-4z M19 26h1v1h-1z M19 27h3v1h-3z M19 28h1v1h-1z M19 29h1v1h-1z"/>
 </svg>
