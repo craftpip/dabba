@@ -201,6 +201,14 @@ def covered_cells(text):
     """Cells of the 32 grid painted by any path (rectilinear paths only)."""
     cells = set()
     for data in re.findall(r'\sd="([^"]+)"', text):
+        cells |= path_cells(data)
+    return cells
+
+
+def path_cells(data):
+    """Cells painted by one rectilinear path's data."""
+    cells = set()
+    if True:
         for sub in re.findall(r"M[^M]*", data):
             x = y = 0
             pts = []
@@ -226,6 +234,38 @@ def covered_cells(text):
                 for x0, x1 in zip(xs[::2], xs[1::2]):
                     cells.update((cx, cy) for cx in range(x0, x1))
     return cells
+
+
+def colour_cells(text):
+    """cell -> colour, painting the paths in document order."""
+    grid = {}
+    for fill, data in re.findall(r'<path[^>]*?fill="(#[0-9a-fA-F]+)"[^>]*?\sd="([^"]+)"', text):
+        for cell in path_cells(data):
+            grid[cell] = fill.lower()
+    return grid
+
+
+# The Obsidian icon sets the style: few colours in big flat faces, no lone
+# pixels (a pixel with no same-coloured neighbour reads as noise), and an
+# outline in a dark shade of the icon's own colour.
+MAX_APP_COLOURS = 6
+# App icons drawn before that style. Each one is being redrawn; remove its
+# name here when it is. Never add a new icon to this list.
+LEGACY_STYLE = set((Path(__file__).resolve().parent / "legacy-style.txt").read_text().split())
+
+
+def check_style(path):
+    """Fail app icons with more than MAX_APP_COLOURS colours or any lone pixel."""
+    if path.stem in LEGACY_STYLE or path.is_symlink():
+        return
+    grid = colour_cells(path.read_text())
+    colours = set(grid.values())
+    if len(colours) > MAX_APP_COLOURS:
+        raise ValueError(f"uses {len(colours)} colours; the house style allows {MAX_APP_COLOURS} in flat faces")
+    lone = [(x, y) for (x, y), c in grid.items()
+            if all(grid.get((x + dx, y + dy)) != c for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))]
+    if lone:
+        raise ValueError(f"{len(lone)} lone pixel(s), first at {lone[0]}; merge each into a face of 2+ pixels")
 
 
 def check_tile(path):
@@ -263,6 +303,7 @@ def main():
         try:
             check(path)
             check_tile(path)
+            check_style(path)
         except (OSError, ET.ParseError, ValueError) as error:
             print(f"{path.name}: {error}", file=sys.stderr)
             failures += 1
