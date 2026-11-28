@@ -25,8 +25,6 @@ accessories-calculator
 accessories-character-map
 accessories-text-editor
 activity-log-manager
-akregator
-alligator
 amarok
 android-studio
 apper
@@ -53,7 +51,6 @@ baloo
 bitwarden
 blender
 blinken
-blogilo
 bomber
 bovo
 brave-browser
@@ -134,7 +131,6 @@ elisa
 emacs
 eu.betterbird.Betterbird
 eu.opencloud.desktop.opencloud
-falkon
 filelight
 fingerprint-gui
 firefox
@@ -200,7 +196,6 @@ kapman
 kapptemplate
 kate
 katomic
-kblogger
 kbreakout
 kcachegrind
 kcolorchooser
@@ -219,7 +214,6 @@ keyboard-input-method
 kfind
 kfontview
 kgeography
-kget
 khangman
 kig
 kile
@@ -245,7 +239,6 @@ knetattach
 knights
 kolf
 kompare
-konqueror
 kontact
 konversation
 kopete
@@ -290,7 +283,6 @@ lokalize
 lutris
 mainline
 me.iepure.devtoolbox
-medu-waveform-outlined
 meeting-organizer
 microsoft-edge
 mini.xterm
@@ -348,7 +340,6 @@ org.shotcut.Shotcut
 org.synfig.SynfigStudio
 org.telegram.desktop
 org.upscayl.Upscayl
-org.videolan.VLC
 org.vinegarhq.Sober
 org.vinegarhq.Vinegar
 org.xfce.appfinder
@@ -370,7 +361,6 @@ preferences-system-network
 puremaps
 pwsp
 qbittorrent
-rekonq
 rest.insomnia.Insomnia
 rocs
 saxon
