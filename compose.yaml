@@ -1,27 +1,23 @@
-# Serves the icon browser on the LAN at http://<this-machine>:8420/
+# Development site with the review test bench, on the LAN at
+# http://<this-machine>:8420/
 #   python3 tools/build-site.py    # (re)build _site/; changes show up on reload
 #   docker compose up -d           # start; restarts on boot until `docker compose down`
-# The whole repo is mounted (read-only) because build-site.py replaces _site/
-# itself; mounting _site/ directly would keep serving the deleted folder.
+# The repo is mounted read-only (build-site.py replaces _site/ itself, so
+# mounting _site/ alone would keep serving the deleted folder). Only review/,
+# where "redo" marks are saved, is writable. The public GitHub Pages build has
+# no review API, so it never shows the review controls.
 services:
   site:
-    image: nginx:1.27-alpine
+    image: python:3.12-slim
     container_name: pixel2000-site
     restart: unless-stopped
+    user: "1000:1000"
+    environment:
+      TZ: Asia/Kolkata
     ports:
-      - "8420:80"
+      - "8420:8420"
     volumes:
       - ./:/srv/pixel2000:ro
-    configs:
-      - source: site_conf
-        target: /etc/nginx/conf.d/default.conf
-
-configs:
-  site_conf:
-    content: |
-      server {
-        listen 80;
-        root /srv/pixel2000/_site;
-        index index.html;
-        location / { try_files $$uri $$uri/ =404; }
-      }
+      - /etc/localtime:/etc/localtime:ro
+      - ./review:/srv/pixel2000/review
+    command: ["python3", "/srv/pixel2000/tools/review-server.py", "--port", "8420"]
