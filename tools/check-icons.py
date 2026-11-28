@@ -177,6 +177,66 @@ def check_markup():
     return errors
 
 
+# App icons whose real logo is itself a square, so a full tile is the logo.
+# Anything else must be drawn as the emblem alone, not on a square backplate.
+TILE_LOGOS = {
+    # Adobe's app logos are coloured squares with a two-letter mark.
+    "AdobeAfterEffect", "AdobeAnimate", "AdobeAudition", "AdobeBridge",
+    "AdobeCharacterAnimator", "AdobeDreamweaver", "AdobeFlash", "AdobeIllustrator",
+    "AdobeIncopy", "AdobeIndesign", "AdobeLightroom", "AdobeLightroomClassic",
+    "AdobeMediaEncoder", "AdobePhotoshop", "AdobePremierePro", "AdobePremiereRush",
+    "AdobeReader", "AdobeXD",
+    # Apps whose own logo is a rounded square.
+    "com.github.IsmaelMartinez.teams_for_linux", "com.logseq.Logseq",
+    "com.mitchellh.ghostty", "com.teamviewer.TeamViewer", "com.vivaldi.Vivaldi",
+    "cursor", "dev.warp.Warp", "dev.zed.Zed", "io.anytype.anytype",
+    "io.qt.QtCreator", "net.cozic.joplin_desktop", "org.filezillaproject.Filezilla",
+    "org.wezfurlong.wezterm", "wps-office2019-kprometheus",
+    # The object itself is rectangular: a circuit board, a monitor, a window.
+    "hwinfo", "tools-report-bug", "utilities-log-viewer",
+}
+
+
+def covered_cells(text):
+    """Cells of the 32 grid painted by any path (rectilinear paths only)."""
+    cells = set()
+    for data in re.findall(r'\sd="([^"]+)"', text):
+        for sub in re.findall(r"M[^M]*", data):
+            x = y = 0
+            pts = []
+            for command, args in PATH_COMMAND.findall(sub):
+                nums = [int(n) for n in INTEGER.findall(args)]
+                if command == "M":
+                    x, y = nums[0], nums[1]
+                elif command == "h":
+                    x += nums[0]
+                elif command == "v":
+                    y += nums[0]
+                elif command == "H":
+                    x = nums[0]
+                elif command == "V":
+                    y = nums[0]
+                else:
+                    continue
+                pts.append((x, y))
+            edges = [(a, b) for a, b in zip(pts, pts[1:] + pts[:1]) if a[0] == b[0] and a[1] != b[1]]
+            for cy in range(32):
+                py = cy + .5
+                xs = sorted(a[0] for a, b in edges if min(a[1], b[1]) < py < max(a[1], b[1]))
+                for x0, x1 in zip(xs[::2], xs[1::2]):
+                    cells.update((cx, cy) for cx in range(x0, x1))
+    return cells
+
+
+def check_tile(path):
+    """Fail app icons that sit on a full square tile (3..28 all painted)."""
+    if path.stem in TILE_LOGOS or path.is_symlink():
+        return
+    cells = covered_cells(path.read_text())
+    if all((x, y) in cells for x in range(3, 29) for y in range(3, 29)):
+        raise ValueError("drawn on a square tile; draw the emblem alone, or add a real box logo to TILE_LOGOS")
+
+
 def main():
     paths = sorted(path for path in APPS.glob("*.svg") if path.name not in TRAY_EXCEPTIONS)
     links = []
@@ -202,6 +262,7 @@ def main():
     for path in paths:
         try:
             check(path)
+            check_tile(path)
         except (OSError, ET.ParseError, ValueError) as error:
             print(f"{path.name}: {error}", file=sys.stderr)
             failures += 1
