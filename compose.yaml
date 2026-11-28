@@ -1,0 +1,12 @@
+# Serves the icon browser on the LAN at http://<this-machine>:8420/
+#   python3 tools/build-site.py    # (re)build _site/; changes show up on reload
+#   docker compose up -d           # start; restarts on boot until `docker compose down`
+services:
+  site:
+    image: nginx:1.27-alpine
+    container_name: pixel2000-site
+    restart: unless-stopped
+    ports:
+      - "8420:80"
+    volumes:
+      - ./_site:/usr/share/nginx/html:ro
