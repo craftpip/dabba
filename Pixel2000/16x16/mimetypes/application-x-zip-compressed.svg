@@ -1,8 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
-  <title>ZIP — Archive</title>
-  <path fill="#392817" d="M0 6h2V4h2V2h12v12h-2v2H0z"/>
-  <path fill="#fff1c4" d="M1 7h14v8H1z"/>
-  <path fill="#d08b34" d="M2 6h12v2H2z"/>
-  <path fill="#fff1c4" d="M0 8h16v7H0z"/>
-  <path fill="#241e28" d="M3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM5 10h1v1h-1zM4 11h1v1h-1zM3 12h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM8 10h1v1h-1zM8 11h1v1h-1zM8 12h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM11 10h1v1h-1zM13 10h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM11 12h1v1h-1zM11 13h1v1h-1z"/>
+  <title>ZIP archive</title>
+  <path fill="#482714" d="M4 1h8v1h2v2h1v9h-1v1h-2v1H4v-1H2v-1H1V4h1V2h2z"/>
+  <path fill="#ad641f" d="M4 2h8v1h2v9h-1v1h-2v1H5v-1H3v-1H2V4h1V3h1z"/>
+  <path fill="#d18b35" d="M4 2h8v1H4z M3 3h2v2H3z"/>
+  <path fill="#ffdb88" d="M5 4h6v1H5z"/>
+  <path fill="#482714" d="M2 5h12v9h-12z"/>
+  <path fill="#fff1c5" d="M3 6h10v7h-10z"/>
+  <path fill="#ad641f" d="M5 7h1v5h-1z M10 7h1v5h-1z"/>
+  <path fill="#482714" d="M6 7h2v1h-2z M8 8h2v1h-2z M6 9h2v1h-2z M6 10h4v3h-4z"/>
+  <path fill="#d18b35" d="M7 11h2v1h-2z"/>
 </svg>
