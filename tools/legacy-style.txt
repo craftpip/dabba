@@ -74,7 +74,6 @@ com.anydesk.Anydesk
 com.axosoft.GitKraken
 com.discordapp.Discord
 com.dropbox.Client
-com.getmailspring.Mailspring
 com.getpostman.Postman
 com.github.Murmele.Gittyup
 com.github.PintaProject.Pinta
@@ -93,7 +92,6 @@ com.rafaelmardojai.Blanket
 com.rawtherapee.RawTherapee
 com.skype.Client
 com.sublimemerge.App
-com.teamviewer.TeamViewer
 com.usebottles.bottles
 com.usebruno.Bruno
 com.vscodium.codium
@@ -249,10 +247,8 @@ kteatime
 ktimer
 ktimetracker
 ktip
-ktnef
 ktorrent
 ktrip
-kube-mail
 kubuntu-manage-software
 kubuntu-web-link
 kuiviewer
@@ -302,7 +298,6 @@ org.freedesktop.Piper
 org.gnome.Boxes
 org.gnome.Builder
 org.gnome.Calculator
-org.gnome.Evolution
 org.gnucash.GnuCash
 org.inkscape.Inkscape
 org.jeffvli.feishin
@@ -363,7 +358,6 @@ semi-starred-rtl
 sharedlib
 showfoto
 showinfo
-signal-desktop
 skanpage
 skladnik
 skrooge
