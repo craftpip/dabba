@@ -1,0 +1,503 @@
+# app icon name<TAB>group in the icon explorer (see tools/groups.py APP_GROUPS)
+1password	System & utilities
+AdobeAfterEffect	Audio & video
+AdobeAnimate	Graphics & photo
+AdobeAudition	Audio & video
+AdobeBridge	Graphics & photo
+AdobeCharacterAnimator	Graphics & photo
+AdobeDreamweaver	Graphics & photo
+AdobeFlash	Graphics & photo
+AdobeIllustrator	Graphics & photo
+AdobeIncopy	Graphics & photo
+AdobeIndesign	Graphics & photo
+AdobeLightroom	Graphics & photo
+AdobeLightroomClassic	Graphics & photo
+AdobeMediaEncoder	Audio & video
+AdobePhotoshop	Graphics & photo
+AdobePremierePro	Audio & video
+AdobePremiereRush	Audio & video
+AdobeReader	Office & notes
+AdobeXD	Graphics & photo
+Alacritty	System & utilities
+DV_Resolve	Audio & video
+Nextcloud	System & utilities
+Zoom	Internet & chat
+accessories-calculator	Generic app icons
+accessories-character-map	Generic app icons
+accessories-text-editor	Generic app icons
+activity-log-manager	System & utilities
+akregator	Internet & chat
+alligator	Internet & chat
+amarok	Audio & video
+android-studio	Development
+apper	System & utilities
+application-x-executable	Generic app icons
+applications-all	Generic app icons
+applications-development	Generic app icons
+applications-education	Generic app icons
+applications-education-language	Generic app icons
+applications-education-mathematics	Generic app icons
+applications-education-science	Generic app icons
+applications-engineering	Generic app icons
+applications-games	Generic app icons
+applications-graphics	Generic app icons
+applications-internet	Generic app icons
+applications-multimedia	Generic app icons
+applications-office	Generic app icons
+applications-science	Generic app icons
+applications-system	Generic app icons
+applications-utilities	Generic app icons
+ardour	Audio & video
+artikulate	Education & science
+aseprite	Graphics & photo
+audacity	Audio & video
+audio-input-microphone	Generic app icons
+balena-etcher	System & utilities
+baloo	System & utilities
+bitwarden	System & utilities
+blender	Graphics & photo
+blinken	Education & science
+blogilo	Internet & chat
+bomber	Games
+bovo	Games
+brave-browser	Internet & chat
+breeze-settings	System & utilities
+buho	Audio & video
+calamares	System & utilities
+calindori	Office & notes
+call-incoming	Generic app icons
+call-missed	Generic app icons
+call-outgoing	Generic app icons
+calligrakarbon	Office & notes
+calligrakexi	Office & notes
+calligraplanwork	Office & notes
+calligrawords	Office & notes
+cantor	Education & science
+cc.arduino.IDE2	Development
+cervisia	Development
+chat.rocket.RocketChat	Internet & chat
+choqok	Internet & chat
+chrome-aeglfngeholbhgjgemhmfcnlpddebmjf-Default	Internet & chat
+chrome-caidcmannjgahlnbpmidmiecjcoiiigg-Default	Internet & chat
+chrome-cinhimbnkkaeohfgghhklpknlkffjgod-Default	Internet & chat
+chrome-comkdlimbkhemidbbpchhepidbmjpnhh-Default	Internet & chat
+chrome-fnghjoadaepmmecgjnmamlecfglakgjc-Default	Internet & chat
+chrome-hnpfjngllnobngcgfapefoaidbinmjnm-Default	Internet & chat
+chrome-ibblmnobmgdmpoeblocemifbpglakpoi-Default	Internet & chat
+chrome-kajebgjangihfbkjfejcanhanjmmbcfd-Default	Internet & chat
+chrome-lodlkdfmihgonocnmddehnfgiljnadcf-Default	Internet & chat
+chrome-okkolgldfknecfjnhhglfopimelbaceh-Default	Internet & chat
+chromium	Internet & chat
+claude-desktop	Development
+cockos-reaper	Audio & video
+com.anydesk.Anydesk	Internet & chat
+com.axosoft.GitKraken	Development
+com.bitwig.BitwigStudio	Audio & video
+com.calibre_ebook.calibre	Office & notes
+com.discordapp.Discord	Internet & chat
+com.dropbox.Client	Office & notes
+com.getmailspring.Mailspring	Internet & chat
+com.getpostman.Postman	Development
+com.gexperts.Tilix	System & utilities
+com.github.IsmaelMartinez.teams_for_linux	Internet & chat
+com.github.Murmele.Gittyup	Development
+com.github.PintaProject.Pinta	Graphics & photo
+com.github.jeromerobert.pdfarranger	Office & notes
+com.github.xournalpp.xournalpp	Office & notes
+com.heroicgameslauncher.hgl	Games
+com.libretro.RetroArch	Games
+com.logseq.Logseq	Office & notes
+com.mattermost.Desktop	Internet & chat
+com.mitchellh.ghostty	System & utilities
+com.nextcloud.desktopclient.nextcloud	System & utilities
+com.obsproject.Studio	Audio & video
+com.orama_interactive.Pixelorama	Graphics & photo
+com.penpot.Penpot	Graphics & photo
+com.protonvpn.www	Internet & chat
+com.rafaelmardojai.Blanket	Audio & video
+com.rawtherapee.RawTherapee	Graphics & photo
+com.rustdesk.RustDesk	System & utilities
+com.skype.Client	Internet & chat
+com.sublimemerge.App	Development
+com.teamviewer.TeamViewer	Internet & chat
+com.usebottles.bottles	System & utilities
+com.usebruno.Bruno	Development
+com.vivaldi.Vivaldi	Internet & chat
+com.vscodium.codium	Development
+com.zettlr.Zettlr	Office & notes
+crash-report	Generic app icons
+crow-translate	Office & notes
+cs2	Games
+cursor	Development
+cuttlefish	Graphics & photo
+data-error	Generic app icons
+data-success	Generic app icons
+data-warning	Generic app icons
+dbeaver	Development
+dev.warp.Warp	Development
+dev.zed.Zed	Development
+dialog-error	Generic app icons
+dialog-information	Generic app icons
+dialog-password	Generic app icons
+dialog-positive	Generic app icons
+dialog-question	Generic app icons
+dialog-warning	Generic app icons
+digikam	Graphics & photo
+display-im7.q16	Graphics & photo
+docker-desktop	Development
+dragonplayer	Audio & video
+driver-manager	System & utilities
+dsnote	Audio & video
+elisa	Audio & video
+emacs	Development
+eu.betterbird.Betterbird	Internet & chat
+eu.opencloud.desktop.opencloud	System & utilities
+falkon	Internet & chat
+fifteenpuzzle	Games
+filelight	System & utilities
+fingerprint-gui	System & utilities
+firefox	Internet & chat
+firewall-config	System & utilities
+fr.free.Homebank	Office & notes
+fr.handbrake.ghb	Audio & video
+fr.natron.Natron	Graphics & photo
+gcompris-qt	Education & science
+gimp	Graphics & photo
+git-cola	Development
+google-chrome	Internet & chat
+granatier	Games
+gvim	System & utilities
+gwenview	Graphics & photo
+haruna	Audio & video
+help-browser	Generic app icons
+homerun	System & utilities
+htop	System & utilities
+hwinfo	System & utilities
+ibus-setup	System & utilities
+im.riot.Riot	Internet & chat
+image-missing	Generic app icons
+image-viewer	Generic app icons
+internet-mail	Generic app icons
+internet-telephony	Generic app icons
+internet-web-browser	Generic app icons
+io.anytype.anytype	System & utilities
+io.appflowy.AppFlowy	Office & notes
+io.beekeeperstudio.Studio	Development
+io.github.Figma_Linux.figma_linux	Graphics & photo
+io.github.peazip.PeaZip	System & utilities
+io.github.shiftey.Desktop	Development
+io.hoppscotch.Hoppscotch	Development
+io.lmms.LMMS	Audio & video
+io.mrarm.mcpelauncher	Games
+io.podman_desktop.PodmanDesktop	Development
+io.qt.QtCreator	Development
+it.mijorus.gearlever	System & utilities
+jetbrains-aqua	Development
+jetbrains-clion	Development
+jetbrains-datagrip	Development
+jetbrains-dataspell	Development
+jetbrains-fleet	Development
+jetbrains-gateway	Development
+jetbrains-goland	Development
+jetbrains-idea	Development
+jetbrains-mps	Development
+jetbrains-phpstorm	Development
+jetbrains-pycharm	Development
+jetbrains-rider	Development
+jetbrains-rubymine	Development
+jetbrains-rustrover	Development
+jetbrains-toolbox	Development
+jetbrains-webstorm	Development
+jetbrains-writerside	Development
+juk	Audio & video
+juliabackend	Development
+k3b	Audio & video
+kaddressbook	Office & notes
+kaffeine	Audio & video
+kajongg	Games
+kalarm	System & utilities
+kalgebra	Education & science
+kalgebrabackend	Development
+kalzium	Education & science
+kamoso	Audio & video
+kanagram	Education & science
+kapman	Games
+kapptemplate	Development
+kate	Development
+katomic	Games
+kblackbox	Games
+kblocks	Games
+kblogger	Internet & chat
+kbreakout	Games
+kbruch	Education & science
+kcachegrind	Development
+kcolorchooser	Graphics & photo
+kde	Generic app icons
+kde-frameworks	Generic app icons
+kde-im-log-viewer	Internet & chat
+kdeapp	Generic app icons
+kdeconnect	Internet & chat
+kdenlive	Audio & video
+kdesrc-build	Development
+kdesvn	Development
+kdevelop	Development
+kdf	System & utilities
+kdiamond	Games
+keepassxc	System & utilities
+keyboard-input-method	Generic app icons
+kfind	System & utilities
+kfloppy	System & utilities
+kfontview	System & utilities
+kfourinline	Games
+kgeography	Education & science
+kget	Internet & chat
+khangman	Education & science
+kig	Education & science
+kile	Office & notes
+kimagemapeditor	Development
+kipi-dngconverter	Graphics & photo
+kipi-expoblending	Graphics & photo
+kipi-panorama	Graphics & photo
+kirigami-gallery	Development
+kiriki	Games
+kirogi	Graphics & photo
+kiten	Education & science
+kitty	System & utilities
+kjumpingcube	Games
+kleopatra	System & utilities
+klines	Games
+klipper	System & utilities
+kmag	System & utilities
+kmahjongg	Games
+kmail	Internet & chat
+kmenuedit	System & utilities
+kmines	Games
+kmix	Audio & video
+kmouth	System & utilities
+kmplayer	Audio & video
+kmplot	Education & science
+kmymoney	Office & notes
+knetattach	Internet & chat
+knights	Games
+knotes	Office & notes
+kolf	Games
+kompare	Development
+konqueror	Internet & chat
+kontact	Internet & chat
+konversation	Internet & chat
+kopete	Internet & chat
+korg-todo	Office & notes
+korgac	Office & notes
+kpat	Games
+kphotoalbum	Graphics & photo
+krdc	Internet & chat
+krename	System & utilities
+krita	Graphics & photo
+kronometer	System & utilities
+kruler	Graphics & photo
+krusader_root	System & utilities
+krusader_user	System & utilities
+kshisen	Games
+ksirk	Games
+kstars	Education & science
+ksudoku	Games
+kteatime	System & utilities
+ktimer	System & utilities
+ktimetracker	Office & notes
+ktip	System & utilities
+ktnef	Internet & chat
+ktorrent	Internet & chat
+ktrip	Internet & chat
+kube-mail	Internet & chat
+kubuntu-manage-software	System & utilities
+kubuntu-web-link	System & utilities
+kuiviewer	Development
+kuser	System & utilities
+kwalletmanager	System & utilities
+kwave	Audio & video
+kwikdisk	System & utilities
+kwin	KDE & Plasma
+kwrite	System & utilities
+kxstitch	Graphics & photo
+labplot	Development
+latte-dock	System & utilities
+libreoffice-base	Office & notes
+libreoffice-calc	Office & notes
+libreoffice-draw	Graphics & photo
+libreoffice-impress	Office & notes
+libreoffice-math	Education & science
+libreoffice-startcenter	Office & notes
+libreoffice-writer	Office & notes
+lokalize	Development
+lutris	Games
+mainline	System & utilities
+me.iepure.devtoolbox	Development
+medu-waveform-outlined	Audio & video
+meeting-organizer	Office & notes
+microsoft-edge	Internet & chat
+mini.xterm	System & utilities
+minuet	Education & science
+mpv	Audio & video
+multimedia-volume-control	Audio & video
+muon	System & utilities
+mysql-workbench	Development
+net.codeindustry.MasterPDFEditor	Office & notes
+net.cozic.joplin_desktop	Office & notes
+net.pcsx2.PCSX2	Games
+net.scribus.Scribus	Graphics & photo
+non-starred	Generic app icons
+nota	Office & notes
+ntfs-config	System & utilities
+nvim	System & utilities
+nvtop	System & utilities
+obsidian	Office & notes
+octave	Education & science
+octavebackend	Development
+okteta	System & utilities
+okular	Graphics & photo
+oneko_cat	Games
+opera	Internet & chat
+org.apache.netbeans	Development
+org.darktable.Darktable	Graphics & photo
+org.eclipse.Java	Development
+org.filezillaproject.Filezilla	Internet & chat
+org.freecad.FreeCAD	Education & science
+org.freedesktop.Piper	System & utilities
+org.gnome.Boxes	Development
+org.gnome.Builder	Development
+org.gnome.Calculator	System & utilities
+org.gnome.Evolution	Internet & chat
+org.gnome.meld	Development
+org.gnucash.GnuCash	Office & notes
+org.godotengine.Godot	Development
+org.inkscape.Inkscape	Graphics & photo
+org.jeffvli.feishin	Audio & video
+org.kde.ark	KDE & Plasma
+org.kde.dolphin	KDE & Plasma
+org.kde.filelight	KDE & Plasma
+org.kde.kclock	KDE & Plasma
+org.kde.kolourpaint	Graphics & photo
+org.kde.kongress	Office & notes
+org.kde.kontrast	Graphics & photo
+org.kde.ktouch	Education & science
+org.kde.merkuro.calendar	Office & notes
+org.kde.neochat	Internet & chat
+org.kde.neochat.tray	Internet & chat
+org.kde.qrca	Audio & video
+org.kde.yakuake	KDE & Plasma
+org.librecad.librecad	Graphics & photo
+org.mypaint.MyPaint	Graphics & photo
+org.nongnu.lingot	Audio & video
+org.onlyoffice.desktopeditors	Office & notes
+org.openscad.OpenSCAD	Graphics & photo
+org.openshot.OpenShot	Audio & video
+org.pgadmin.pgadmin4	Development
+org.ppsspp.PPSSPP	Games
+org.remmina.Remmina	Internet & chat
+org.shotcut.Shotcut	Audio & video
+org.synfig.SynfigStudio	Graphics & photo
+org.telegram.desktop	Internet & chat
+org.upscayl.Upscayl	Graphics & photo
+org.videolan.VLC	Audio & video
+org.vinegarhq.Sober	Games
+org.vinegarhq.Vinegar	Games
+org.wezfurlong.wezterm	System & utilities
+org.wireshark.Wireshark	Internet & chat
+org.xfce.appfinder	System & utilities
+org.zotero.Zotero	Education & science
+parley	Education & science
+partitionmanager	System & utilities
+phonon-gstreamer	Audio & video
+photolayoutseditor	Graphics & photo
+planetkde	Internet & chat
+plank	System & utilities
+plasma-browser-integration	Internet & chat
+plasma-media-center	Audio & video
+plasma-mobile-phone	System & utilities
+plasma-nano	System & utilities
+plasmadiscover	System & utilities
+plasmavault	System & utilities
+preferences-desktop	Generic app icons
+preferences-desktop-emoticons	System & utilities
+preferences-desktop-font-installer	System & utilities
+preferences-desktop-screensaver	System & utilities
+preferences-desktop-tablet	System & utilities
+preferences-system	System & utilities
+preferences-system-network	Internet & chat
+puremaps	Internet & chat
+pwsp	Audio & video
+qbittorrent	Internet & chat
+rekonq	Internet & chat
+rest.insomnia.Insomnia	Development
+rocs	Education & science
+saxon	Development
+security-high	Generic app icons
+security-low	Generic app icons
+security-medium	Generic app icons
+semi-starred	Generic app icons
+semi-starred-rtl	Generic app icons
+sharedlib	Generic app icons
+showfoto	Graphics & photo
+showinfo	System & utilities
+signal-desktop	Internet & chat
+skanpage	Graphics & photo
+skladnik	Games
+skrooge	Office & notes
+skrooge-black	Office & notes
+skrooge-initial	Office & notes
+slack	Internet & chat
+smb4k	System & utilities
+software-updater	Generic app icons
+spectacle	System & utilities
+spotify-client	Audio & video
+starred	Generic app icons
+start-here-kde	Generic app icons
+state-download	Generic app icons
+state-error	Generic app icons
+state-information	Generic app icons
+state-offline	Generic app icons
+state-ok	Generic app icons
+state-pause	Generic app icons
+state-sync	Generic app icons
+state-warning	Generic app icons
+steam	Games
+steam_icon_431960	Games
+step	Education & science
+sublime-text	Development
+subtitlecomposer	Audio & video
+sweeper	System & utilities
+symboleditor	Graphics & photo
+synaptic	System & utilities
+syncthing	Internet & chat
+system-file-manager	System & utilities
+system-software-install	System & utilities
+task-complete	Generic app icons
+task-process-0	Generic app icons
+task-process-1	Generic app icons
+task-process-2	Generic app icons
+task-process-3	Generic app icons
+task-process-4	Generic app icons
+telepathy-kde	Internet & chat
+thunderbird	Internet & chat
+tools-report-bug	System & utilities
+transmission	Internet & chat
+ubiquity-kde	System & utilities
+umbrello	Development
+uninstall	Generic app icons
+unityhub	Development
+usb-creator-kde	System & utilities
+utilities-energy-monitor	Generic app icons
+utilities-log-viewer	Generic app icons
+utilities-system-monitor	Generic app icons
+utilities-terminal	Generic app icons
+virt-manager	System & utilities
+virtualbox	System & utilities
+vscode	Development
+vvave	Audio & video
+wayland	Generic app icons
+web-links	Generic app icons
+win2k-handy	System & utilities
+wps-office2019-kprometheus	Office & notes
+xorg	Generic app icons
+yakuake	System & utilities
+zanshin	System & utilities
