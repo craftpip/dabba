@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>ime-fullwidth</title>
-  <path fill="#ffffff" d="M3 2h16v1H3zM2 3h18v1H2zM2 4h18v1H2zM2 5h18v1H2zM2 6h5v1H2zM15 6h5v1H15zM2 7h5v1H2zM15 7h5v1H15zM2 8h5v1H2zM9 8h11v1H9zM2 9h5v1H2zM9 9h11v1H9zM2 10h5v1H2zM13 10h7v1H13zM2 11h5v1H2zM13 11h7v1H13zM2 12h5v1H2zM9 12h11v1H9zM2 13h5v1H2zM9 13h11v1H9zM2 14h5v1H2zM9 14h11v1H9zM2 15h5v1H2zM9 15h11v1H9zM2 16h18v1H2zM2 17h18v1H2zM2 18h18v1H2zM3 19h16v1H3z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M3 2h16v1H3zM2 3h18v1H2zM2 4h18v1H2zM2 5h18v1H2zM2 6h5v1H2zM15 6h5v1H15zM2 7h5v1H2zM15 7h5v1H15zM2 8h5v1H2zM9 8h11v1H9zM2 9h5v1H2zM9 9h11v1H9zM2 10h5v1H2zM13 10h7v1H13zM2 11h5v1H2zM13 11h7v1H13zM2 12h5v1H2zM9 12h11v1H9zM2 13h5v1H2zM9 13h11v1H9zM2 14h5v1H2zM9 14h11v1H9zM2 15h5v1H2zM9 15h11v1H9zM2 16h18v1H2zM2 17h18v1H2zM2 18h18v1H2zM3 19h16v1H3z"/>
 </svg>

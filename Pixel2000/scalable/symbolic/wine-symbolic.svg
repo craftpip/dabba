@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>wine-symbolic</title>
-  <path fill="#232629" d="M8 4h16v1H8zM8 5h16v1H8zM9 6h14v1H9zM9 7h14v1H9zM9 8h14v1H9zM9 9h14v1H9zM9 10h14v1H9zM9 11h14v1H9zM10 12h12v1H10zM10 13h12v1H10zM12 14h8v1H12zM14 15h4v1H14zM14 16h3v1H14zM14 17h3v1H14zM14 18h3v1H14zM14 19h3v1H14zM14 20h3v1H14zM14 21h3v1H14zM14 22h3v1H14zM14 23h3v1H14zM14 24h3v1H14zM9 25h13v1H9zM9 26h13v1H9z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #232629; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M8 4h16v1H8zM8 5h16v1H8zM9 6h14v1H9zM9 7h14v1H9zM9 8h14v1H9zM9 9h14v1H9zM9 10h14v1H9zM9 11h14v1H9zM10 12h12v1H10zM10 13h12v1H10zM12 14h8v1H12zM14 15h4v1H14zM14 16h3v1H14zM14 17h3v1H14zM14 18h3v1H14zM14 19h3v1H14zM14 20h3v1H14zM14 21h3v1H14zM14 22h3v1H14zM14 23h3v1H14zM14 24h3v1H14zM9 25h13v1H9zM9 26h13v1H9z"/>
 </svg>

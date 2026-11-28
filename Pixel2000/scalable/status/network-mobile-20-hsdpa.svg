@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>network-mobile-20-hsdpa</title>
-  <path fill="#ffffff" d="M3 3h1v1H3zM5 3h1v1H5zM7 3h2v1H7zM3 4h1v1H3zM5 4h1v1H5zM7 4h1v1H7zM9 4h1v1H9zM3 5h3v1H3zM7 5h1v1H7zM9 5h1v1H9zM3 6h1v1H3zM5 6h1v1H5zM7 6h1v1H7zM9 6h1v1H9zM3 7h1v1H3zM5 7h1v1H5zM7 7h2v1H7zM3 15h3v1H3zM3 16h3v1H3zM3 17h3v1H3z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M3 3h1v1H3zM5 3h1v1H5zM7 3h2v1H7zM3 4h1v1H3zM5 4h1v1H5zM7 4h1v1H7zM9 4h1v1H9zM3 5h3v1H3zM7 5h1v1H7zM9 5h1v1H9zM3 6h1v1H3zM5 6h1v1H5zM7 6h1v1H7zM9 6h1v1H9zM3 7h1v1H3zM5 7h1v1H5zM7 7h2v1H7zM3 15h3v1H3zM3 16h3v1H3zM3 17h3v1H3z"/>
 </svg>

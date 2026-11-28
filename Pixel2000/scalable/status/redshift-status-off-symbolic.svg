@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>redshift-status-off-symbolic</title>
-  <path fill="#ffffff" d="M10 2h2v1H10zM10 3h2v1H10zM10 4h2v1H10zM5 5h1v1H5zM15 5h2v1H15zM5 6h2v1H5zM15 6h2v1H15zM12 7h2v1H12zM7 8h2v1H7zM13 8h2v1H13zM7 9h3v1H7zM14 9h1v1H14zM2 10h3v1H2zM7 10h4v1H7zM17 10h3v1H17zM2 11h3v1H2zM7 11h5v1H7zM17 11h3v1H17zM7 12h6v1H7zM7 13h7v1H7zM8 14h6v1H8zM5 15h2v1H5zM15 15h1v1H15zM5 16h2v1H5zM15 16h2v1H15zM10 17h2v1H10zM10 18h2v1H10zM10 19h2v1H10z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M10 2h2v1H10zM10 3h2v1H10zM10 4h2v1H10zM5 5h1v1H5zM15 5h2v1H15zM5 6h2v1H5zM15 6h2v1H15zM12 7h2v1H12zM7 8h2v1H7zM13 8h2v1H13zM7 9h3v1H7zM14 9h1v1H14zM2 10h3v1H2zM7 10h4v1H7zM17 10h3v1H17zM2 11h3v1H2zM7 11h5v1H7zM17 11h3v1H17zM7 12h6v1H7zM7 13h7v1H7zM8 14h6v1H8zM5 15h2v1H5zM15 15h1v1H15zM5 16h2v1H5zM15 16h2v1H15zM10 17h2v1H10zM10 18h2v1H10zM10 19h2v1H10z"/>
 </svg>

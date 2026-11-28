@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>emblem-system-symbolic</title>
-  <path fill="#232629" d="M5 2h2v1H5zM8 2h2v1H8zM5 3h5v1H5zM3 4h9v1H3zM3 5h3v1H3zM9 5h3v1H9zM2 6h4v1H2zM9 6h4v1H9zM3 7h3v1H3zM9 7h3v1H9zM3 8h9v1H3zM5 9h5v1H5zM5 10h2v1H5zM8 10h2v1H8z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #232629; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M5 2h2v1H5zM8 2h2v1H8zM5 3h5v1H5zM3 4h9v1H3zM3 5h3v1H3zM9 5h3v1H9zM2 6h4v1H2zM9 6h4v1H9zM3 7h3v1H3zM9 7h3v1H9zM3 8h9v1H3zM5 9h5v1H5zM5 10h2v1H5zM8 10h2v1H8z"/>
 </svg>

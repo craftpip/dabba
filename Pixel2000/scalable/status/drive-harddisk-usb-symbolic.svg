@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>drive-harddisk-usb-symbolic</title>
-  <path fill="#ffffff" d="M6 3h10v1H6zM6 4h10v1H6zM5 5h2v1H5zM15 5h2v1H15zM5 6h2v1H5zM15 6h2v1H15zM4 7h2v1H4zM16 7h2v1H16zM4 8h2v1H4zM16 8h2v1H16zM3 9h16v1H3zM3 10h16v1H3zM3 11h2v1H3zM17 11h2v1H17zM3 12h2v1H3zM17 12h2v1H17zM3 13h2v1H3zM13 13h2v1H13zM17 13h2v1H17zM3 14h2v1H3zM13 14h2v1H13zM17 14h2v1H17zM3 15h2v1H3zM17 15h2v1H17zM3 16h2v1H3zM17 16h2v1H17zM3 17h16v1H3zM3 18h16v1H3z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M6 3h10v1H6zM6 4h10v1H6zM5 5h2v1H5zM15 5h2v1H15zM5 6h2v1H5zM15 6h2v1H15zM4 7h2v1H4zM16 7h2v1H16zM4 8h2v1H4zM16 8h2v1H16zM3 9h16v1H3zM3 10h16v1H3zM3 11h2v1H3zM17 11h2v1H17zM3 12h2v1H3zM17 12h2v1H17zM3 13h2v1H3zM13 13h2v1H13zM17 13h2v1H17zM3 14h2v1H3zM13 14h2v1H13zM17 14h2v1H17zM3 15h2v1H3zM17 15h2v1H17zM3 16h2v1H3zM17 16h2v1H17zM3 17h16v1H3zM3 18h16v1H3z"/>
 </svg>

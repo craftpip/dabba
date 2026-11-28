@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>discord-tray-connected</title>
-  <path fill="#ffffff" d="M5 5h4v1H5zM13 5h3v1H13zM5 6h4v1H5zM13 6h3v1H13zM3 7h13v1H3zM3 8h16v1H3zM3 9h16v1H3zM1 10h5v1H1zM9 10h4v1H9zM16 10h5v1H16zM1 11h5v1H1zM9 11h4v1H9zM16 11h5v1H16zM1 12h5v1H1zM9 12h4v1H9zM16 12h5v1H16zM1 13h5v1H1zM9 13h4v1H9zM16 13h5v1H16zM1 14h20v1H1zM1 15h20v1H1zM1 16h7v1H1zM14 16h7v1H14zM4 17h4v1H4zM14 17h4v1H14zM4 18h4v1H4zM14 18h4v1H14z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M5 5h4v1H5zM13 5h3v1H13zM5 6h4v1H5zM13 6h3v1H13zM3 7h13v1H3zM3 8h16v1H3zM3 9h16v1H3zM1 10h5v1H1zM9 10h4v1H9zM16 10h5v1H16zM1 11h5v1H1zM9 11h4v1H9zM16 11h5v1H16zM1 12h5v1H1zM9 12h4v1H9zM16 12h5v1H16zM1 13h5v1H1zM9 13h4v1H9zM16 13h5v1H16zM1 14h20v1H1zM1 15h20v1H1zM1 16h7v1H1zM14 16h7v1H14zM4 17h4v1H4zM14 17h4v1H14zM4 18h4v1H4zM14 18h4v1H14z"/>
 </svg>

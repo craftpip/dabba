@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>quassel_message</title>
-  <path fill="#ffffff" d="M2 3h18v1H2zM2 4h18v1H2zM2 5h18v1H2zM2 6h18v1H2zM2 7h18v1H2zM2 8h18v1H2zM2 9h18v1H2zM2 10h18v1H2zM2 11h13v1H2zM18 11h2v1H18zM2 12h13v1H2zM16 12h1v1H16zM18 12h2v1H18zM2 13h13v1H2zM16 13h1v1H16zM18 13h2v1H18zM5 14h4v1H5zM16 14h1v1H16zM5 15h3v1H5zM12 15h9v1H12zM5 16h2v1H5zM14 16h5v1H14zM4 17h2v1H4zM15 17h3v1H15zM4 18h1v1H4zM14 18h5v1H14zM14 19h1v1H14zM18 19h1v1H18z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M2 3h18v1H2zM2 4h18v1H2zM2 5h18v1H2zM2 6h18v1H2zM2 7h18v1H2zM2 8h18v1H2zM2 9h18v1H2zM2 10h18v1H2zM2 11h13v1H2zM18 11h2v1H18zM2 12h13v1H2zM16 12h1v1H16zM18 12h2v1H18zM2 13h13v1H2zM16 13h1v1H16zM18 13h2v1H18zM5 14h4v1H5zM16 14h1v1H16zM5 15h3v1H5zM12 15h9v1H12zM5 16h2v1H5zM14 16h5v1H14zM4 17h2v1H4zM15 17h3v1H15zM4 18h1v1H4zM14 18h5v1H14zM14 19h1v1H14zM18 19h1v1H18z"/>
 </svg>

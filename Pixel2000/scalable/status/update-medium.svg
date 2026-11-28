@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>update-medium</title>
-  <path fill="#ffffff" d="M6 3h2v1H6zM6 4h2v1H6zM5 5h4v1H5zM4 6h5v1H4zM4 7h6v1H4zM3 8h8v1H3zM3 9h8v1H3zM13 9h8v1H13zM2 10h10v1H2zM13 10h8v1H13zM5 11h4v1H5zM13 11h8v1H13zM5 12h4v1H5zM5 13h4v1H5zM5 14h4v1H5zM5 15h4v1H5zM13 15h8v1H13zM5 16h4v1H5zM13 16h8v1H13zM5 17h4v1H5zM13 17h8v1H13zM5 18h4v1H5zM5 19h4v1H5z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M6 3h2v1H6zM6 4h2v1H6zM5 5h4v1H5zM4 6h5v1H4zM4 7h6v1H4zM3 8h8v1H3zM3 9h8v1H3zM13 9h8v1H13zM2 10h10v1H2zM13 10h8v1H13zM5 11h4v1H5zM13 11h8v1H13zM5 12h4v1H5zM5 13h4v1H5zM5 14h4v1H5zM5 15h4v1H5zM13 15h8v1H13zM5 16h4v1H5zM13 16h8v1H13zM5 17h4v1H5zM13 17h8v1H13zM5 18h4v1H5zM5 19h4v1H5z"/>
 </svg>

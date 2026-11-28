@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>audio-ready</title>
-  <path fill="#ffffff" d="M10 4h1v1H10zM9 5h2v1H9zM8 6h3v1H8zM7 7h4v1H7zM2 8h3v1H2zM6 8h5v1H6zM13 8h1v1H13zM2 9h3v1H2zM6 9h5v1H6zM13 9h1v1H13zM2 10h3v1H2zM6 10h5v1H6zM13 10h1v1H13zM2 11h3v1H2zM6 11h5v1H6zM13 11h1v1H13zM2 12h3v1H2zM6 12h5v1H6zM13 12h1v1H13zM6 13h5v1H6zM7 14h4v1H7zM8 15h3v1H8zM9 16h2v1H9zM10 17h1v1H10z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M10 4h1v1H10zM9 5h2v1H9zM8 6h3v1H8zM7 7h4v1H7zM2 8h3v1H2zM6 8h5v1H6zM13 8h1v1H13zM2 9h3v1H2zM6 9h5v1H6zM13 9h1v1H13zM2 10h3v1H2zM6 10h5v1H6zM13 10h1v1H13zM2 11h3v1H2zM6 11h5v1H6zM13 11h1v1H13zM2 12h3v1H2zM6 12h5v1H6zM13 12h1v1H13zM6 13h5v1H6zM7 14h4v1H7zM8 15h3v1H8zM9 16h2v1H9zM10 17h1v1H10z"/>
 </svg>

@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>network-mobile-20-edge</title>
-  <path fill="#ffffff" d="M3 3h3v1H3zM3 4h1v1H3zM3 5h2v1H3zM3 6h1v1H3zM3 7h3v1H3zM3 15h3v1H3zM3 16h3v1H3zM3 17h3v1H3z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M3 3h3v1H3zM3 4h1v1H3zM3 5h2v1H3zM3 6h1v1H3zM3 7h3v1H3zM3 15h3v1H3zM3 16h3v1H3zM3 17h3v1H3z"/>
 </svg>

@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>view-more-horizontal-symbolic</title>
-  <path fill="#232629" d="M4 12h5v1H4zM13 12h5v1H13zM22 12h5v1H22zM4 13h5v1H4zM13 13h5v1H13zM22 13h5v1H22zM4 14h5v1H4zM13 14h5v1H13zM22 14h5v1H22zM4 15h5v1H4zM13 15h5v1H13zM22 15h5v1H22zM4 16h5v1H4zM13 16h5v1H13zM22 16h5v1H22zM4 17h5v1H4zM13 17h5v1H13zM22 17h5v1H22zM4 18h5v1H4zM13 18h5v1H13zM22 18h5v1H22z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #232629; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M4 12h5v1H4zM13 12h5v1H13zM22 12h5v1H22zM4 13h5v1H4zM13 13h5v1H13zM22 13h5v1H22zM4 14h5v1H4zM13 14h5v1H13zM22 14h5v1H22zM4 15h5v1H4zM13 15h5v1H13zM22 15h5v1H22zM4 16h5v1H4zM13 16h5v1H13zM22 16h5v1H22zM4 17h5v1H4zM13 17h5v1H13zM22 17h5v1H22zM4 18h5v1H4zM13 18h5v1H13zM22 18h5v1H22z"/>
 </svg>

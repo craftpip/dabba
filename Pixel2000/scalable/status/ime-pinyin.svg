@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>ime-pinyin</title>
-  <path fill="#ffffff" d="M2 6h6v1H2zM12 6h2v1H12zM18 6h2v1H18zM2 7h6v1H2zM12 7h2v1H12zM18 7h2v1H18zM2 8h2v1H2zM8 8h2v1H8zM12 8h2v1H12zM18 8h2v1H18zM2 9h2v1H2zM8 9h2v1H8zM12 9h2v1H12zM18 9h2v1H18zM2 10h6v1H2zM14 10h4v1H14zM2 11h6v1H2zM14 11h4v1H14zM2 12h2v1H2zM14 12h4v1H14zM2 13h2v1H2zM14 13h4v1H14zM2 14h2v1H2zM14 14h4v1H14zM2 15h2v1H2zM14 15h4v1H14z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M2 6h6v1H2zM12 6h2v1H12zM18 6h2v1H18zM2 7h6v1H2zM12 7h2v1H12zM18 7h2v1H18zM2 8h2v1H2zM8 8h2v1H8zM12 8h2v1H12zM18 8h2v1H18zM2 9h2v1H2zM8 9h2v1H8zM12 9h2v1H12zM18 9h2v1H18zM2 10h6v1H2zM14 10h4v1H14zM2 11h6v1H2zM14 11h4v1H14zM2 12h2v1H2zM14 12h4v1H14zM2 13h2v1H2zM14 13h4v1H14zM2 14h2v1H2zM14 14h4v1H14zM2 15h2v1H2zM14 15h4v1H14z"/>
 </svg>

@@ -8,6 +8,8 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 THEME = Path(__file__).resolve().parents[1] / "Pixel2000"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+adaptive_mono = __import__("adaptive-mono")
 APPS = THEME / "scalable/apps"
 ICON_SUFFIXES = {".svg", ".svgz", ".png", ".xpm"}
 SVG = "{http://www.w3.org/2000/svg}"
@@ -165,7 +167,8 @@ FORBIDDEN = [
 
 
 def check_markup():
-    """Every drawing in the theme: flat fills only."""
+    """Every drawing in the theme: flat fills only, and one-colour glyphs
+    follow the panel's light or dark colour."""
     errors = []
     for path in sorted(THEME.rglob("*.svg")):
         if path.is_symlink():
@@ -174,6 +177,9 @@ def check_markup():
         for pattern, what in FORBIDDEN:
             if pattern.search(text):
                 errors.append(f"{path.relative_to(THEME)}: {what}")
+        if adaptive_mono.needs_stylesheet(text):
+            errors.append(f"{path.relative_to(THEME)}: one-colour glyph without the colour-scheme "
+                          "stylesheet, so it vanishes on light or dark panels; run tools/adaptive-mono.py")
     return errors
 
 

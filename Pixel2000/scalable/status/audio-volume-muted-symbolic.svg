@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>audio-volume-muted-symbolic</title>
-  <path fill="#ffffff" d="M9 5h2v1H9zM9 6h2v1H9zM7 7h4v1H7zM3 8h8v1H3zM13 8h2v1H13zM17 8h2v1H17zM3 9h8v1H3zM13 9h2v1H13zM17 9h2v1H17zM3 10h8v1H3zM15 10h2v1H15zM3 11h8v1H3zM15 11h2v1H15zM3 12h8v1H3zM13 12h2v1H13zM17 12h2v1H17zM3 13h8v1H3zM13 13h2v1H13zM17 13h2v1H17zM7 14h4v1H7zM9 15h2v1H9zM9 16h2v1H9z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M9 5h2v1H9zM9 6h2v1H9zM7 7h4v1H7zM3 8h8v1H3zM13 8h2v1H13zM17 8h2v1H17zM3 9h8v1H3zM13 9h2v1H13zM17 9h2v1H17zM3 10h8v1H3zM15 10h2v1H15zM3 11h8v1H3zM15 11h2v1H15zM3 12h8v1H3zM13 12h2v1H13zM17 12h2v1H17zM3 13h8v1H3zM13 13h2v1H13zM17 13h2v1H17zM7 14h4v1H7zM9 15h2v1H9zM9 16h2v1H9z"/>
 </svg>

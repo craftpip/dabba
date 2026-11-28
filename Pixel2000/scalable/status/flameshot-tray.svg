@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>flameshot-tray</title>
-  <path fill="#ffffff" d="M10 3h2v1H10zM10 4h2v1H10zM9 5h4v1H9zM8 6h6v1H8zM8 7h6v1H8zM7 8h8v1H7zM7 9h8v1H7zM6 10h10v1H6zM5 11h12v1H5zM5 12h12v1H5zM5 13h4v1H5zM13 13h4v1H13zM5 14h4v1H5zM13 14h4v1H13zM5 15h3v1H5zM14 15h3v1H14zM5 16h4v1H5zM13 16h4v1H13zM6 17h4v1H6zM12 17h4v1H12zM7 18h8v1H7zM10 19h2v1H10z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M10 3h2v1H10zM10 4h2v1H10zM9 5h4v1H9zM8 6h6v1H8zM8 7h6v1H8zM7 8h8v1H7zM7 9h8v1H7zM6 10h10v1H6zM5 11h12v1H5zM5 12h12v1H5zM5 13h4v1H5zM13 13h4v1H13zM5 14h4v1H5zM13 14h4v1H13zM5 15h3v1H5zM14 15h3v1H14zM5 16h4v1H5zM13 16h4v1H13zM6 17h4v1H6zM12 17h4v1H12zM7 18h8v1H7zM10 19h2v1H10z"/>
 </svg>

@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>transmission-tray-icon</title>
-  <path fill="#ffffff" d="M7 2h8v1H7zM7 3h8v1H7zM7 4h8v1H7zM7 5h8v1H7zM7 6h8v1H7zM7 7h8v1H7zM7 8h8v1H7zM7 9h8v1H7zM7 10h8v1H7zM3 11h16v1H3zM4 12h14v1H4zM5 13h12v1H5zM6 14h10v1H6zM7 15h8v1H7zM8 16h6v1H8zM9 17h4v1H9zM10 18h2v1H10z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M7 2h8v1H7zM7 3h8v1H7zM7 4h8v1H7zM7 5h8v1H7zM7 6h8v1H7zM7 7h8v1H7zM7 8h8v1H7zM7 9h8v1H7zM7 10h8v1H7zM3 11h16v1H3zM4 12h14v1H4zM5 13h12v1H5zM6 14h10v1H6zM7 15h8v1H7zM8 16h6v1H8zM9 17h4v1H9zM10 18h2v1H10z"/>
 </svg>

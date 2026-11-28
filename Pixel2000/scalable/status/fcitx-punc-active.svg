@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>fcitx-punc-active</title>
-  <path fill="#ffffff" d="M2 2h18v1H2zM2 3h18v1H2zM2 4h18v1H2zM2 5h18v1H2zM2 6h18v1H2zM2 7h18v1H2zM2 8h18v1H2zM2 9h18v1H2zM2 10h4v1H2zM9 10h4v1H9zM16 10h4v1H16zM2 11h4v1H2zM9 11h4v1H9zM16 11h4v1H16zM2 12h4v1H2zM9 12h4v1H9zM16 12h4v1H16zM2 13h4v1H2zM8 13h12v1H8zM2 14h4v1H2zM8 14h12v1H8zM2 15h4v1H2zM8 15h12v1H8zM2 16h18v1H2zM2 17h18v1H2zM2 18h18v1H2zM2 19h18v1H2z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M2 2h18v1H2zM2 3h18v1H2zM2 4h18v1H2zM2 5h18v1H2zM2 6h18v1H2zM2 7h18v1H2zM2 8h18v1H2zM2 9h18v1H2zM2 10h4v1H2zM9 10h4v1H9zM16 10h4v1H16zM2 11h4v1H2zM9 11h4v1H9zM16 11h4v1H16zM2 12h4v1H2zM9 12h4v1H9zM16 12h4v1H16zM2 13h4v1H2zM8 13h12v1H8zM2 14h4v1H2zM8 14h12v1H8zM2 15h4v1H2zM8 15h12v1H8zM2 16h18v1H2zM2 17h18v1H2zM2 18h18v1H2zM2 19h18v1H2z"/>
 </svg>

@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>emblem-photos-symbolic</title>
-  <path fill="#232629" d="M2 2h12v1H2zM2 3h1v1H2zM13 3h1v1H13zM2 4h1v1H2zM4 4h2v1H4zM13 4h1v1H13zM2 5h1v1H2zM4 5h2v1H4zM10 5h2v1H10zM13 5h1v1H13zM2 6h1v1H2zM9 6h5v1H9zM2 7h2v1H2zM7 7h7v1H7zM2 8h1v1H2zM5 8h9v1H5zM2 9h1v1H2zM4 9h10v1H4zM2 10h12v1H2z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #232629; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M2 2h12v1H2zM2 3h1v1H2zM13 3h1v1H13zM2 4h1v1H2zM4 4h2v1H4zM13 4h1v1H13zM2 5h1v1H2zM4 5h2v1H4zM10 5h2v1H10zM13 5h1v1H13zM2 6h1v1H2zM9 6h5v1H9zM2 7h2v1H2zM7 7h7v1H7zM2 8h1v1H2zM5 8h9v1H5zM2 9h1v1H2zM4 9h10v1H4zM2 10h12v1H2z"/>
 </svg>

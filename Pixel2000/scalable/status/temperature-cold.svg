@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>temperature-cold</title>
-  <path fill="#ffffff" d="M8 2h5v1H8zM8 3h1v1H8zM12 3h1v1H12zM8 4h1v1H8zM12 4h1v1H12zM8 5h1v1H8zM12 5h1v1H12zM8 6h1v1H8zM12 6h1v1H12zM8 7h1v1H8zM12 7h1v1H12zM8 8h1v1H8zM12 8h1v1H12zM8 9h1v1H8zM12 9h1v1H12zM8 10h1v1H8zM12 10h1v1H12zM8 11h1v1H8zM12 11h1v1H12zM8 12h5v1H8zM8 13h6v1H8zM7 14h8v1H7zM7 15h8v1H7zM7 16h8v1H7zM7 17h8v1H7zM7 18h8v1H7zM9 19h4v1H9z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M8 2h5v1H8zM8 3h1v1H8zM12 3h1v1H12zM8 4h1v1H8zM12 4h1v1H12zM8 5h1v1H8zM12 5h1v1H12zM8 6h1v1H8zM12 6h1v1H12zM8 7h1v1H8zM12 7h1v1H12zM8 8h1v1H8zM12 8h1v1H12zM8 9h1v1H8zM12 9h1v1H12zM8 10h1v1H8zM12 10h1v1H12zM8 11h1v1H8zM12 11h1v1H12zM8 12h5v1H8zM8 13h6v1H8zM7 14h8v1H7zM7 15h8v1H7zM7 16h8v1H7zM7 17h8v1H7zM7 18h8v1H7zM9 19h4v1H9z"/>
 </svg>

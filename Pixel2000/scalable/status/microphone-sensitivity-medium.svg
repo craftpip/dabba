@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>microphone-sensitivity-medium</title>
-  <path fill="#ffffff" d="M9 3h4v1H9zM8 4h6v1H8zM8 5h6v1H8zM8 6h6v1H8zM8 7h6v1H8zM8 8h6v1H8zM5 9h2v1H5zM8 9h6v1H8zM15 9h2v1H15zM5 10h2v1H5zM8 10h6v1H8zM15 10h2v1H15zM5 11h2v1H5zM8 11h6v1H8zM15 11h2v1H15zM5 12h2v1H5zM9 12h4v1H9zM15 12h2v1H15zM5 13h2v1H5zM15 13h2v1H15zM18 13h1v1H18zM5 14h3v1H5zM14 14h3v1H14zM18 14h1v1H18zM6 15h10v1H6zM18 15h1v1H18zM7 16h8v1H7zM10 17h2v1H10zM18 17h1v1H18zM10 18h2v1H10zM18 18h1v1H18zM7 19h8v1H7zM7 20h8v1H7z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M9 3h4v1H9zM8 4h6v1H8zM8 5h6v1H8zM8 6h6v1H8zM8 7h6v1H8zM8 8h6v1H8zM5 9h2v1H5zM8 9h6v1H8zM15 9h2v1H15zM5 10h2v1H5zM8 10h6v1H8zM15 10h2v1H15zM5 11h2v1H5zM8 11h6v1H8zM15 11h2v1H15zM5 12h2v1H5zM9 12h4v1H9zM15 12h2v1H15zM5 13h2v1H5zM15 13h2v1H15zM18 13h1v1H18zM5 14h3v1H5zM14 14h3v1H14zM18 14h1v1H18zM6 15h10v1H6zM18 15h1v1H18zM7 16h8v1H7zM10 17h2v1H10zM18 17h1v1H18zM10 18h2v1H10zM18 18h1v1H18zM7 19h8v1H7zM7 20h8v1H7z"/>
 </svg>

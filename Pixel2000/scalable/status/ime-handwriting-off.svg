@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>ime-handwriting-off</title>
-  <path fill="#ffffff" d="M14 3h2v1H14zM13 4h4v1H13zM12 5h6v1H12zM11 6h8v1H11zM10 7h9v1H10zM9 8h9v1H9zM8 9h9v1H8zM7 10h9v1H7zM6 11h9v1H6zM5 12h9v1H5zM4 13h9v1H4zM4 14h8v1H4zM4 15h7v1H4zM3 16h7v1H3zM3 17h6v1H3zM3 18h3v1H3zM2 19h1v1H2z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M14 3h2v1H14zM13 4h4v1H13zM12 5h6v1H12zM11 6h8v1H11zM10 7h9v1H10zM9 8h9v1H9zM8 9h9v1H8zM7 10h9v1H7zM6 11h9v1H6zM5 12h9v1H5zM4 13h9v1H4zM4 14h8v1H4zM4 15h7v1H4zM3 16h7v1H3zM3 17h6v1H3zM3 18h3v1H3zM2 19h1v1H2z"/>
 </svg>

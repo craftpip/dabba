@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kopete-symbolic</title>
-  <path fill="#232629" d="M11 3h10v1H11zM9 4h14v1H9zM8 5h16v1H8zM7 6h18v1H7zM6 7h20v1H6zM5 8h22v1H5zM4 9h24v1H4zM4 10h24v1H4zM3 11h26v1H3zM3 12h26v1H3zM3 13h26v1H3zM3 14h26v1H3zM3 15h26v1H3zM3 16h26v1H3zM3 17h26v1H3zM3 18h26v1H3zM3 19h26v1H3zM3 20h26v1H3zM4 21h24v1H4zM4 22h24v1H4zM5 23h22v1H5zM6 24h20v1H6zM7 25h18v1H7zM8 26h16v1H8zM9 27h14v1H9zM11 28h10v1H11z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #232629; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M11 3h10v1H11zM9 4h14v1H9zM8 5h16v1H8zM7 6h18v1H7zM6 7h20v1H6zM5 8h22v1H5zM4 9h24v1H4zM4 10h24v1H4zM3 11h26v1H3zM3 12h26v1H3zM3 13h26v1H3zM3 14h26v1H3zM3 15h26v1H3zM3 16h26v1H3zM3 17h26v1H3zM3 18h26v1H3zM3 19h26v1H3zM3 20h26v1H3zM4 21h24v1H4zM4 22h24v1H4zM5 23h22v1H5zM6 24h20v1H6zM7 25h18v1H7zM8 26h16v1H8zM9 27h14v1H9zM11 28h10v1H11z"/>
 </svg>

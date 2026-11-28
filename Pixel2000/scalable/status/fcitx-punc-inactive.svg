@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>fcitx-punc-inactive</title>
-  <path fill="#ffffff" d="M6 10h3v1H6zM13 10h3v1H13zM6 11h3v1H6zM13 11h3v1H13zM6 12h3v1H6zM13 12h3v1H13zM6 13h2v1H6zM6 14h2v1H6zM6 15h2v1H6z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M6 10h3v1H6zM13 10h3v1H13zM6 11h3v1H6zM13 11h3v1H13zM6 12h3v1H6zM13 12h3v1H13zM6 13h2v1H6zM6 14h2v1H6zM6 15h2v1H6z"/>
 </svg>

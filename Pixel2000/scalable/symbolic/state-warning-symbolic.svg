@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>state-warning-symbolic</title>
-  <path fill="#232629" d="M13 3h6v1H13zM10 4h12v1H10zM9 5h14v1H9zM8 6h16v1H8zM7 7h18v1H7zM6 8h20v1H6zM5 9h22v1H5zM4 10h24v1H4zM4 11h24v1H4zM4 12h24v1H4zM3 13h26v1H3zM3 14h26v1H3zM3 15h26v1H3zM3 16h26v1H3zM3 17h26v1H3zM3 18h26v1H3zM4 19h24v1H4zM4 20h24v1H4zM4 21h24v1H4zM5 22h22v1H5zM6 23h20v1H6zM7 24h18v1H7zM8 25h16v1H8zM9 26h14v1H9zM10 27h12v1H10zM13 28h6v1H13z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #232629; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M13 3h6v1H13zM10 4h12v1H10zM9 5h14v1H9zM8 6h16v1H8zM7 7h18v1H7zM6 8h20v1H6zM5 9h22v1H5zM4 10h24v1H4zM4 11h24v1H4zM4 12h24v1H4zM3 13h26v1H3zM3 14h26v1H3zM3 15h26v1H3zM3 16h26v1H3zM3 17h26v1H3zM3 18h26v1H3zM4 19h24v1H4zM4 20h24v1H4zM4 21h24v1H4zM5 22h22v1H5zM6 23h20v1H6zM7 24h18v1H7zM8 25h16v1H8zM9 26h14v1H9zM10 27h12v1H10zM13 28h6v1H13z"/>
 </svg>

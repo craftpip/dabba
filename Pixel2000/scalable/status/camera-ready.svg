@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>camera-ready</title>
-  <path fill="#ffffff" d="M3 6h11v1H3zM3 7h11v1H3zM3 8h2v1H3zM12 8h2v1H12zM16 8h4v1H16zM3 9h2v1H3zM12 9h8v1H12zM3 10h2v1H3zM12 10h8v1H12zM3 11h2v1H3zM12 11h8v1H12zM3 12h2v1H3zM12 12h8v1H12zM3 13h2v1H3zM12 13h8v1H12zM3 14h2v1H3zM12 14h2v1H12zM16 14h4v1H16zM3 15h11v1H3zM3 16h11v1H3z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M3 6h11v1H3zM3 7h11v1H3zM3 8h2v1H3zM12 8h2v1H12zM16 8h4v1H16zM3 9h2v1H3zM12 9h8v1H12zM3 10h2v1H3zM12 10h8v1H12zM3 11h2v1H3zM12 11h8v1H12zM3 12h2v1H3zM12 12h8v1H12zM3 13h2v1H3zM12 13h8v1H12zM3 14h2v1H3zM12 14h2v1H12zM16 14h4v1H16zM3 15h11v1H3zM3 16h11v1H3z"/>
 </svg>
