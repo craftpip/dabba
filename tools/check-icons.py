@@ -12,6 +12,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 adaptive_mono = __import__("adaptive-mono")
 APPS = THEME / "scalable/apps"
 ICON_SUFFIXES = {".svg", ".svgz", ".png", ".xpm"}
+CROSS_CONTEXT_ALIASES = {
+    # Directory MIME keys share the Places folder artwork, including the existing symbolic alias.
+    "scalable/mimetypes/inode-directory.svg": "scalable/places/folder.svg",
+    "scalable/mimetypes/inode-directory-symbolic.svg": "scalable/places/folder.svg",
+}
 SVG = "{http://www.w3.org/2000/svg}"
 INTEGER = re.compile(r"-?[0-9]+")
 FILL = re.compile(r"#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})")
@@ -124,6 +129,11 @@ def check(path):
 
 def check_symlink(path, icon_folders):
     target = path.readlink()
+    expected = CROSS_CONTEXT_ALIASES.get(path.relative_to(THEME).as_posix())
+    if expected:
+        if target.is_absolute() or path.resolve(strict=True) != (THEME / expected).resolve(strict=True):
+            raise ValueError(f"directory alias must resolve to {expected}")
+        return
     if target.is_absolute():
         raise ValueError("symlink target must be relative")
     if target.parent != Path("."):
@@ -358,6 +368,12 @@ def main():
         if path.suffix in ICON_SUFFIXES and (path.is_symlink() or path.is_file()):
             icon_folders[path.stem].add(path.parent)
     failures = 0
+    # A directory is a folder, not a file format with its own MIME drawing.
+    directory = THEME / "scalable/mimetypes/inode-directory.svg"
+    folder = THEME / "scalable/places/folder.svg"
+    if not directory.is_symlink() or directory.resolve() != folder.resolve():
+        print("mimetypes/inode-directory.svg: must alias places/folder.svg", file=sys.stderr)
+        failures += 1
     for error in check_index_theme():
         print(f"index.theme: {error}", file=sys.stderr)
         failures += 1
