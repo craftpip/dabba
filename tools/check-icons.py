@@ -523,13 +523,16 @@ def check_toolbar_artwork():
             vertical = colour_cells((base / f"align-vertical-{edge}-out.svg").read_text())
             if horizontal == vertical or horizontal != {(y, x): c for (x, y), c in vertical.items()}:
                 errors.append(f"{folder}/actions: horizontal and vertical outside alignment guides must differ ({edge})")
-    tree = colour_cells((THEME / "scalable/actions/view-list-tree.svg").read_text())
-    if tree:
-        xs, ys = zip(*tree)
-        # Odd-height art falls half a cell either side of the centre. The
-        # owner requested the upper position, rather than a low-looking tree.
-        if abs(min(xs) + max(xs) - 31) > 1 or min(ys) + max(ys) not in (30, 31):
-            errors.append("scalable/actions/view-list-tree.svg: centre the view-mode glyph; do not let it sit low")
+    for name in ("view-list-icons", "view-list-details", "view-list-tree"):
+        for folder, size in (("scalable", 32), ("16x16", 16), ("22x22", 22)):
+            path = THEME / folder / "actions" / f"{name}.svg"
+            if not path.exists():
+                continue
+            pixels = colour_cells(path.read_text())
+            if pixels:
+                xs, ys = zip(*pixels)
+                if min(xs) + max(xs) != size-1 or min(ys) + max(ys) != size-1:
+                    errors.append(f"{path.relative_to(THEME)}: centre the view-mode drawing with equal transparent margins")
     return errors
 
 

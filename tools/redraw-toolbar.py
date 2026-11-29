@@ -107,7 +107,7 @@ CONTROLS={
  'document-save-as':'save-as','document-close':'close-document',
  'document-properties':'properties','folder-new':'folder-new','folder-add':'folder-new',
  'edit-delete':'trash','trash-empty':'trash','edit-rename':'rename',
- 'view-list-icons':'icons','view-list-details':'details','view-list-tree':'tree',
+ 'view-list-icons':'icons','view-list-details':'compact-view','view-list-tree':'tree',
  'view-list-text':'details','view-list-text-rtl':'details-rtl',
  'view-split-left-right':'split-lr','view-split-top-bottom':'split-tb',
  'view-preview':'preview','application-menu':'menu','configure':'configure',
@@ -211,29 +211,27 @@ def control(kind,size):
         parts=pilot.art('document-save',size)
         stroke(DARKGOLD,({32:17,22:12,16:9}[size],size-3),(size-3,{32:17,22:12,16:9}[size]),th+1)
         stroke('#dfc68d',({32:18,22:13,16:10}[size],size-4),(size-3,{32:18,22:13,16:10}[size]),th)
-    elif kind in {'icons','details','details-rtl','tree','split-lr','split-tb','preview','menu','configure'}:
+    elif kind in {'icons','compact-view','details','details-rtl','tree','split-lr','split-tb','preview','menu','configure'}:
         if kind=='menu':
             for y in ({32:(9,15,21),22:(6,10,14),16:(5,8,11)}[size]):r('#526a7b',l,y,w,th)
         elif kind=='configure':
             for xx,yy in zip(({32:(9,16,23),22:(6,11,16),16:(4,8,12)}[size]),({32:(12,20,9),22:(8,14,6),16:(6,10,4)}[size])):
                 r('#8fa5ac',xx,t,th,h-1);r(INK,xx-2,yy,th+4,th+2);r(BLUE,xx-1,yy+1,th+2,th)
-        elif kind in {'icons','details','details-rtl'}:
+        elif kind in {'icons','compact-view','details','details-rtl'}:
             d={32:7,22:5,16:3}[size];gap={32:4,22:3,16:2}[size]
+            if kind in {'icons','compact-view'}:gap={32:4,22:4,16:2}[size]
             for yy in (t,t+d+gap):
                 r(INK,l,yy,d,d);r(BLUE,l+1,yy+1,d-2,d-2)
                 if kind=='icons':r(INK,l+d+gap,yy,d,d);r('#9cb8c5',l+d+gap+1,yy+1,d-2,d-2)
-                else:r('#7195a7',l+d+gap,yy+1,w-d-gap,th);r('#8fa5ac',l+d+gap,yy+d-2,w-d-gap-2,1)
+                else:
+                    length=w-d-gap-(1 if kind=='compact-view' else 0)
+                    r('#7195a7',l+d+gap,yy+1,length,th);r('#8fa5ac',l+d+gap,yy+d-2,length-2,1)
             if kind=='details-rtl':parts=[(c,{(size-1-x,y) for x,y in cells}) for c,cells in parts]
         elif kind=='tree':
-            r('#8fa5ac',l+1,t+1,1,h-2)
-            for yy in (t+1,t+h//2,t+h-3):r('#8fa5ac',l+1,yy,w//2,1);r(BLUE,l+w//2,yy-1,w//3,3)
-            # Centre this asymmetric tree as a whole, keeping every pixel and
-            # the spacing between branches intact. Prefer the upper cell
-            # when its odd height cannot be centred exactly on an even grid.
-            cells={q for _,group in parts for q in group}
-            dx=(size-1-min(x for x,y in cells)-max(x for x,y in cells))//2
-            dy=(size-1-min(y for x,y in cells)-max(y for x,y in cells))//2
-            parts=[(c,{(x+dx,y+dy) for x,y in group}) for c,group in parts]
+            tail={32:3,22:2,16:2}[size];node_width={32:7,22:4,16:4}[size]
+            r('#8fa5ac',l+1,t+1,1,h-tail)
+            for yy in (t+1,t+h//2,t+h-tail):
+                r('#8fa5ac',l+1,yy,w//2,1);r(BLUE,l+w//2,yy-1,node_width,2)
         else:
             r(INK,l,t,w,h-2);r(PAPER,l+1,t+1,w-2,h-4)
             if kind=='split-lr':r('#7195a7',m,t+1,1,h-4)
@@ -283,6 +281,13 @@ def control(kind,size):
         p(DARKGOLD,roof);r('#dfc68d',l+4,m,w-8,h//2-1);r('#7195a7',m-1,m+2,3,max(2,h//2-3))
     else:raise ValueError(kind)
     pixels={q:c for c,cells in parts for q in cells}
+    if kind in {'icons','compact-view','tree'}:
+        # Equal transparent margins require even extents on an even canvas.
+        # The layouts above reserve whole cells for this, without scaling or
+        # fractional positioning. Centre each mode independently of its ink.
+        xs,ys=zip(*pixels)
+        dx=(size-1-min(xs)-max(xs))//2;dy=(size-1-min(ys)-max(ys))//2
+        pixels={(x+dx,y+dy):colour for (x,y),colour in pixels.items()}
     if any(not(0<=x<size and 0<=y<size) for x,y in pixels):raise ValueError((kind,size,'out of bounds'))
     return pixels
 

@@ -119,6 +119,12 @@ aliases. `tools/redraw-toolbar.py` applies the treatment and preserves the
 approved reference set; `--source-revision 04066d6` uses the original house
 artwork from the commit preceding the rollout, for repeatable pixel edits.
 
+The three Dolphin view-mode buttons (`view-list-icons`, `view-list-details`,
+`view-list-tree`) must have exactly equal transparent margins on both axes.
+Use even artwork extents on their even canvases; do not accept a half-cell
+offset or centre only one of the three buttons. Keep the grid, compact list
+and tree meanings distinct.
+
 Review in the existing Toolbar explorer at http://127.0.0.1:8765/.
 Do not add separate sample pages or shortcuts. Install only when requested.
 
