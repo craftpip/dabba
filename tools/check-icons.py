@@ -514,6 +514,15 @@ def check_toolbar_artwork():
                 raise ValueError("one-colour toolbar glyph needs the panel colour-scheme stylesheet")
         except (OSError, ET.ParseError, ValueError, IndexError) as error:
             errors.append(f"{path.relative_to(THEME)}: {error}")
+    # Outside alignment previously used the same drawing for perpendicular
+    # operations. Check the actual cell directions on every shipped grid.
+    for folder in ("scalable", "16x16", "22x22"):
+        for edge in ("top", "bottom"):
+            base = THEME / folder / "actions"
+            horizontal = colour_cells((base / f"align-horizontal-{edge}-out.svg").read_text())
+            vertical = colour_cells((base / f"align-vertical-{edge}-out.svg").read_text())
+            if horizontal == vertical or horizontal != {(y, x): c for (x, y), c in vertical.items()}:
+                errors.append(f"{folder}/actions: horizontal and vertical outside alignment guides must differ ({edge})")
     return errors
 
 

@@ -321,6 +321,12 @@ def main():
         else:
             pixels=check.colour_cells(old);pixels,bevels=flatten_panels(pixels,size)
             pixels={xy:PALETTE.get(c,c) for xy,c in pixels.items()};method='flat colour roles; specialised subject pixels retained'
+            if path.stem in {'align-horizontal-top-out','align-horizontal-bottom-out'}:
+                # The earlier alignment renderer gave both axes a horizontal
+                # guide. Transpose our own cells so horizontal alignment uses
+                # a vertical guide; vertical alignment keeps its own drawing.
+                pixels={(y,x):colour for (x,y),colour in pixels.items()}
+                method='correct horizontal outside alignment guide and object direction'
         adaptive=len(set(pixels.values()))==1
         new=svg(pixels,size,title.text if title is not None else path.stem,adaptive)
         plan.append((path,new,{'treatment':method,'flattened_panels':bevels,'adaptive':adaptive,'preserved':False,
