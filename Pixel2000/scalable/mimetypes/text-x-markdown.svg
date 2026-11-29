@@ -1,13 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>Markdown document with MD lettering and AI sparkles</title>
+  <title>Markdown document with AI sparkles</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
   <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
   <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#6389a1" d="M17 20h6v1h-6z M18 24h5v1h-5z"/>
+  <path fill="#6389a1" d="M10 10h8v2h-8z M10 15h2v2h-2z M14 15h8v1h-8z M10 19h2v2h-2z M14 19h6v1h-6z"/>
   <path fill="#51446e" d="M10 14h3v4h2v2h3v3h-3v2h-2v4h-3v-4H8v-2H4v-3h4v-2h2z"/>
   <path fill="#9a70cf" d="M11 16h1v3h2v2h2v1h-2v2h-2v3h-1v-3H9v-2H6v-1h3v-2h2z"/>
   <path fill="#d2b9ed" d="M11 19h1v2h2v1h-2v2h-1v-2H9v-1h2z"/>
   <path fill="#aa7b2c" d="M23 12h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/>
   <path fill="#eac562" d="M23 14h2v2h-2z"/>
-  <path fill="#3e5577" d="M9 7h2v1h-2z M15 7h2v1h-2z M9 8h3v1h-3z M14 8h3v1h-3z M9 9h8v1h-8z M9 10h2v1h-2z M12 10h2v1h-2z M15 10h2v1h-2z M9 11h2v1h-2z M15 11h2v1h-2z M9 12h2v1h-2z M15 12h2v1h-2z M9 13h2v1h-2z M15 13h2v1h-2z M18 7h5v1h-5z M18 8h6v1h-6z M18 9h2v1h-2z M22 9h2v1h-2z M18 10h2v1h-2z M22 10h2v1h-2z M18 11h2v1h-2z M22 11h2v1h-2z M18 12h6v1h-6z M18 13h5v1h-5z"/>
 </svg>
