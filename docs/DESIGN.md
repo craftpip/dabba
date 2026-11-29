@@ -13,11 +13,11 @@ The desktop should look like a coherent set of old-school icons, with bold silho
 ## Application launcher: Ubuntu
 
 The owner replaced Tux with Ubuntu's Circle of Friends as the default Start
-button. Draw the familiar three heads and separated embracing arcs in white
-on an Ubuntu-orange roundel, with stepped edges and a quiet dark-orange rim.
-Keep it original pixel art, recognizable at 24 and 32 px, without lettering,
-embossing or a square tile. The symbolic companion uses the same white mark
-without the orange roundel and follows the panel text colour.
+button, then requested a subtler treatment. Use the three heads and separated
+embracing arcs as a compact, centred, muted-orange mark on transparency.
+Keep the original whole-cell geometry and use solid `#b96d49`; do not fade it
+with opacity. No filled orange roundel, rim, square tile, lettering or glow.
+The symbolic companion uses the same centred mark in the panel text colour.
 
 `apps/start-here-kde.svg` is the colour drawing; `start-here` and
 `start-here-kde-plasma` continue to alias it. The three corresponding symbolic
