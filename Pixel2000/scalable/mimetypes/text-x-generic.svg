@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>TXT flat file-type sample</title>
-  <path fill="#8595ad" d="M8 9h4v4h-4z M8 16h4v4h-4z"/>
-  <path fill="#5e708c" d="M15 9h9v2h-9z M15 12h7v2h-7z M15 16h9v2h-9z M15 19h6v1h-6z"/>
-  <path fill="#9daabd" d="M9 10h2v2h-2z M9 17h2v2h-2z"/>
-  <path fill="#858b92" d="M7 22h1v1h-1z M8 22h1v1h-1z M9 22h1v1h-1z M10 22h1v1h-1z M11 22h1v1h-1z M7 23h1v1h-1z M8 23h1v1h-1z M9 23h1v1h-1z M10 23h1v1h-1z M11 23h1v1h-1z M8 24h1v1h-1z M9 24h1v1h-1z M8 25h1v1h-1z M9 25h1v1h-1z M8 26h1v1h-1z M9 26h1v1h-1z M8 27h1v1h-1z M9 27h1v1h-1z M8 28h1v1h-1z M9 28h1v1h-1z M13 22h1v1h-1z M14 22h1v1h-1z M16 22h1v1h-1z M17 22h1v1h-1z M13 23h1v1h-1z M14 23h1v1h-1z M16 23h1v1h-1z M17 23h1v1h-1z M14 24h1v1h-1z M15 24h1v1h-1z M16 24h1v1h-1z M14 25h1v1h-1z M15 25h1v1h-1z M16 25h1v1h-1z M14 26h1v1h-1z M15 26h1v1h-1z M16 26h1v1h-1z M13 27h1v1h-1z M14 27h1v1h-1z M16 27h1v1h-1z M17 27h1v1h-1z M13 28h1v1h-1z M14 28h1v1h-1z M16 28h1v1h-1z M17 28h1v1h-1z M19 22h1v1h-1z M20 22h1v1h-1z M21 22h1v1h-1z M22 22h1v1h-1z M23 22h1v1h-1z M19 23h1v1h-1z M20 23h1v1h-1z M21 23h1v1h-1z M22 23h1v1h-1z M23 23h1v1h-1z M20 24h1v1h-1z M21 24h1v1h-1z M20 25h1v1h-1z M21 25h1v1h-1z M20 26h1v1h-1z M21 26h1v1h-1z M20 27h1v1h-1z M21 27h1v1h-1z M20 28h1v1h-1z M21 28h1v1h-1z"/>
+  <title>Text file</title>
+  <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
+  <path fill="#d8d7d0" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#777d80" d="M10 10h8v1h-8z M10 13h12v1H10z M10 16h10v1H10z M10 19h12v1H10z M10 22h9v1h-9z"/>
 </svg>

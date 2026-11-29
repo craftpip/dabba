@@ -10,6 +10,38 @@ The desktop should look like a coherent set of old-school icons, with bold silho
 
 **Folders share one identity.** The plain folder uses the pale-yellow palette and stepped tab. Documents, Downloads, Music, Videos, Pictures, Templates, Public, Home, Desktop and the Dolphin Places use the same open stepped folder with a distinct motif for each destination.
 
+## File-type review: keep the style, reduce the decoration
+
+The owner's latest review refines the existing Pixel2000 philosophy; it does
+not replace it. Keep the Windows 2000 familiarity, original pixel drawings,
+recognizable format-specific symbols, and readable format lettering. The
+files and their formats matter more than decorative icon artwork.
+
+For the current four-icon trial (TXT, PDF, PNG, ZIP), use standard file-icon
+metaphors redrawn by hand on the pixel grid: a narrow document with text lines,
+a PDF ribbon, a small picture, and a zipper. Keep the recognizable file
+silhouette. No format lettering on these drawings: recognition comes from
+the symbol. This supersedes the rejected floating-symbol trial; removing
+decorative boxes does not mean removing the file's own silhouette.
+
+- Remove decorative outer boxes, inset frames, and oversized coloured shells
+  from file-type icons. Preserve the actual format symbol; a spreadsheet grid,
+  for example, is meaningful content rather than a decorative frame.
+- Flatten embossed edges and bright highlights. Use restrained versions of
+  the existing format colours; plain TXT must not look highlighted or selected.
+- Reduce the broad, fat appearance by removing the surrounding decoration
+  and leaving transparent margins. Edit whole grid cells; never shrink the
+  finished artwork with a transform or raster conversion.
+- Keep format recognition clear at 24 and 32 px. Do not replace the agreed
+  symbol-first family with oversized labels or invent a different design system.
+- These corrections concern file types. Existing app, folder, and tray
+  identities and all other project rules still apply. A directory is a folder:
+  `inode-directory` aliases `places/folder.svg`, never a separate DIR drawing.
+
+This review supersedes older instructions to put every format inside a
+coloured page or label band. Older session plans are historical; they must
+not reintroduce those decorations or override this refinement.
+
 ## Theme-aware exception: right-side system icons only
 
 - The black right side of the Plasma taskbar uses **pure white (`#ffffff`) system glyphs on transparent backgrounds**. This includes volume, network, Bluetooth, battery, notifications, microphone, brightness, device indicators, and both states of the Status and Notifications chevron.
