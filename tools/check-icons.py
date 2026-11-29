@@ -523,6 +523,13 @@ def check_toolbar_artwork():
             vertical = colour_cells((base / f"align-vertical-{edge}-out.svg").read_text())
             if horizontal == vertical or horizontal != {(y, x): c for (x, y), c in vertical.items()}:
                 errors.append(f"{folder}/actions: horizontal and vertical outside alignment guides must differ ({edge})")
+    tree = colour_cells((THEME / "scalable/actions/view-list-tree.svg").read_text())
+    if tree:
+        xs, ys = zip(*tree)
+        # Odd-height art falls half a cell either side of the centre. The
+        # owner requested the upper position, rather than a low-looking tree.
+        if abs(min(xs) + max(xs) - 31) > 1 or min(ys) + max(ys) not in (30, 31):
+            errors.append("scalable/actions/view-list-tree.svg: centre the view-mode glyph; do not let it sit low")
     return errors
 
 

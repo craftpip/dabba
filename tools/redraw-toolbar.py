@@ -227,6 +227,13 @@ def control(kind,size):
         elif kind=='tree':
             r('#8fa5ac',l+1,t+1,1,h-2)
             for yy in (t+1,t+h//2,t+h-3):r('#8fa5ac',l+1,yy,w//2,1);r(BLUE,l+w//2,yy-1,w//3,3)
+            # Centre this asymmetric tree as a whole, keeping every pixel and
+            # the spacing between branches intact. Prefer the upper cell
+            # when its odd height cannot be centred exactly on an even grid.
+            cells={q for _,group in parts for q in group}
+            dx=(size-1-min(x for x,y in cells)-max(x for x,y in cells))//2
+            dy=(size-1-min(y for x,y in cells)-max(y for x,y in cells))//2
+            parts=[(c,{(x+dx,y+dy) for x,y in group}) for c,group in parts]
         else:
             r(INK,l,t,w,h-2);r(PAPER,l+1,t+1,w-2,h-4)
             if kind=='split-lr':r('#7195a7',m,t+1,1,h-4)
