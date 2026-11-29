@@ -316,9 +316,26 @@ MIME_EQUIVALENTS = (
     ("application-sql", "text-x-sql"),
 )
 
+# These purposes were accidentally reduced to the same generic subject in the
+# first file-type redraw. Their symbols must convey different meanings.
+DISTINCT_MIME_PURPOSES = (
+    ("application-x-krita", "x-office-drawing"),  # paint brush versus drafting pencil/ruler
+    ("text-x-cmake", "application-toml"),  # build tools versus configuration gear
+    ("text-x-apport", "application-toml"),  # bug report versus configuration
+    ("application-x-godot-scene", "application-vnd.visio"),  # scene versus flowchart
+    ("application-vnd.iccprofile", "application-x-godot-shader"),  # palette versus shaded object
+    ("x-media-podcast", "audio-x-generic"),  # microphone versus music notes
+)
+
 
 def check_mime_equivalents():
     errors = []
+    for first, second in DISTINCT_MIME_PURPOSES:
+        folder = THEME / "scalable/mimetypes"
+        left = colour_cells((folder / f"{first}.svg").read_text())
+        right = colour_cells((folder / f"{second}.svg").read_text())
+        if left == right:
+            errors.append(f"mimetypes: different purposes share identical artwork: {first}, {second}")
     for folder in ("scalable", "16x16", "22x22", "24x24"):
         for names in MIME_EQUIVALENTS:
             drawings = {}

@@ -35,6 +35,11 @@ The follow-up review rejected washed-out subject colours and oversimplified
 generic symbols. Keep the quiet paper and compact silhouette, but give the
 subject clearer blues, greens, reds, purples and golds. Add functional detail
 that explains the file, rather than extra decoration or a return to thick frames.
+Different purposes need different subjects: paint uses a brush and swatches,
+drafting uses a pencil and ruler, build files use tools, bug reports use a bug,
+and podcasts use a microphone. Do not distinguish unrelated purposes merely by
+recolouring the same generic cog or diagram. Formats with the same purpose may
+still share their family's symbol.
 The four approved scalable files stay unchanged during the wider redraw.
 Existing native-size versions must follow the same direction, with separately
 drawn small-grid details. `tools/redraw-file-types.py` contains the hand-authored

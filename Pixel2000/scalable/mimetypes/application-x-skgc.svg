@@ -5,6 +5,12 @@
   <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
   <path fill="#61666b" d="M10 12h1v13h-1z"/>
   <path fill="#61666b" d="M10 24h13v1h-13z"/>
-  <path fill="#328c4e" d="M13 13h6v1h2v7h-2v1h-6v-1h-2v-7h2z"/>
-  <path fill="#b9cf66" d="M14 15h4v5h-4z"/>
+  <path fill="#287a49" d="M10 12h9v13h-9z"/>
+  <path fill="#a5c99a" d="M11 14h7v10h-7z"/>
+  <path fill="#43865b" d="M12 16h5v1h-5z"/>
+  <path fill="#43865b" d="M12 19h5v1h-5z"/>
+  <path fill="#43865b" d="M12 22h5v1h-5z"/>
+  <path fill="#9b7927" d="M18 17h4v1h2v7h-2v1h-4v-1h-2v-7h2z"/>
+  <path fill="#e2b745" d="M18 19h4v4h-4z"/>
+  <path fill="#a47b23" d="M19 19h2v4h-2z"/>
 </svg>

@@ -159,14 +159,26 @@ def artwork(kind, size=32, template=False):
                 rect(INK,10,26,13,1)
             else:
                 path(BLUE,'M14 12h9v9h-3v-4h-4v2h-2v4h-4v-6h2v-2h2z')
-        elif kind in {'text','document','log','markdown','news','form','layout'}:
+        elif kind == 'markdown':
+            rect(BLUE,10,10,10,2)
+            for y,w in [(15,10),(19,8),(23,10)]:
+                rect(BLUE,10,y,2,2);rect('#668a9d',14,y,w-2,1)
+            rect('#3c6c4d',14,24,7,1)
+        elif kind == 'form':
+            rect(BLUE,10,10,9,2)
+            for y in [15,20]:
+                rect('#7a919c',10,y,4,4);rect(paper,11,y+1,2,2)
+                rect(BLUE,16,y+1,7,1)
+            path(GREEN,'M10 16h2v1h1v-3h2v4h-2v1h-2v-1h-1z')
+        elif kind in {'layout','news'}:
+            rect(BLUE,10,10,10,2);rect('#69a9cd',10,14,6,6)
+            path(GREEN,'M10 18h2v-2h2v2h2v2h-6z')
+            for y in [14,17,20]:rect(BLUE,18,y,5,1)
+            for y in [23,25]:rect(BLUE,10,y,13,1)
+        elif kind in {'text','document','log'}:
             rect(accent,10,10,8,2 if kind=='document' else 1)
             for y,w in [(14,12),(17,10),(20,12),(23,9)]: rect(accent,10,y,w,1)
-            if kind in {'markdown','form'}:
-                path(GREEN,'M10 21h2v2h2v-4h2v6h-4v-2h-2z')
             if kind=='log': rect(GOLD,10,14,2,1);rect(RED,10,20,2,1)
-            if kind=='layout': rect('#80a4bd',10,14,5,6);rect(paper,16,17,6,2)
-            if kind=='news': rect('#80a4bd',10,14,5,6)
         elif kind=='sheet':
             rect(GREEN,10,12,13,13)
             for y in [15,19,23]:
@@ -187,33 +199,67 @@ def artwork(kind, size=32, template=False):
             if kind=='chart':
                 rect(BLUE,12,19,2,5);rect(GREEN,16,15,2,9);rect(GOLD,20,12,2,12)
             elif kind=='money':
-                path(GREEN,'M13 13h6v1h2v7h-2v1h-6v-1h-2v-7h2z');rect('#b5c482',14,15,4,5)
+                rect('#287a49',10,12,9,13);rect('#a5c99a',11,14,7,10)
+                for y in [16,19,22]:rect('#43865b',12,y,5,1)
+                path('#9b7927','M18 17h4v1h2v7h-2v1h-4v-1h-2v-7h2z')
+                path('#e2b745','M18 19h4v4h-4z');rect('#a47b23',19,19,2,4)
             else:
                 rect(BLUE,12,14,6,2);rect(GREEN,15,18,7,2);rect(GOLD,18,22,4,2)
         elif kind in {'drawing','paint','vector','diagram','scene','network','resource'}:
-            if kind in {'network','diagram','scene'}:
-                rect(INK,15,13,2,9);rect(INK,11,20,11,2)
-                rect(BLUE,13,11,7,4);rect(GREEN,9,20,6,5);rect(GOLD,19,20,5,5)
+            if kind == 'network':
+                rect(INK,15,15,2,7);rect(INK,11,21,11,1)
+                for x,y in [(13,11),(9,20),(19,20)]:
+                    rect('#506f89',x,y,6,5);rect('#84bfd9',x+1,y+1,4,2);rect(INK,x+2,y+5,2,1)
+            elif kind == 'diagram':
+                rect(GREEN,13,11,8,3);rect(INK,16,14,1,4)
+                path(BLUE,'M15 16h3v1h2v3h-2v1h-3v-1h-2v-3h2z')
+                rect(INK,10,19,3,1);rect(INK,20,19,3,1)
+                rect(INK,10,19,1,5);rect(INK,22,19,1,5)
+                rect('#cf8b3d',9,23,6,3);rect('#cf8b3d',19,23,6,3)
+            elif kind == 'scene':
+                rect('#8cb7cd',10,12,13,12);rect('#548c59',10,22,13,3)
+                path('#bd8650','M13 18h2v-2h2v2h2v5h-6z')
+                rect('#e4b64b',20,14,2,2);rect('#c7d8b6',15,20,2,3)
             elif kind=='resource':
                 rect(BLUE,10,12,5,5);rect(GOLD,18,12,5,5);rect(GREEN,14,20,5,5)
             elif kind=='vector':
-                path('#ab8743','M16 11h2v2h2v2h2v3h-2v3h-2v3h-2v-3h-2v-3h-2v-3h2v-2h2z')
-                rect(paper,16,15,2,3);rect(INK,16,19,2,5)
+                rect(BLUE,10,23,13,1);rect(BLUE,10,21,1,3);rect(BLUE,22,21,1,3)
+                rect('#407fac',9,22,3,3);rect('#407fac',21,22,3,3)
+                path('#b7832c','M17 11h3v2h2v2h2v3h-2v2h-2v2h-3v-2h-2v-2h-2v-3h2v-2h2z')
+                rect(paper,17,15,3,3);rect(INK,18,18,1,4)
+            elif kind == 'paint':
+                for c,x,y in [(RED,10,12),(GOLD,13,12),(GREEN,10,15)]:rect(c,x,y,2,2)
+                path('#3f7bb0','M21 11h3v3h-2v2h-2v2h-2v2h-3v-3h2v-2h2v-2h2z')
+                path('#c29b55','M14 18h4v3h-2v2h-3v-3h1z')
+                path('#4e5862','M12 21h4v3h-1v2h-5v-2h2z')
             else:
-                rect('#a8c2d0',10,14,7,8);rect('#b98753',11,15,5,6)
-                path(GREEN,'M14 23h2v-2h2v-2h2v-2h2v-2h2v3h-2v2h-2v2h-2v2h-4z')
-                rect('#555c65',21,14,3,2)
+                rect('#5f9dbd',10,13,4,12)
+                for y in [15,18,21]:rect(paper,10,y,2,1)
+                path('#d7a235','M21 11h3v3h-2v2h-2v2h-2v2h-2v2h-3v-3h2v-2h2v-2h2v-2h2z')
+                rect('#b5614d',21,11,3,2);rect('#515b61',12,22,3,2)
         elif kind in {'picture','animation','layers','camera','palette','shader'}:
-            if kind in {'palette','shader'}:
+            if kind == 'shader':
+                path('#70529a','M14 12h6v1h2v2h2v7h-2v2h-2v1h-6v-1h-2v-2h-2v-7h2v-2h2z')
+                path('#4a8cbb','M12 15h5v8h-3v-1h-2z')
+                path('#d08a45','M17 13h3v2h2v3h-5z')
+                path('#ab60a7','M18 18h5v4h-3v2h-2z')
+            elif kind=='palette':
                 for c,x,y in [(BLUE,10,12),(RED,17,12),(GREEN,10,19),(GOLD,17,19)]:rect(c,x,y,6,6)
             elif kind=='camera':
                 rect(INK,10,14,13,9);rect(INK,13,12,6,2);rect('#91aabc',14,16,5,5);rect('#527a94',15,17,3,3)
+            elif kind == 'animation':
+                rect('#60829e',9,12,11,10);rect('#9bc4d2',10,13,9,8)
+                rect('#5d7194',12,15,12,11);rect('#a6cad4',13,16,10,9)
+                path('#d1a33b','M16 17h2v1h2v1h2v2h-2v1h-2v1h-2z')
+            elif kind == 'layers':
+                rect('#8a5ca3',10,19,14,7);rect('#d4d8d2',11,20,12,5)
+                rect('#56946c',9,15,14,7);rect('#b8d0a0',10,16,12,5)
+                rect('#527fa7',10,11,13,7);rect('#9bc7db',11,12,11,5)
+                path(GREEN,'M11 16h2v-2h2v2h2v-1h2v2h-8z')
             else:
-                if kind in {'animation','layers'}:rect(INK,9,11,13,12)
-                rect('#78a9c6',10,13 if kind in {'animation','layers'} else 12,13,11)
+                rect('#78a9c6',10,12,13,11)
                 rect('#e1b74e',12,14,3,3)
                 path(GREEN,'M10 21h2v-2h2v-2h2v2h2v2h2v-2h2v2h1v3H10z')
-                if kind=='layers':rect(PURPLE,10,24,13,2)
         elif kind in {'code','braces','webcode','web','config','gear','bug','ruby','java','python','docker','tools','terminal','patch','binary'}:
             if kind in {'code','webcode'}:
                 path(BLUE,'M13 12h2v2h-2v2h-2v2h2v2h2v2h-2v-2h-2v-2H9v-2h2v-2h2z M19 12h2v2h2v2h2v2h-2v2h-2v2h-2v-2h2v-2h2v-2h-2v-2h-2z')
@@ -225,7 +271,16 @@ def artwork(kind, size=32, template=False):
                 path(BLUE,'M13 12h7v1h2v2h1v7h-2v2h-2v1h-6v-1h-2v-2h-1v-7h1v-2h2z')
                 rect('#a7c7cf',11,17,11,2);rect('#a7c7cf',15,13,2,11)
                 rect(GREEN,18,14,3,3);rect(GREEN,12,20,3,3)
-            elif kind in {'config','gear','tools','bug'}:
+            elif kind == 'tools':
+                path('#6a8c9a','M19 11h4v2h-2v2h2v-2h2v4h-2v2h-3v2h-2v2h-2v2h-3v-3h2v-2h2v-2h2v-3h-1v-3h1z')
+                path('#cd8736','M10 12h2v2h2v2h2v2h2v2h2v4h-3v-2h-2v-2h-2v-2h-2v-2H9v-3h1z')
+            elif kind == 'bug':
+                for y in [15,19,23]:rect(INK,9,y,4,1);rect(INK,20,y,4,1)
+                rect(INK,14,11,5,4)
+                path('#bd4e43','M13 14h7v2h2v7h-2v2h-7v-2h-2v-7h2z')
+                rect(INK,16,14,1,11)
+                for x,y in [(13,16),(18,17),(13,21),(18,22)]:rect('#6d423e',x,y,2,2)
+            elif kind in {'config','gear'}:
                 path('#8a7656' if kind=='gear' else BLUE,'M14 12h5v2h3v3h2v5h-2v3h-3v2h-5v-2h-3v-3H9v-5h2v-3h3z')
                 rect(paper,14,17,5,5);rect(INK,15,18,3,3)
                 if kind=='bug':rect(RED,15,18,3,3)
@@ -255,10 +310,14 @@ def artwork(kind, size=32, template=False):
                 for y in [15,19,23]:rect(INK,10,y,2,1);rect(INK,21,y,2,1)
                 rect(INK,14,12,1,2);rect(INK,18,12,1,2)
         elif kind in {'music','wave','piano','podcast','video','subtitle'}:
-            if kind in {'music','podcast'}:
+            if kind == 'podcast':
+                path('#8d5caf','M15 11h4v1h1v9h-1v1h-4v-1h-1v-9h1z')
+                rect('#b6a0cc',16,13,2,5)
+                path('#537c9e','M11 17h2v5h2v1h4v-1h2v-5h2v6h-2v2h-3v1h-2v-1h-3v-2h-2z')
+                rect(INK,16,25,2,2);rect(INK,13,26,8,1)
+            elif kind=='music':
                 path(PURPLE,'M14 12h9v3h-2v8h-2v2h-4v-2h-1v-2h5v-6h-3v8h-2v2h-4v-2H9v-2h5z')
                 rect('#bd8357',16,12,5,2)
-                if kind=='podcast':rect(BLUE,10,10,2,6);rect(BLUE,9,11,1,4)
             elif kind=='wave':
                 path(TEAL,'M10 17h2v-3h2v6h2V11h2v12h2v-7h2v3h2v2h-4v4h-4v-3h-4v-3h-2z')
             elif kind=='piano':
@@ -289,8 +348,10 @@ def artwork(kind, size=32, template=False):
                 path('#8996a4','M13 12h7v1h2v2h2v7h-2v2h-2v1h-7v-1h-2v-2H9v-7h2v-2h2z')
                 path('#bac2c4','M13 14h7v1h2v6h-2v2h-7v-2h-2v-6h2z');rect(BLUE,15,17,4,4);rect(paper,16,18,2,2)
             else:
-                path('#5c8b79','M15 11h3v1h3v2h3v9h-3v2h-3v1h-3v-1h-3v-2H9v-9h3v-2h3z')
-                rect('#a0baa4',15,15,3,9);rect('#c4d0ad',12,14,9,2)
+                path('#476b7e','M15 11h3v1h3v2h3v10h-3v2h-3v1h-3v-1h-3v-2H9V14h3v-2h3z')
+                path('#56b49b','M10 15h2v1h3v2h1v7h-1v-1h-3v-2h-2z')
+                path('#528db7','M17 18h2v-2h3v-1h1v8h-3v2h-3z')
+                path('#9bcebb','M15 12h3v2h3v1h-3v2h-3v-1h-3v-2h3z')
         elif kind in {'book','notebook','addressbook'}:
             rect('#8c7258' if kind=='book' else BLUE,10,11,13,15)
             rect('#d6d4c5',13,12,9,13);rect('#bba879',11,12,2,13)
@@ -370,7 +431,18 @@ def artwork(kind, size=32, template=False):
             rect(TEAL,x,y,w,h);rect('#8eb9ac',x+1,y+1,w-2,1);rect('#286663',x,y+h//2,w,1)
         elif kind=='slide':
             rect('#bd784b',x,y,w,h-1);rect('#e4d9bc',x+1,y+1,w-2,h-3);rect(INK,x+w//2,y+h-1,1,1)
-        elif kind in {'drawing','paint','vector','diagram','chart','timeline','money'}:
+        elif kind in {'drawing','paint','vector'}:
+            rect(BLUE,x,y,2,h)
+            path('#d7a235','M10 7h2v2h-1v1h-1v1H8v-2h1V8h1z' if size==16 else 'M14 10h3v2h-1v2h-2v2h-2v2h-2v-3h2v-2h2z')
+            rect(INK,x+2,y+h-1,2,1)
+        elif kind == 'diagram':
+            if size==16:
+                rect(INK,8,8,1,4);rect(INK,6,10,5,1)
+                rect(BLUE,7,7,3,2);rect(GREEN,6,11,2,2);rect(GOLD,10,11,2,2)
+            else:
+                rect(INK,11,12,1,6);rect(INK,8,15,9,1)
+                rect(BLUE,10,10,4,3);rect(GREEN,8,16,3,3);rect(GOLD,14,16,3,3)
+        elif kind in {'chart','timeline','money'}:
             rect(accent,x,y+2,2,h-2);rect(GOLD,x+3,y,2,h)
             if size==24:rect(GREEN,x+6,y+3,2,h-3)
         elif kind in {'zip','compressed'}:
@@ -379,7 +451,10 @@ def artwork(kind, size=32, template=False):
                 rect('#dfc486',x+2,y-1,1,1);rect('#dfc486',x+1,y,1,1);rect('#565b5b',x+1,y+1,3,3);rect('#b6bfc1',x+2,y+2,1,1);rect('#dfc486',x+2,y+4,1,1)
             else:
                 rect('#dfc486',x+2,y-1,2,2);rect('#dfc486',x+4,y+1,2,2);rect('#565b5b',x+1,y+2,6,5);rect('#b6bfc1',x+2,y+3,4,3);rect('#565b5b',x+3,y+4,2,1);rect('#dfc486',x+2,y+7,2,2)
-        elif kind in {'document','text','markdown','log','layout','news','empty'}:
+        elif kind in {'layout','news'}:
+            rect(BLUE,x,y,w,1);rect('#69a9cd',x,y+2,2 if size==16 else 3,h-2)
+            for yy in range(y+2,y+h,2):rect(BLUE,x+(3 if size==16 else 5),yy,2 if size==16 else 3,1)
+        elif kind in {'document','text','markdown','log','empty'}:
             if kind!='empty':
                 for yy in range(y,y+h,2):rect(accent,x,yy,w-(1 if yy==y else 0),1)
         elif kind in {'disc','cube'}:

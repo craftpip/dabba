@@ -3,9 +3,13 @@
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
   <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
   <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#61666b" d="M15 13h2v9h-2z"/>
-  <path fill="#61666b" d="M11 20h11v2h-11z"/>
-  <path fill="#326fb5" d="M13 11h7v4h-7z"/>
-  <path fill="#328c4e" d="M9 20h6v5h-6z"/>
-  <path fill="#dfaa32" d="M19 20h5v5h-5z"/>
+  <path fill="#328c4e" d="M13 11h8v3h-8z"/>
+  <path fill="#61666b" d="M16 14h1v4h-1z"/>
+  <path fill="#326fb5" d="M15 16h3v1h2v3h-2v1h-3v-1h-2v-3h2z"/>
+  <path fill="#61666b" d="M10 19h3v1h-3z"/>
+  <path fill="#61666b" d="M20 19h3v1h-3z"/>
+  <path fill="#61666b" d="M10 19h1v5h-1z"/>
+  <path fill="#61666b" d="M22 19h1v5h-1z"/>
+  <path fill="#cf8b3d" d="M9 23h6v3h-6z"/>
+  <path fill="#cf8b3d" d="M19 23h6v3h-6z"/>
 </svg>
