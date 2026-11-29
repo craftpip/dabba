@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-x-kexi-connectiondata</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#208d91" d="M12 11h9v1h2v11h-2v2h-9v-1h-2V12h2z"/>
-  <path fill="#8ecdc6" d="M12 12h9v2h-9z"/>
-  <path fill="#256a6b" d="M11 16h11v1h-11z"/>
-  <path fill="#256a6b" d="M11 21h11v1h-11z"/>
-  <path fill="#58b6a5" d="M12 23h9v1h-9z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#276b76" d="M8 14h12v1h3v2h1v10h-1v1h-3v1H8v-1H5v-1H4V17h1v-2h3z"/>
+  <path fill="#27959a" d="M5 18h18v8h-3v2H8v-1H5z"/>
+  <path fill="#8bd1c9" d="M8 15h12v1h2v2h-2v1H8v-1H6v-2h2z"/>
+  <path fill="#276b76" d="M5 21h3v1h12v-1h3v2h-3v1H8v-1H5z"/>
+  <path fill="#a3dad0" d="M7 20h2v1h-2z"/>
+  <path fill="#a3dad0" d="M7 25h2v1h-2z"/>
 </svg>

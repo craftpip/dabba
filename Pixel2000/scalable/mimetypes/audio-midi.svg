@@ -1,14 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>audio-midi</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#61666b" d="M10 13h13v11h-13z"/>
-  <path fill="#e2dfd2" d="M11 14h2v9h-2z"/>
-  <path fill="#e2dfd2" d="M14 14h2v9h-2z"/>
-  <path fill="#e2dfd2" d="M17 14h2v9h-2z"/>
-  <path fill="#e2dfd2" d="M20 14h2v9h-2z"/>
-  <path fill="#61666b" d="M12 14h2v5h-2z"/>
-  <path fill="#61666b" d="M15 14h2v5h-2z"/>
-  <path fill="#61666b" d="M21 14h2v5h-2z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#454d60" d="M4 17h23v12h-23z"/>
+  <path fill="#eee9d6" d="M5 18h3v10h-3z"/>
+  <path fill="#eee9d6" d="M9 18h3v10h-3z"/>
+  <path fill="#eee9d6" d="M13 18h3v10h-3z"/>
+  <path fill="#eee9d6" d="M17 18h3v10h-3z"/>
+  <path fill="#eee9d6" d="M21 18h3v10h-3z"/>
+  <path fill="#454d60" d="M7 18h2v6h-2z"/>
+  <path fill="#454d60" d="M11 18h2v6h-2z"/>
+  <path fill="#454d60" d="M19 18h2v6h-2z"/>
+  <path fill="#454d60" d="M23 18h2v6h-2z"/>
 </svg>

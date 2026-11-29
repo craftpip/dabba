@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-x-font-ttf</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#8950ae" d="M14 12h5v2h2v3h1v7h-3v-4h-5v4h-3v-7h1v-3h2z"/>
-  <path fill="#dadcd9" d="M15 15h3v3h-3z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#74528d" d="M10 14h8v2h2v4h2v9h-4v-5h-8v5H6v-9h2v-4h2z"/>
+  <path fill="#a987c8" d="M10 20h8v2h-8z"/>
+  <path fill="#dedfd7" d="M12 17h4v5h-4z"/>
 </svg>

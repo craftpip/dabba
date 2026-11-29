@@ -2,18 +2,18 @@
 """Hand-authored Pixel2000 file drawings in the owner-approved standard style.
 
 All geometry below is original whole-cell artwork, not converted source art.
-The four approved scalable drawings are immutable references. Native 16/24
+The fourteen approved scalable drawings are immutable references. Native 16/24
 versions use separately authored layouts, rather than scaled coordinates.
 """
 from pathlib import Path
 from xml.sax.saxutils import escape
 import json
+from file_type_art import expressive, miniature
 
 ROOT = Path(__file__).resolve().parents[1]
 THEME = ROOT / 'Pixel2000'
 REFERENCES = {'text-x-generic', 'application-pdf', 'image-png', 'application-zip'}
-# The owner is reviewing this small set. Do not overwrite it or propagate its
-# new direction to other icons before explicit approval.
+# Approved references: keep their exact pixels during the wider rollout.
 PILOT_REFERENCES = REFERENCES | {
     'text-x-markdown', 'application-msword', 'application-vnd.ms-word',
     'application-vnd.ms-word.document.macroEnabled.12',
@@ -60,6 +60,8 @@ def classify(name):
     n = name.lower()
     exact = {
         'application-pdf': 'pdf', 'text-x-generic': 'text',
+        'android-package-archive': 'android',
+        'application-vnd.android.package-archive': 'android',
         'application-zip': 'zip', 'application-x-zip-compressed': 'zip',
         'application-json': 'braces', 'application-toml': 'config',
         'application-atom+xml': 'feed', 'application-certificate': 'certificate',
@@ -72,7 +74,7 @@ def classify(name):
         'application-vnd.nokia.xml.qt.resource': 'resource',
         'application-vnd.oasis.opendocument.web-template': 'web',
         'application-x-audacity-project': 'wave', 'application-x-bittorrent': 'download',
-        'application-x-blender': 'cube', 'application-x-designer': 'layout',
+        'application-x-blender': 'blender', 'application-x-designer': 'layout',
         'application-x-desktop': 'shortcut', 'application-x-godot-project': 'cube',
         'application-x-godot-resource': 'resource', 'application-x-godot-scene': 'scene',
         'application-x-godot-shader': 'shader', 'application-x-java': 'java',
@@ -486,7 +488,10 @@ def artwork(kind, size=32, template=False):
 
 def svg(name, kind, size=32):
     template = any(s in name.lower() for s in ('template', 'addin', 'stencil'))
-    parts=artwork(kind,size,template)
+    # Dedicated application cues do not use the earlier generic subjects.
+    legacy_kind = {'android': 'package', 'blender': 'cube'}.get(kind, kind)
+    parts = (expressive(kind, name, artwork(legacy_kind, 32, False)) if size == 32
+             else miniature(kind, name, size))
     dimensions=256 if size==32 else size
     rows=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{dimensions}" height="{dimensions}" viewBox="0 0 {size} {size}" shape-rendering="crispEdges">',f'  <title>{escape(name)}</title>']
     rows += [f'  <path fill="{c}" d="{d}"/>' for c,d in parts]
@@ -507,11 +512,11 @@ def main():
         keep=size==32 and path.stem in PILOT_REFERENCES
         if not keep:path.write_text(svg(path.stem,kind,size))
         report.append({'file':str(path.relative_to(ROOT)),'symbol':kind,'grid':size,
-                       'protected_reference':keep, 'pilot_under_review':keep,
-                       'approved_reference':False})
+                       'protected_reference':keep, 'pilot_under_review':False,
+                       'approved_reference':keep})
     (ROOT/'_preview/approved-file-type-redo-symbols.json').write_text(json.dumps(report,indent=2)+'\n')
     protected=sum(size==32 and path.stem in PILOT_REFERENCES for path,kind,size in plan)
-    print(f'{len(plan)} drawings: {protected} pilot references protected; {len(plan)-protected} redrawn.')
+    print(f'{len(plan)} drawings: {protected} approved references protected; {len(plan)-protected} redrawn.')
 
 
 if __name__=='__main__':main()

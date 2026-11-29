@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" shape-rendering="crispEdges">
   <title>application-vnd.oasis.opendocument.spreadsheet-flat-xml</title>
   <path fill="#61666b" d="M5 3h10v1h1v1h1v1h1v1h1v14H5z"/>
-  <path fill="#dadcd9" d="M6 4h9v4h3v12H6z"/>
-  <path fill="#aeb1b0" d="M15 4h1v1h1v1h1v1h-3z"/>
-  <path fill="#328c4e" d="M8 10h8v8h-8z"/>
-  <path fill="#d5dec9" d="M9 12h6v1h-6z"/>
-  <path fill="#d5dec9" d="M9 15h6v1h-6z"/>
-  <path fill="#d5dec9" d="M10 11h1v6h-1z"/>
-  <path fill="#d5dec9" d="M13 11h1v6h-1z"/>
+  <path fill="#dedfd7" d="M6 4h9v4h3v12H6z"/>
+  <path fill="#b3b9b7" d="M15 4h1v1h1v1h1v1h-3z"/>
+  <path fill="#34764b" d="M3 11h16v11h-16z"/>
+  <path fill="#6cad76" d="M4 12h14v9h-14z"/>
+  <path fill="#d8e4c9" d="M4 12h14v1h-14z"/>
+  <path fill="#d8e4c9" d="M4 15h14v1h-14z"/>
+  <path fill="#d8e4c9" d="M4 18h14v1h-14z"/>
+  <path fill="#d8e4c9" d="M8 13h1v8h-1z"/>
+  <path fill="#d8e4c9" d="M13 13h1v8h-1z"/>
+  <path fill="#dfac38" d="M14 19h3v2h-3z"/>
 </svg>

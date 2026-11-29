@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>audio-x-wav</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#208d91" d="M10 17h2v-3h2v6h2V11h2v12h2v-7h2v3h2v2h-4v4h-4v-3h-4v-3h-2z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#71919a" d="M4 21h23v1h-23z"/>
+  <path fill="#267a81" d="M5 20h2v-3h2v8H7v-3H5z M10 15h3v13h-3z M14 12h3v17h-3z M18 17h3v9h-3z M22 19h3v5h-3z"/>
+  <path fill="#69c2b0" d="M15 15h1v11h-1z"/>
+  <path fill="#69c2b0" d="M11 18h1v7h-1z"/>
 </svg>

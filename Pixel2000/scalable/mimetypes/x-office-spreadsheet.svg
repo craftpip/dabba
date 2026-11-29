@@ -1,21 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>x-office-spreadsheet</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#328c4e" d="M10 12h13v13h-13z"/>
-  <path fill="#d3e2c7" d="M11 15h3v1h-3z"/>
-  <path fill="#d3e2c7" d="M15 15h3v1h-3z"/>
-  <path fill="#d3e2c7" d="M19 15h3v1h-3z"/>
-  <path fill="#d3e2c7" d="M11 19h3v1h-3z"/>
-  <path fill="#d3e2c7" d="M15 19h3v1h-3z"/>
-  <path fill="#d3e2c7" d="M19 19h3v1h-3z"/>
-  <path fill="#d3e2c7" d="M11 23h3v1h-3z"/>
-  <path fill="#d3e2c7" d="M15 23h3v1h-3z"/>
-  <path fill="#d3e2c7" d="M19 23h3v1h-3z"/>
-  <path fill="#d3e2c7" d="M14 16h1v3h-1z"/>
-  <path fill="#d3e2c7" d="M18 16h1v3h-1z"/>
-  <path fill="#d3e2c7" d="M14 20h1v3h-1z"/>
-  <path fill="#d3e2c7" d="M18 20h1v3h-1z"/>
-  <path fill="#a8cf65" d="M11 13h11v1h-11z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#296b43" d="M4 16h20v13h-20z"/>
+  <path fill="#65ad75" d="M5 17h18v11h-18z"/>
+  <path fill="#dce8d1" d="M5 17h18v2h-18z"/>
+  <path fill="#dce8d1" d="M5 20h18v1h-18z"/>
+  <path fill="#dce8d1" d="M5 24h18v1h-18z"/>
+  <path fill="#dce8d1" d="M10 19h1v9h-1z"/>
+  <path fill="#dce8d1" d="M16 19h1v9h-1z"/>
+  <path fill="#e4c858" d="M17 25h5v2h-5z"/>
+  <path fill="#347ab9" d="M6 25h2v2h-2z"/>
+  <path fill="#347ab9" d="M8 23h1v4h-1z"/>
 </svg>

@@ -1,9 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" shape-rendering="crispEdges">
   <title>application-vnd.oasis.opendocument.presentation-template</title>
+  <path fill="#8e9aa0" d="M8 3h11v17h-11z"/>
   <path fill="#61666b" d="M5 3h10v1h1v1h1v1h1v1h1v14H5z"/>
-  <path fill="#dadcd9" d="M6 4h9v4h3v12H6z"/>
-  <path fill="#aeb1b0" d="M15 4h1v1h1v1h1v1h-3z"/>
-  <path fill="#cc7137" d="M8 10h8v7h-8z"/>
-  <path fill="#e4d9bc" d="M9 11h6v5h-6z"/>
-  <path fill="#61666b" d="M12 17h1v1h-1z"/>
+  <path fill="#dedfd7" d="M6 4h9v4h3v12H6z"/>
+  <path fill="#b3b9b7" d="M15 4h1v1h1v1h1v1h-3z"/>
+  <path fill="#a85e37" d="M3 11h17v10h-17z"/>
+  <path fill="#e8dfc7" d="M4 12h15v8h-15z"/>
+  <path fill="#dfac38" d="M6 16h2v3h-2z"/>
+  <path fill="#cc4c40" d="M10 14h2v5h-2z"/>
+  <path fill="#d48d43" d="M14 13h2v6h-2z"/>
+  <path fill="#61666b" d="M10 21h3v1h-3z"/>
+  <path fill="#61666b" d="M7 22h9v1h-9z"/>
 </svg>

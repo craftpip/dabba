@@ -311,7 +311,15 @@ def check_tile(path):
 # so reviewing one key also checks the key used by the MIME database.
 MIME_EQUIVALENTS = (
     ("android-package-archive", "application-vnd.android.package-archive"),
-    ("application-msword", "application-vnd.ms-word"),
+    # Word's application cue must stay consistent across legacy, OOXML and
+    # macro-enabled keys, including separately drawn native-size versions.
+    ("application-msword", "application-vnd.ms-word",
+     "application-vnd.ms-word.document.macroEnabled.12",
+     "application-vnd.openxmlformats-officedocument.wordprocessingml.document"),
+    ("application-msword-template", "application-vnd.ms-word.template.macroEnabled.12",
+     "application-vnd.openxmlformats-officedocument.wordprocessingml.template"),
+    # Alternate ZIP MIME names must receive the approved hanging-pull design too.
+    ("application-zip", "application-x-zip-compressed"),
     ("application-rtf", "text-rtf"),
     ("application-sql", "text-x-sql"),
 )
@@ -325,6 +333,10 @@ DISTINCT_MIME_PURPOSES = (
     ("application-x-godot-scene", "application-vnd.visio"),  # scene versus flowchart
     ("application-vnd.iccprofile", "application-x-godot-shader"),  # palette versus shaded object
     ("x-media-podcast", "audio-x-generic"),  # microphone versus music notes
+    ("x-office-spreadsheet", "x-office-presentation"),  # ledger versus slide chart
+    ("image-gif", "image-png"),  # animation cue versus still photograph
+    ("android-package-archive", "application-zip"),  # installable Android app versus ZIP
+    ("application-x-blender", "application-x-godot-project"),  # distinct application cues
 )
 
 

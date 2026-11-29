@@ -1,15 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-x-shockwave-flash</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#61666b" d="M9 12h15v13h-15z"/>
-  <path fill="#599ab7" d="M11 14h11v9h-11z"/>
-  <path fill="#ccd3cd" d="M9 13h1v2h-1z"/>
-  <path fill="#ccd3cd" d="M23 13h1v2h-1z"/>
-  <path fill="#ccd3cd" d="M9 17h1v2h-1z"/>
-  <path fill="#ccd3cd" d="M23 17h1v2h-1z"/>
-  <path fill="#ccd3cd" d="M9 21h1v2h-1z"/>
-  <path fill="#ccd3cd" d="M23 21h1v2h-1z"/>
-  <path fill="#e6b333" d="M14 15h2v1h2v1h2v2h-2v1h-2v1h-2z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#3f5367" d="M4 15h23v14h-23z"/>
+  <path fill="#679bc0" d="M7 17h17v10h-17z"/>
+  <path fill="#d3d9d5" d="M5 16h1v2h-1z"/>
+  <path fill="#d3d9d5" d="M25 16h1v2h-1z"/>
+  <path fill="#d3d9d5" d="M5 20h1v2h-1z"/>
+  <path fill="#d3d9d5" d="M25 20h1v2h-1z"/>
+  <path fill="#d3d9d5" d="M5 24h1v2h-1z"/>
+  <path fill="#d3d9d5" d="M25 24h1v2h-1z"/>
+  <path fill="#f1c35a" d="M12 18h2v1h2v1h2v1h2v2h-2v1h-2v1h-2v1h-2z"/>
 </svg>

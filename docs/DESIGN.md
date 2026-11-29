@@ -10,35 +10,36 @@ The desktop should look like a coherent set of old-school icons, with bold silho
 
 **Folders share one identity.** The plain folder uses the pale-yellow palette and stepped tab. Documents, Downloads, Music, Videos, Pictures, Templates, Public, Home, Desktop and the Dolphin Places use the same open stepped folder with a distinct motif for each destination.
 
-## Current file-type pilot: review before any wider rollout
+## Approved expressive file-type style: apply across file types
 
-The latest owner request limits changes to Markdown, TXT, PDF, PNG, ZIP and
-Microsoft Word document/template variants, including the RTF companion keys.
-The exact 14-drawing scope is recorded in `_preview/expressive-file-pilot-scope.json`.
-Iterate on that set in the existing explorer until the owner explicitly likes
-it; apply the agreed direction to other files only after explicit approval.
-Do not reinstall a trial or create a separate preview page or shortcut.
+The owner approved the expressive Markdown, TXT, PDF, PNG, ZIP and Microsoft
+Word document/template pilot, including RTF, and explicitly requested this
+direction for all remaining file types. Keep the 14 approved scalable drawings
+unchanged; the exact reference set is in `PILOT_REFERENCES` in
+`tools/redraw-file-types.py`. Apply the same principles to every other MIME
+family and its existing native-size drawings, with purposeful variation.
 
-Keep the recognizable file silhouette, but give the image enough prominence
-to explain its purpose immediately. A meaningful symbol can overlap the paper
-or extend beyond it; it does not need to fit inside the paper rectangle. Keep
-the overall pixel canvas crisp and reasonably compact, without heavy frames,
-embossing or blur. Familiarity and expressive, purposeful detail come first.
-PDF must retain the familiar red PDF/Acrobat ribbon. Do not write extension
-labels such as DOCX or TXT on the drawing. The owner liked the revised pilot,
-including Word's familiar W mark, and requested one further change: Markdown
-should use an AI sparkle. Keep its file silhouette and writing cues, with a
-prominent purple four-point sparkle overlapping the paper and a smaller gold
-sparkle. This latest correction changes Markdown only; do not roll it out to
-other formats or install it without the owner's next instruction.
-The owner tried **MD** lettering, then rejected it and requested its removal.
-Markdown keeps the AI sparkles and writing cues without MD lettering. The
-no-extension-label rule applies to Markdown again.
+Keep a recognizable file silhouette and give the main image enough prominence
+to explain the file immediately. A meaningful symbol may overlap the paper or
+extend beyond it. Use familiar file/application cues, clear subject colours,
+and useful details. Avoid broad decorative shells, heavy frames, embossing,
+washed-out symbols, and unrelated purposes sharing one generic drawing.
+A spreadsheet is a ledger, a presentation has a chart on a screen, audio has
+music/waveform cues, and archives have clear zippers or parcels. Related formats
+can share a family symbol. Templates use stacked sheets. Small sizes have
+separately authored whole-cell drawings, never scaled SVG geometry.
 
-The earlier approved four were a starting point, not permanent approval of
-every later iteration. All earlier constraints still apply where compatible
-with this latest pilot request. `tools/redraw-file-types.py` protects these
-scalable trial drawings from being overwritten by its wider generator.
+PDF keeps the familiar red PDF/Acrobat ribbon; Word keeps its familiar W.
+Do not write format extensions such as TXT or DOCX on icons. Markdown retains
+the purple AI sparkle, smaller gold sparkle and writing cues. The owner tried
+MD lettering, rejected it, and requested its removal: do not reintroduce it.
+Do not copy Markdown's AI sparkle onto unrelated types.
+
+Review in the existing File Types explorer at **http://127.0.0.1:8765/**.
+Do not add sample pages or shortcuts. A request to draw the remaining types
+authorizes the repository and explorer changes; install only when requested.
+`tools/redraw-file-types.py` protects the approved references and uses original
+whole-cell geometry in `tools/file_type_art.py` for the remaining drawings.
 
 ## Earlier file-type review: keep the style, reduce the decoration
 

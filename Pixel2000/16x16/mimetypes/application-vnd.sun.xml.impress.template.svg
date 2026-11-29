@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>application-vnd.sun.xml.impress.template</title>
+  <path fill="#8e9aa0" d="M6 2h7v11h-7z"/>
   <path fill="#61666b" d="M4 2h6v1h1v1h1v1h1v9H4z"/>
-  <path fill="#dadcd9" d="M5 3h5v3h2v7H5z"/>
-  <path fill="#aeb1b0" d="M10 3h1v1h1v1h-2z"/>
-  <path fill="#cc7137" d="M6 7h5v4h-5z"/>
-  <path fill="#e4d9bc" d="M7 8h3v2h-3z"/>
-  <path fill="#61666b" d="M8 11h1v1h-1z"/>
+  <path fill="#dedfd7" d="M5 3h5v3h2v7H5z"/>
+  <path fill="#b3b9b7" d="M10 3h1v1h1v1h-2z"/>
+  <path fill="#a85e37" d="M2 8h11v6h-11z"/>
+  <path fill="#e8dfc7" d="M3 9h9v4h-9z"/>
+  <path fill="#cc4c40" d="M4 11h2v2h-2z"/>
+  <path fill="#dfac38" d="M7 10h2v3h-2z"/>
+  <path fill="#61666b" d="M6 14h3v1h-3z"/>
 </svg>

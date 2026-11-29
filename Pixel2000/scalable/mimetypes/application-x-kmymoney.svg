@@ -1,16 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-x-kmymoney</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#61666b" d="M10 12h1v13h-1z"/>
-  <path fill="#61666b" d="M10 24h13v1h-13z"/>
-  <path fill="#287a49" d="M10 12h9v13h-9z"/>
-  <path fill="#a5c99a" d="M11 14h7v10h-7z"/>
-  <path fill="#43865b" d="M12 16h5v1h-5z"/>
-  <path fill="#43865b" d="M12 19h5v1h-5z"/>
-  <path fill="#43865b" d="M12 22h5v1h-5z"/>
-  <path fill="#9b7927" d="M18 17h4v1h2v7h-2v1h-4v-1h-2v-7h2z"/>
-  <path fill="#e2b745" d="M18 19h4v4h-4z"/>
-  <path fill="#a47b23" d="M19 19h2v4h-2z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#61757e" d="M5 15h1v14h-1z"/>
+  <path fill="#61757e" d="M5 28h21v1h-21z"/>
+  <path fill="#367750" d="M4 15h15v13h-15z"/>
+  <path fill="#9dcb91" d="M5 16h13v11h-13z"/>
+  <path fill="#4b9765" d="M7 18h9v1h-9z"/>
+  <path fill="#4b9765" d="M7 21h9v1h-9z"/>
+  <path fill="#4b9765" d="M7 24h9v1h-9z"/>
+  <path fill="#a2792d" d="M17 20h7v1h2v6h-2v2h-7v-2h-2v-6h2z"/>
+  <path fill="#e8be4b" d="M17 22h7v4h-7z"/>
+  <path fill="#ad852b" d="M20 22h2v4h-2z"/>
 </svg>

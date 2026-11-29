@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-x-kvtml</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#326fb5" d="M10 12h9v7h-9z"/>
-  <path fill="#326fb5" d="M11 19h2v2h-2z"/>
-  <path fill="#6fb06b" d="M15 18h9v7h-9z"/>
-  <path fill="#6fb06b" d="M21 25h2v1h-2z"/>
-  <path fill="#d4d9c9" d="M12 14h5v1h-5z"/>
-  <path fill="#d4d9c9" d="M17 21h5v1h-5z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#326fb5" d="M5 14h9v7h-9z"/>
+  <path fill="#326fb5" d="M6 21h2v2h-2z"/>
+  <path fill="#6fb06b" d="M10 20h9v7h-9z"/>
+  <path fill="#6fb06b" d="M16 27h2v1h-2z"/>
+  <path fill="#d4d9c9" d="M7 16h5v1h-5z"/>
+  <path fill="#d4d9c9" d="M12 23h5v1h-5z"/>
 </svg>

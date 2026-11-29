@@ -1,7 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-x-desktop</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#326fb5" d="M14 12h9v9h-3v-4h-4v2h-2v4h-4v-6h2v-2h2z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#3a6f9c" d="M12 15h12v12h-4v-5h-4v2h-3v2h-2v3H5v-7h3v-3h4z"/>
+  <path fill="#76aad0" d="M13 17h9v7h-1v-4h-6v2h-3v2h-3v3H7v-3h3v-3h3z"/>
 </svg>

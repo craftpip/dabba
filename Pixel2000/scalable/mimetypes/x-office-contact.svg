@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>x-office-contact</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#326fb5" d="M14 11h5v6h-5z"/>
-  <path fill="#326fb5" d="M12 18h9v7h-9z"/>
-  <path fill="#326fb5" d="M10 21h13v4h-13z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#326f9b" d="M11 14h7v1h2v6h-2v1h-7v-1H9v-6h2z M10 23h9v1h3v2h2v3H5v-3h2v-2h3z"/>
+  <path fill="#7fb6d2" d="M11 16h3v4h-3z"/>
 </svg>

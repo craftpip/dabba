@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-vnd.flatpak.ref</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#d8b46d" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#b39562" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#b67e30" d="M10 14h13v11H10z"/>
-  <path fill="#dfb250" d="M11 15h11v9h-11z"/>
-  <path fill="#947047" d="M15 14h3v11h-3z"/>
-  <path fill="#947047" d="M10 18h13v2h-13z"/>
-  <path fill="#e1cea3" d="M19 21h3v2h-3z"/>
+  <path fill="#dcb66b" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b79761" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#876333" d="M9 15h11v1h3v1h3v10h-3v1h-3v1H9v-1H6v-1H4V17h2v-1h3z"/>
+  <path fill="#d5a14f" d="M5 19h9v9H9v-1H6v-1H5z"/>
+  <path fill="#e9bc68" d="M15 19h10v7h-3v1h-3v1h-4z"/>
+  <path fill="#f0d38f" d="M9 16h11v1h3v1h-8v1h-1v-1H6v-1h3z"/>
+  <path fill="#a9783b" d="M13 19h3v9h-3z"/>
+  <path fill="#f1e2b7" d="M18 22h5v3h-5z"/>
+  <path fill="#6d7971" d="M19 23h3v1h-3z"/>
 </svg>

@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-x-trash</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#8c9395" d="M12 14h10v11h-10z"/>
-  <path fill="#61666b" d="M11 12h12v2h-12z"/>
-  <path fill="#61666b" d="M14 10h6v2h-6z"/>
-  <path fill="#c5c8bd" d="M14 16h2v7h-2z"/>
-  <path fill="#c5c8bd" d="M18 16h2v7h-2z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#8c9395" d="M6 16h10v11h-10z"/>
+  <path fill="#61666b" d="M5 14h12v2h-12z"/>
+  <path fill="#61666b" d="M8 12h6v2h-6z"/>
+  <path fill="#c5c8bd" d="M8 18h2v7h-2z"/>
+  <path fill="#c5c8bd" d="M12 18h2v7h-2z"/>
 </svg>

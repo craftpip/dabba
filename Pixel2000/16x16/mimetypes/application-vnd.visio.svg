@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>application-vnd.visio</title>
   <path fill="#61666b" d="M4 2h6v1h1v1h1v1h1v9H4z"/>
-  <path fill="#dadcd9" d="M5 3h5v3h2v7H5z"/>
-  <path fill="#aeb1b0" d="M10 3h1v1h1v1h-2z"/>
-  <path fill="#61666b" d="M8 8h1v4h-1z"/>
-  <path fill="#61666b" d="M6 10h5v1h-5z"/>
-  <path fill="#326fb5" d="M7 7h3v2h-3z"/>
-  <path fill="#328c4e" d="M6 11h2v2h-2z"/>
-  <path fill="#dfaa32" d="M10 11h2v2h-2z"/>
+  <path fill="#dedfd7" d="M5 3h5v3h2v7H5z"/>
+  <path fill="#b3b9b7" d="M10 3h1v1h1v1h-2z"/>
+  <path fill="#61666b" d="M4 10h7v1h-7z"/>
+  <path fill="#61666b" d="M7 9h1v4h-1z"/>
+  <path fill="#347ab9" d="M5 8h5v2h-5z"/>
+  <path fill="#389353" d="M2 12h4v3h-4z"/>
+  <path fill="#dfac38" d="M9 12h4v3h-4z"/>
 </svg>

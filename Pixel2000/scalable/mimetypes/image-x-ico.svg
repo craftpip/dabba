@@ -1,10 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>image-x-ico</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#326fb5" d="M10 12h6v6h-6z"/>
-  <path fill="#cd493d" d="M17 12h6v6h-6z"/>
-  <path fill="#328c4e" d="M10 19h6v6h-6z"/>
-  <path fill="#dfaa32" d="M17 19h6v6h-6z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#326fb5" d="M5 14h6v6h-6z"/>
+  <path fill="#cd493d" d="M12 14h6v6h-6z"/>
+  <path fill="#328c4e" d="M5 21h6v6h-6z"/>
+  <path fill="#dfaa32" d="M12 21h6v6h-6z"/>
 </svg>

@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>application-vnd.oasis.opendocument.database</title>
   <path fill="#61666b" d="M4 2h6v1h1v1h1v1h1v9H4z"/>
-  <path fill="#dadcd9" d="M5 3h5v3h2v7H5z"/>
-  <path fill="#aeb1b0" d="M10 3h1v1h1v1h-2z"/>
-  <path fill="#208d91" d="M6 7h5v5h-5z"/>
-  <path fill="#8eb9ac" d="M7 8h3v1h-3z"/>
-  <path fill="#286663" d="M6 9h5v1h-5z"/>
+  <path fill="#dedfd7" d="M5 3h5v3h2v7H5z"/>
+  <path fill="#b3b9b7" d="M10 3h1v1h1v1h-2z"/>
+  <path fill="#286b72" d="M4 8h6v1h2v5h-2v1H4v-1H2V9h2z"/>
+  <path fill="#27959a" d="M3 10h8v3h-8z"/>
+  <path fill="#91cec1" d="M4 9h6v1h-6z"/>
+  <path fill="#286b72" d="M3 12h8v1h-8z"/>
 </svg>

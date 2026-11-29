@@ -1,16 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-vnd.ms-visio.template.main+xml</title>
-  <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#328c4e" d="M13 11h8v3h-8z"/>
-  <path fill="#61666b" d="M16 14h1v4h-1z"/>
-  <path fill="#326fb5" d="M15 16h3v1h2v3h-2v1h-3v-1h-2v-3h2z"/>
-  <path fill="#61666b" d="M10 19h3v1h-3z"/>
-  <path fill="#61666b" d="M20 19h3v1h-3z"/>
-  <path fill="#61666b" d="M10 19h1v5h-1z"/>
-  <path fill="#61666b" d="M22 19h1v5h-1z"/>
-  <path fill="#cf8b3d" d="M9 23h6v3h-6z"/>
-  <path fill="#cf8b3d" d="M19 23h6v3h-6z"/>
-  <path fill="#b29459" d="M21 24h3v3h-3z"/>
+  <path fill="#89949a" d="M10 4h11v1h1v1h1v1h1v1h1v1h1v17H10z"/>
+  <path fill="#c5d0d5" d="M11 5h10v5h4v15H11z"/>
+  <path fill="#61666b" d="M7 6h13v1h1v1h1v1h1v1h1v1h1v1h1v16H7z"/>
+  <path fill="#dedfd7" d="M8 7h12v6h5v14H8z"/>
+  <path fill="#b3b9b7" d="M20 7h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 12h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 15h6v1h-6z"/>
+  <path fill="#6a7a84" d="M14 18h2v8h-2z"/>
+  <path fill="#6a7a84" d="M7 24h17v2h-17z"/>
+  <path fill="#6a7a84" d="M7 24h2v4h-2z"/>
+  <path fill="#6a7a84" d="M22 24h2v4h-2z"/>
+  <path fill="#526576" d="M10 14h9v5h-9z"/>
+  <path fill="#347ab9" d="M11 15h7v3h-7z"/>
+  <path fill="#526576" d="M4 24h9v5h-9z"/>
+  <path fill="#389353" d="M5 25h7v3h-7z"/>
+  <path fill="#526576" d="M19 24h9v5h-9z"/>
+  <path fill="#dfac38" d="M20 25h7v3h-7z"/>
 </svg>

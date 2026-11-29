@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>x-media-podcast</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#8d5caf" d="M15 11h4v1h1v9h-1v1h-4v-1h-1v-9h1z"/>
-  <path fill="#b6a0cc" d="M16 13h2v5h-2z"/>
-  <path fill="#537c9e" d="M11 17h2v5h2v1h4v-1h2v-5h2v6h-2v2h-3v1h-2v-1h-3v-2h-2z"/>
-  <path fill="#61666b" d="M16 25h2v2h-2z"/>
-  <path fill="#61666b" d="M13 26h8v1h-8z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#64437c" d="M11 12h6v1h2v10h-2v1h-6v-1H9V13h2z"/>
+  <path fill="#9260bd" d="M10 14h8v8h-8z"/>
+  <path fill="#c9a9e0" d="M12 14h2v6h-2z"/>
+  <path fill="#3c779d" d="M6 19h2v5h3v2h6v-2h3v-5h2v6h-3v3h-4v1h-3v-1H9v-2H6z"/>
+  <path fill="#566778" d="M11 29h7v1h-7z"/>
+  <path fill="#dfac38" d="M23 14h2v2h2v6h-2v-5h-2z"/>
 </svg>

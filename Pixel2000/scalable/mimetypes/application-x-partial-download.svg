@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-x-partial-download</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#326fb5" d="M14 11h5v8h4v2h-2v2h-2v2h-5v-2h-2v-2h-2v-2h4z"/>
-  <path fill="#61666b" d="M10 26h13v1h-13z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#315f8d" d="M10 13h8v9h7v2h-3v2h-3v2h-3v1h-5v-1H8v-2H5v-2H4v-2h6z"/>
+  <path fill="#5799cd" d="M12 15h4v9h6v1h-4v2h-5v-2H9v-1h3z"/>
+  <path fill="#657985" d="M5 29h20v1h-20z"/>
 </svg>

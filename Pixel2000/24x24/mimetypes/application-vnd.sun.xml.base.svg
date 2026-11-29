@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" shape-rendering="crispEdges">
   <title>application-vnd.sun.xml.base</title>
   <path fill="#61666b" d="M5 3h10v1h1v1h1v1h1v1h1v14H5z"/>
-  <path fill="#dadcd9" d="M6 4h9v4h3v12H6z"/>
-  <path fill="#aeb1b0" d="M15 4h1v1h1v1h1v1h-3z"/>
-  <path fill="#208d91" d="M8 10h8v8h-8z"/>
-  <path fill="#8eb9ac" d="M9 11h6v1h-6z"/>
-  <path fill="#286663" d="M8 14h8v1h-8z"/>
+  <path fill="#dedfd7" d="M6 4h9v4h3v12H6z"/>
+  <path fill="#b3b9b7" d="M15 4h1v1h1v1h1v1h-3z"/>
+  <path fill="#286b72" d="M6 10h9v1h3v2h1v7h-1v1h-3v1H6v-1H3v-1H2v-7h1v-2h3z"/>
+  <path fill="#27959a" d="M3 13h15v7h-15z"/>
+  <path fill="#8fcdc1" d="M5 11h11v2h-11z"/>
+  <path fill="#286b72" d="M3 15h15v1h-15z"/>
+  <path fill="#286b72" d="M3 19h15v1h-15z"/>
 </svg>

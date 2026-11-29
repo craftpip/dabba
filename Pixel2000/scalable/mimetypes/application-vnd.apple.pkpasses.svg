@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-vnd.apple.pkpasses</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#bf8a32" d="M10 13h13v12h-13z"/>
-  <path fill="#d8c99f" d="M11 14h11v10h-11z"/>
-  <path fill="#326fb5" d="M12 16h4v5h-4z"/>
-  <path fill="#b67e30" d="M18 16h3v1h-3z"/>
-  <path fill="#b67e30" d="M18 19h3v1h-3z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#9e792e" d="M6 16h19v2h2v3h-2v3h2v3h-2v2H6v-2H4v-3h2v-3H4v-3h2z"/>
+  <path fill="#e4c878" d="M7 17h17v11h-17z"/>
+  <path fill="#a57a39" d="M18 18h1v2h-1z"/>
+  <path fill="#a57a39" d="M18 22h1v2h-1z"/>
+  <path fill="#a57a39" d="M18 26h1v2h-1z"/>
+  <path fill="#347ab9" d="M10 19h3v2h2v3h-2v2h-3v-2H8v-3h2z"/>
 </svg>

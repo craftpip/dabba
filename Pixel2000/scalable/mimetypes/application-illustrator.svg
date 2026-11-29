@@ -1,14 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-illustrator</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#326fb5" d="M10 23h13v1h-13z"/>
-  <path fill="#326fb5" d="M10 21h1v3h-1z"/>
-  <path fill="#326fb5" d="M22 21h1v3h-1z"/>
-  <path fill="#407fac" d="M9 22h3v3h-3z"/>
-  <path fill="#407fac" d="M21 22h3v3h-3z"/>
-  <path fill="#b7832c" d="M17 11h3v2h2v2h2v3h-2v2h-2v2h-3v-2h-2v-2h-2v-3h2v-2h2z"/>
-  <path fill="#dadcd9" d="M17 15h3v3h-3z"/>
-  <path fill="#61666b" d="M18 18h1v4h-1z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#347ab9" d="M5 26h21v1h-21z"/>
+  <path fill="#347ab9" d="M5 23h1v4h-1z"/>
+  <path fill="#347ab9" d="M25 23h1v4h-1z"/>
+  <path fill="#4d8fb8" d="M4 25h3v3h-3z"/>
+  <path fill="#4d8fb8" d="M24 25h3v3h-3z"/>
+  <path fill="#9a7132" d="M13 13h5v2h2v2h2v5h-2v2h-2v3h-5v-3h-2v-2H9v-5h2v-2h2z"/>
+  <path fill="#dfb44f" d="M14 15h3v2h2v5h-2v3h-3v-3h-2v-5h2z"/>
+  <path fill="#526472" d="M14 18h3v3h-3z"/>
+  <path fill="#526472" d="M15 21h1v5h-1z"/>
 </svg>

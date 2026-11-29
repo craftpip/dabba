@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>text-dockerfile</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#326fb5" d="M10 18h13v5h-13z"/>
-  <path fill="#326fb5" d="M12 23h8v2h-8z"/>
-  <path fill="#326fb5" d="M23 16h2v3h-2z"/>
-  <path fill="#65a9d5" d="M11 15h3v2h-3z"/>
-  <path fill="#65a9d5" d="M15 15h3v2h-3z"/>
-  <path fill="#65a9d5" d="M19 15h3v2h-3z"/>
-  <path fill="#65a9d5" d="M15 12h3v2h-3z"/>
-  <path fill="#dadcd9" d="M20 19h1v1h-1z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7e99a7" d="M10 10h8v1h-8z"/>
+  <path fill="#9cabb0" d="M17 13h6v1h-6z"/>
+  <path fill="#326fb5" d="M5 20h13v5h-13z"/>
+  <path fill="#326fb5" d="M7 25h8v2h-8z"/>
+  <path fill="#326fb5" d="M18 18h2v3h-2z"/>
+  <path fill="#65a9d5" d="M6 17h3v2h-3z"/>
+  <path fill="#65a9d5" d="M10 17h3v2h-3z"/>
+  <path fill="#65a9d5" d="M14 17h3v2h-3z"/>
+  <path fill="#65a9d5" d="M10 14h3v2h-3z"/>
+  <path fill="#dadcd9" d="M15 21h1v1h-1z"/>
 </svg>

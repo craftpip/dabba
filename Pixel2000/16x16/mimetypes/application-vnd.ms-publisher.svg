@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>application-vnd.ms-publisher</title>
   <path fill="#61666b" d="M4 2h6v1h1v1h1v1h1v9H4z"/>
-  <path fill="#dadcd9" d="M5 3h5v3h2v7H5z"/>
-  <path fill="#aeb1b0" d="M10 3h1v1h1v1h-2z"/>
-  <path fill="#326fb5" d="M6 7h5v1h-5z"/>
-  <path fill="#69a9cd" d="M6 9h2v3h-2z"/>
-  <path fill="#326fb5" d="M9 9h2v1h-2z"/>
-  <path fill="#326fb5" d="M9 11h2v1h-2z"/>
+  <path fill="#dedfd7" d="M5 3h5v3h2v7H5z"/>
+  <path fill="#b3b9b7" d="M10 3h1v1h1v1h-2z"/>
+  <path fill="#347ab9" d="M2 9h5v6h-5z"/>
+  <path fill="#7dbbd0" d="M3 10h3v4h-3z"/>
+  <path fill="#389353" d="M3 13h3v1h-3z"/>
+  <path fill="#347ab9" d="M9 10h3v1h-3z"/>
+  <path fill="#347ab9" d="M9 12h3v1h-3z"/>
 </svg>
