@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>distribute-horizontal-equal</title>
-  <path fill="#51885c" d="M7 6h2v1H7zM7 7h2v1H7zM7 8h2v1H7z"/>
-  <path fill="#253244" d="M4 7h1v1H4zM11 7h3v1H11zM4 8h1v1H4zM10 8h1v1H10zM13 8h1v1H13zM4 9h1v1H4zM7 9h1v1H7zM10 9h1v1H10zM13 9h1v1H13zM4 10h1v1H4zM7 10h1v1H7zM10 10h1v1H10zM13 10h1v1H13zM4 11h4v1H4zM10 11h4v1H10z"/>
-  <path fill="#b9804e" d="M5 7h2v1H5zM9 7h2v1H9z"/>
-  <path fill="#faf2dc" d="M5 8h1v1H5zM11 8h1v1H11zM5 9h1v1H5zM11 9h1v1H11z"/>
-  <path fill="#385e88" d="M6 8h1v1H6zM12 8h1v1H12zM6 9h1v1H6zM12 9h1v1H12zM5 10h2v1H5zM11 10h2v1H11z"/>
+  <path fill="#5b9e64" d="M7 6h2v1h-2zM7 7h2v1h-2zM7 8h2v1h-2z"/>
+  <path fill="#4d606d" d="M4 7h1v1h-1zM11 7h3v1h-3zM4 8h1v1h-1zM10 8h1v1h-1zM13 8h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM4 10h1v1h-1zM7 10h1v1h-1zM10 10h1v1h-1zM13 10h1v1h-1zM4 11h4v1h-4zM10 11h4v1h-4z"/>
+  <path fill="#c8a567" d="M5 7h2v1h-2zM9 7h2v1h-2z"/>
+  <path fill="#e1e3d8" d="M5 8h1v1h-1zM11 8h1v1h-1zM5 9h1v1h-1zM11 9h1v1h-1z"/>
+  <path fill="#526a7b" d="M6 8h1v1h-1zM12 8h1v1h-1zM6 9h1v1h-1zM12 9h1v1h-1zM5 10h2v1h-2zM11 10h2v1h-2z"/>
 </svg>

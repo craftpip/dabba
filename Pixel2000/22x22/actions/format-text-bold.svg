@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>format-text-bold</title>
-  <path fill="#428bb8" d="M8 4h5v1H8zM8 5h2v1H8zM12 5h2v1H12zM8 6h2v1H8zM12 6h2v1H12zM8 7h5v1H8zM8 8h2v1H8zM12 8h2v1H12zM8 9h2v1H8zM12 9h2v1H12zM8 10h5v1H8z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; } .ColorScheme-NegativeText { color: #da4453; } .ColorScheme-PositiveText { color: #27ae60; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M8 4h5v1h-5zM8 5h2v1h-2zM12 5h2v1h-2zM8 6h2v1h-2zM12 6h2v1h-2zM8 7h5v1h-5zM8 8h2v1h-2zM12 8h2v1h-2zM8 9h2v1h-2zM12 9h2v1h-2zM8 10h5v1h-5z"/>
 </svg>

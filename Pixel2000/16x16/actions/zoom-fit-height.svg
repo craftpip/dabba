@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>zoom-fit-height</title>
-  <path fill="#253244" d="M5 3h4v1H5zM4 4h1v1H4zM9 4h1v1H9zM3 5h1v1H3zM10 5h1v1H10zM3 6h1v1H3zM10 6h1v1H10zM3 7h1v1H3zM10 7h1v1H10zM3 8h1v1H3zM8 8h3v1H8zM4 9h1v1H4zM10 9h1v1H10zM5 10h5v1H5zM11 10h1v1H11zM10 11h1v1H10zM12 11h1v1H12zM11 12h2v1H11z"/>
-  <path fill="#a5d2e8" d="M5 4h4v1H5zM4 5h1v1H4zM4 6h6v1H4zM4 7h6v1H4zM4 8h4v1H4z"/>
-  <path fill="#385e88" d="M5 5h5v1H5zM5 9h5v1H5z"/>
-  <path fill="#6d7b88" d="M10 10h1v1H10zM11 11h1v1H11z"/>
+  <path fill="#4d606d" d="M5 3h4v1h-4zM4 4h1v1h-1zM9 4h1v1h-1zM3 5h1v1h-1zM10 5h1v1h-1zM3 6h1v1h-1zM10 6h1v1h-1zM3 7h1v1h-1zM10 7h1v1h-1zM3 8h1v1h-1zM8 8h3v1h-3zM4 9h1v1h-1zM10 9h1v1h-1zM5 10h5v1h-5zM11 10h1v1h-1zM10 11h1v1h-1zM12 11h1v1h-1zM11 12h2v1h-2z"/>
+  <path fill="#a9cbd7" d="M5 4h4v1h-4zM4 5h1v1h-1zM4 6h6v1h-6zM4 7h6v1h-6zM4 8h4v1h-4z"/>
+  <path fill="#526a7b" d="M5 5h5v1h-5zM5 9h5v1h-5z"/>
+  <path fill="#8fa5ac" d="M10 10h1v1h-1zM11 11h1v1h-1z"/>
 </svg>

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>system-user-prompt</title>
-  <path fill="#253244" d="M9 2h2v1H9zM8 3h4v1H8zM8 4h2v1H8zM5 5h2v1H5zM9 5h1v1H9zM4 6h6v1H4zM12 6h2v1H12zM4 7h4v1H4zM13 7h1v1H13zM5 8h5v1H5zM12 8h2v1H12zM2 9h8v1H2zM2 10h1v1H2zM9 10h1v1H9zM2 11h8v1H2z"/>
-  <path fill="#aa424a" d="M10 4h2v1H10zM10 5h2v1H10zM10 6h2v1H10z"/>
-  <path fill="#a5d2e8" d="M8 7h4v1H8zM3 10h5v1H3z"/>
-  <path fill="#385e88" d="M12 7h1v1H12zM8 10h1v1H8z"/>
-  <path fill="#eed28a" d="M10 8h2v1H10zM10 9h2v1H10z"/>
+  <path fill="#4d606d" d="M9 2h2v1h-2zM8 3h4v1h-4zM8 4h2v1h-2zM5 5h2v1h-2zM9 5h1v1h-1zM4 6h6v1h-6zM12 6h2v1h-2zM4 7h4v1h-4zM13 7h1v1h-1zM5 8h5v1h-5zM12 8h2v1h-2zM2 9h8v1h-8zM2 10h1v1h-1zM9 10h1v1h-1zM2 11h8v1h-8z"/>
+  <path fill="#cb6357" d="M10 4h2v1h-2zM10 5h2v1h-2zM10 6h2v1h-2z"/>
+  <path fill="#a9cbd7" d="M8 7h4v1h-4zM3 10h5v1h-5z"/>
+  <path fill="#526a7b" d="M12 7h1v1h-1zM8 10h1v1h-1z"/>
+  <path fill="#dfc68d" d="M10 8h2v1h-2zM10 9h2v1h-2z"/>
 </svg>

@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>format-number-percent</title>
-  <path fill="#385e88" d="M10 5h4v1H10zM20 5h2v1H20zM10 6h4v1H10zM20 6h2v1H20zM10 7h4v1H10zM18 7h4v1H18zM10 8h4v1H10zM18 8h4v1H18zM16 9h4v1H16zM16 10h4v1H16zM14 11h4v1H14zM14 12h4v1H14zM12 13h4v1H12zM12 14h4v1H12zM10 15h4v1H10zM18 15h4v1H18zM10 16h4v1H10zM18 16h4v1H18zM10 17h2v1H10zM18 17h4v1H18zM10 18h2v1H10zM18 18h4v1H18z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; } .ColorScheme-NegativeText { color: #da4453; } .ColorScheme-PositiveText { color: #27ae60; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M10 5h4v1h-4zM20 5h2v1h-2zM10 6h4v1h-4zM20 6h2v1h-2zM10 7h4v1h-4zM18 7h4v1h-4zM10 8h4v1h-4zM18 8h4v1h-4zM16 9h4v1h-4zM16 10h4v1h-4zM14 11h4v1h-4zM14 12h4v1h-4zM12 13h4v1h-4zM12 14h4v1h-4zM10 15h4v1h-4zM18 15h4v1h-4zM10 16h4v1h-4zM18 16h4v1h-4zM10 17h2v1h-2zM18 17h4v1h-4zM10 18h2v1h-2zM18 18h4v1h-4z"/>
 </svg>

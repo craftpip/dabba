@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>process-stop</title>
-  <path fill="#253244" d="M5 2h6v1H5zM3 3h1v1H3zM12 3h1v1H12zM2 4h1v1H2zM13 4h1v1H13zM2 5h1v1H2zM13 5h1v1H13zM2 6h1v1H2zM13 6h1v1H13zM2 7h1v1H2zM13 7h1v1H13zM2 8h1v1H2zM13 8h1v1H13zM2 9h1v1H2zM13 9h1v1H13zM2 10h1v1H2zM13 10h1v1H13zM2 11h1v1H2zM13 11h1v1H13zM3 12h1v1H3zM12 12h1v1H12zM5 13h6v1H5z"/>
-  <path fill="#e68a82" d="M4 3h8v1H4zM3 4h10v1H3z"/>
-  <path fill="#aa424a" d="M3 5h10v1H3zM3 6h10v1H3zM3 7h2v1H3zM11 7h2v1H11zM3 8h2v1H3zM11 8h2v1H11zM3 9h10v1H3zM3 10h10v1H3zM3 11h10v1H3zM4 12h8v1H4z"/>
-  <path fill="#faf2dc" d="M5 7h6v1H5zM5 8h6v1H5z"/>
+  <path fill="#4d606d" d="M5 2h6v1h-6zM3 3h1v1h-1zM12 3h1v1h-1zM2 4h1v1h-1zM13 4h1v1h-1zM2 5h1v1h-1zM13 5h1v1h-1zM2 6h1v1h-1zM13 6h1v1h-1zM2 7h1v1h-1zM13 7h1v1h-1zM2 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM13 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h1v1h-1zM13 11h1v1h-1zM3 12h1v1h-1zM12 12h1v1h-1zM5 13h6v1h-6z"/>
+  <path fill="#df9c8c" d="M4 3h8v1h-8zM3 4h10v1h-10z"/>
+  <path fill="#cb6357" d="M3 5h10v1h-10zM3 6h10v1h-10zM3 7h2v1h-2zM11 7h2v1h-2zM3 8h2v1h-2zM11 8h2v1h-2zM3 9h10v1h-10zM3 10h10v1h-10zM3 11h10v1h-10zM4 12h8v1h-8z"/>
+  <path fill="#e1e3d8" d="M5 7h6v1h-6zM5 8h6v1h-6z"/>
 </svg>

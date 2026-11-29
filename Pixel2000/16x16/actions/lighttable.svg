@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>lighttable</title>
-  <path fill="#253244" d="M5 2h6v1H5zM4 3h1v1H4zM11 3h1v1H11zM3 4h1v1H3zM12 4h1v1H12zM2 5h1v1H2zM13 5h1v1H13zM2 6h1v1H2zM13 6h1v1H13zM2 7h1v1H2zM13 7h1v1H13zM2 8h1v1H2zM13 8h1v1H13zM2 9h1v1H2zM13 9h1v1H13zM2 10h1v1H2zM13 10h1v1H13zM3 11h1v1H3zM12 11h1v1H12zM4 12h1v1H4zM11 12h1v1H11zM5 13h6v1H5z"/>
-  <path fill="#faf2dc" d="M5 3h4v1H5zM4 4h5v1H4zM3 5h6v1H3zM3 6h5v1H3zM3 7h4v1H3zM3 8h3v1H3zM3 9h2v1H3zM3 10h1v1H3z"/>
-  <path fill="#43516a" d="M9 3h2v1H9zM9 4h3v1H9zM9 5h4v1H9zM8 6h5v1H8zM7 7h6v1H7zM6 8h7v1H6zM5 9h8v1H5zM4 10h9v1H4zM4 11h8v1H4zM5 12h6v1H5z"/>
+  <path fill="#4d606d" d="M5 2h6v1h-6zM4 3h1v1h-1zM11 3h1v1h-1zM3 4h1v1h-1zM12 4h1v1h-1zM2 5h1v1h-1zM13 5h1v1h-1zM2 6h1v1h-1zM13 6h1v1h-1zM2 7h1v1h-1zM13 7h1v1h-1zM2 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM13 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM3 11h1v1h-1zM12 11h1v1h-1zM4 12h1v1h-1zM11 12h1v1h-1zM5 13h6v1h-6z"/>
+  <path fill="#e1e3d8" d="M5 3h4v1h-4zM4 4h5v1h-5zM3 5h6v1h-6zM3 6h5v1h-5zM3 7h4v1h-4zM3 8h3v1h-3zM3 9h2v1h-2zM3 10h1v1h-1z"/>
+  <path fill="#657b8a" d="M9 3h2v1h-2zM9 4h3v1h-3zM9 5h4v1h-4zM8 6h5v1h-5zM7 7h6v1h-6zM6 8h7v1h-7zM5 9h8v1h-8zM4 10h9v1h-9zM4 11h8v1h-8zM5 12h6v1h-6z"/>
 </svg>

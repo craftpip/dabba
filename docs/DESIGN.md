@@ -94,23 +94,33 @@ This review supersedes older instructions to put every format inside a
 coloured page or label band. Older session plans are historical; they must
 not reintroduce those decorations or override this refinement.
 
-## Toolbar redo: review a small set first
+## Approved toolbar treatment: apply to the full set
 
-The owner requested a toolbar redo after saving the existing project changes.
-Following the earlier request to approve a small set before broader drawing,
-review Back, Forward, Up, Refresh, Copy, Cut, Paste and Save first. The entire
-Toolbar tab has 1,396 drawings; the first review changes only these eight
-`actions/` keys and their existing 16/22 px versions. Keep all other icons
-unchanged until the direction is approved. Record the complete tab scope in
-`_preview/toolbar-redo-scope.txt` and the pilot in
-`_preview/toolbar-pilot-scope.json`.
+The owner approved the eight-icon toolbar review set and requested this
+style across the entire Toolbar tab. Preserve the approved Back, Forward,
+Up, Refresh, Copy, Cut, Paste and Save drawings in all three existing grids.
+The full scope is 1,396 main drawings and 740 existing 16/22 px drawings.
+The complete main-key list is `_preview/toolbar-redo-scope.txt`; every size is
+listed in `_preview/toolbar-all-drawings.json`.
 
-Keep the established Windows-style familiarity: compact blue navigation
-arrows, a clear green refresh arrow, overlapping paper for Copy, scissors for
-Cut, a warm clipboard for Paste and a blue floppy disk for Save. Use flat
-colours, quiet one-cell outlines and generous transparent margins. Draw each
-small grid separately. Review in the existing Toolbar explorer at
-http://127.0.0.1:8765/; do not add a sample page or shortcut, or install a trial.
+Keep familiar Windows-style action metaphors, compact navigation arrows,
+flat colours and quiet one-cell outlines. Draw small layouts independently.
+Common controls use the approved composition and palette. Specialised tools
+retain their meaningful geometry and directional details; edit their
+existing pixels to flatten rectangular panel bevels and harmonise colour
+roles. Never scale the finished artwork or replace a specialised tool with
+a generic badge. Semantic colours stay clear: blue navigation, green positive
+actions, red removal/cancellation, warm folders and clipboards.
+
+One-colour formatting/action glyphs follow the panel text colour and default
+to white, so they also work on light panels. The existing arrow-up/down tray
+popup chevrons retain their adaptive 16-cell artwork. Keep filenames and
+aliases. `tools/redraw-toolbar.py` applies the treatment and preserves the
+approved reference set; `--source-revision 04066d6` uses the original house
+artwork from the commit preceding the rollout, for repeatable pixel edits.
+
+Review in the existing Toolbar explorer at http://127.0.0.1:8765/.
+Do not add separate sample pages or shortcuts. Install only when requested.
 
 ## Theme-aware exception: right-side system icons only
 

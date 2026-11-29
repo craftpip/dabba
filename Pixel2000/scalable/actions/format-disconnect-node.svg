@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>format-disconnect-node</title>
-  <path fill="#faf2dc" d="M15 14h3v1H15zM15 17h3v1H15z"/>
-  <path fill="#253244" d="M4 15h5v1H4zM24 15h5v1H24zM4 16h1v1H4zM8 16h1v1H8zM24 16h1v1H24zM28 16h1v1H28zM4 17h1v1H4zM8 17h1v1H8zM24 17h1v1H24zM28 17h1v1H28zM4 18h1v1H4zM8 18h1v1H8zM24 18h1v1H24zM28 18h1v1H28zM4 19h5v1H4zM24 19h5v1H24z"/>
-  <path fill="#aa424a" d="M15 15h3v1H15zM15 16h3v1H15zM16 19h2v1H16zM16 20h2v1H16z"/>
-  <path fill="#a5d2e8" d="M5 16h3v1H5zM25 16h3v1H25zM5 17h3v1H5zM25 17h3v1H25zM5 18h3v1H5zM25 18h3v1H25z"/>
-  <path fill="#385e88" d="M9 16h6v1H9zM18 16h6v1H18zM9 17h6v1H9zM18 17h6v1H18zM9 18h15v1H9z"/>
+  <path fill="#e1e3d8" d="M15 14h3v1h-3zM15 17h3v1h-3z"/>
+  <path fill="#4d606d" d="M4 15h5v1h-5zM24 15h5v1h-5zM4 16h1v1h-1zM8 16h1v1h-1zM24 16h1v1h-1zM28 16h1v1h-1zM4 17h1v1h-1zM8 17h1v1h-1zM24 17h1v1h-1zM28 17h1v1h-1zM4 18h1v1h-1zM8 18h1v1h-1zM24 18h1v1h-1zM28 18h1v1h-1zM4 19h5v1h-5zM24 19h5v1h-5z"/>
+  <path fill="#cb6357" d="M15 15h3v1h-3zM15 16h3v1h-3zM16 19h2v1h-2zM16 20h2v1h-2z"/>
+  <path fill="#a9cbd7" d="M5 16h3v1h-3zM25 16h3v1h-3zM5 17h3v1h-3zM25 17h3v1h-3zM5 18h3v1h-3zM25 18h3v1h-3z"/>
+  <path fill="#526a7b" d="M9 16h6v1h-6zM18 16h6v1h-6zM9 17h6v1h-6zM18 17h6v1h-6zM9 18h15v1h-15z"/>
 </svg>

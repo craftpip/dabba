@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>collapse-all</title>
-  <path fill="#253244" d="M6 3h11v1H6zM5 4h1v1H5zM17 4h1v1H17zM5 5h1v1H5zM17 5h1v1H17zM6 6h11v1H6zM10 7h1v1H10zM13 7h1v1H13zM8 8h2v1H8zM14 8h2v1H14zM7 9h1v1H7zM16 9h1v1H16zM6 10h1v1H6zM11 10h2v1H11zM17 10h1v1H17zM5 11h1v1H5zM9 11h2v1H9zM13 11h2v1H13zM18 11h1v1H18zM5 12h1v1H5zM8 12h1v1H8zM15 12h1v1H15zM18 12h1v1H18zM6 13h2v1H6zM16 13h2v1H16z"/>
-  <path fill="#385e88" d="M6 4h11v1H6zM6 5h11v1H6z"/>
-  <path fill="#428bb8" d="M11 7h2v1H11zM10 8h4v1H10zM8 9h8v1H8zM7 10h4v1H7zM13 10h4v1H13zM6 11h3v1H6zM15 11h3v1H15zM6 12h2v1H6zM16 12h2v1H16z"/>
+  <path fill="#4d606d" d="M6 3h11v1h-11zM5 4h1v1h-1zM17 4h1v1h-1zM5 5h1v1h-1zM17 5h1v1h-1zM6 6h11v1h-11zM10 7h1v1h-1zM13 7h1v1h-1zM8 8h2v1h-2zM14 8h2v1h-2zM7 9h1v1h-1zM16 9h1v1h-1zM6 10h1v1h-1zM11 10h2v1h-2zM17 10h1v1h-1zM5 11h1v1h-1zM9 11h2v1h-2zM13 11h2v1h-2zM18 11h1v1h-1zM5 12h1v1h-1zM8 12h1v1h-1zM15 12h1v1h-1zM18 12h1v1h-1zM6 13h2v1h-2zM16 13h2v1h-2z"/>
+  <path fill="#526a7b" d="M6 4h11v1h-11zM6 5h11v1h-11z"/>
+  <path fill="#4a8eb9" d="M11 7h2v1h-2zM10 8h4v1h-4zM8 9h8v1h-8zM7 10h4v1h-4zM13 10h4v1h-4zM6 11h3v1h-3zM15 11h3v1h-3zM6 12h2v1h-2zM16 12h2v1h-2z"/>
 </svg>

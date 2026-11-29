@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>media-playlist-normal</title>
-  <path fill="#51885c" d="M15 5h1v1H15zM16 6h1v1H16zM17 7h1v1H17zM16 8h1v1H16zM15 9h1v1H15z"/>
-  <path fill="#428bb8" d="M4 7h13v1H4zM4 15h14v1H4z"/>
+  <path fill="#5b9e64" d="M15 5h1v1h-1zM16 6h1v1h-1zM17 7h1v1h-1zM16 8h1v1h-1zM15 9h1v1h-1z"/>
+  <path fill="#4a8eb9" d="M4 7h13v1h-13zM4 15h14v1h-14z"/>
 </svg>

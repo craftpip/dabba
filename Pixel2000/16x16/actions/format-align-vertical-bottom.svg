@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>format-align-vertical-bottom</title>
-  <path fill="#428bb8" d="M7 4h2v1H7zM7 7h3v1H7zM7 8h3v1H7z"/>
-  <path fill="#385e88" d="M5 5h7v1H5zM5 6h7v1H5z"/>
-  <path fill="#b9804e" d="M2 11h12v1H2z"/>
+  <path fill="#4a8eb9" d="M7 4h2v1h-2zM7 7h3v1h-3zM7 8h3v1h-3z"/>
+  <path fill="#526a7b" d="M5 5h7v1h-7zM5 6h7v1h-7z"/>
+  <path fill="#c8a567" d="M2 11h12v1h-12z"/>
 </svg>

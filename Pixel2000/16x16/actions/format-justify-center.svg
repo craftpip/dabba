@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>format-justify-center</title>
-  <path fill="#428bb8" d="M2 4h12v1H2zM2 5h12v1H2z"/>
-  <path fill="#385e88" d="M3 6h10v1H3zM3 7h10v1H3zM5 8h7v1H5zM5 9h7v1H5zM4 10h9v1H4zM4 11h9v1H4z"/>
+  <path fill="#4a8eb9" d="M2 4h12v1h-12zM2 5h12v1h-12z"/>
+  <path fill="#526a7b" d="M3 6h10v1h-10zM3 7h10v1h-10zM5 8h7v1h-7zM5 9h7v1h-7zM4 10h9v1h-9zM4 11h9v1h-9z"/>
 </svg>

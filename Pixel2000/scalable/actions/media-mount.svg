@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>media-mount</title>
-  <path fill="#253244" d="M4 6h24v1H4zM5 7h1v1H5zM26 7h1v1H26zM6 8h1v1H6zM25 8h1v1H25zM7 9h1v1H7zM24 9h1v1H24zM8 10h1v1H8zM23 10h1v1H23zM9 11h1v1H9zM22 11h1v1H22zM10 12h1v1H10zM21 12h1v1H21zM11 13h1v1H11zM20 13h1v1H20zM12 14h1v1H12zM19 14h1v1H19zM13 15h1v1H13zM18 15h1v1H18zM14 16h4v1H14zM15 17h2v1H15z"/>
-  <path fill="#428bb8" d="M6 7h20v1H6zM7 8h18v1H7zM8 9h16v1H8zM9 10h14v1H9zM10 11h12v1H10zM11 12h10v1H11zM12 13h8v1H12zM13 14h6v1H13zM14 15h4v1H14z"/>
-  <path fill="#385e88" d="M4 19h24v1H4zM4 20h24v1H4zM4 21h24v1H4z"/>
+  <path fill="#4d606d" d="M4 6h24v1h-24zM5 7h1v1h-1zM26 7h1v1h-1zM6 8h1v1h-1zM25 8h1v1h-1zM7 9h1v1h-1zM24 9h1v1h-1zM8 10h1v1h-1zM23 10h1v1h-1zM9 11h1v1h-1zM22 11h1v1h-1zM10 12h1v1h-1zM21 12h1v1h-1zM11 13h1v1h-1zM20 13h1v1h-1zM12 14h1v1h-1zM19 14h1v1h-1zM13 15h1v1h-1zM18 15h1v1h-1zM14 16h4v1h-4zM15 17h2v1h-2z"/>
+  <path fill="#4a8eb9" d="M6 7h20v1h-20zM7 8h18v1h-18zM8 9h16v1h-16zM9 10h14v1h-14zM10 11h12v1h-12zM11 12h10v1h-10zM12 13h8v1h-8zM13 14h6v1h-6zM14 15h4v1h-4z"/>
+  <path fill="#526a7b" d="M4 19h24v1h-24zM4 20h24v1h-24zM4 21h24v1h-24z"/>
 </svg>

@@ -227,8 +227,18 @@ def build_manifest():
             entry['v'] = int(svg.stat().st_mtime)
             # One-colour glyph that takes the panel's text colour; the site
             # draws it in the colour of whatever it sits on, as Plasma does.
-            if 'current-color-scheme' in svg.read_text(errors='ignore'):
+            svg_text = svg.read_text(errors='ignore')
+            if 'current-color-scheme' in svg_text:
                 entry['m'] = 1
+                if folder == 'actions':
+                    roles = {p.get('class') for p in ElementTree.fromstring(svg_text)
+                             if p.tag == '{http://www.w3.org/2000/svg}path'}
+                    # A semantic one-colour action keeps its red/green accent
+                    # in the review mask, just as its Plasma stylesheet does.
+                    if roles == {'ColorScheme-NegativeText'}:
+                        entry['tone'] = 'negative'
+                    elif roles == {'ColorScheme-PositiveText'}:
+                        entry['tone'] = 'positive'
             small = [s for s in (16, 22, 24)
                      if (THEME / f'{s}x{s}' / folder / svg.name).exists()]
             if small:

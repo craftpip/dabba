@@ -465,6 +465,58 @@ def check_toolbar_review():
     return errors
 
 
+# These existing shared tray-popup chevrons intentionally use the tray's
+# native 16-cell grid even though their lookup files are in scalable/actions.
+ACTION_NATIVE_GRIDS = {"arrow-up": 16, "arrow-down": 16}
+
+
+def check_toolbar_artwork():
+    """Apply grid, native-size and adaptive-glyph checks to the whole toolbar."""
+    errors = []
+    for path in sorted(THEME.glob("*/actions/*.svg")):
+        if path.is_symlink():
+            continue
+        try:
+            root = ET.parse(path).getroot()
+            folder = path.parts[-3]
+            size = ACTION_NATIVE_GRIDS.get(path.stem, 32) if folder == "scalable" else int(folder.split("x")[0])
+            if root.get("viewBox") != f"0 0 {size} {size}" or root.get("shape-rendering") != "crispEdges":
+                raise ValueError(f"toolbar requires a crisp native {size}-cell grid")
+            if set(root.attrib) - {"width", "height", "viewBox", "shape-rendering"}:
+                raise ValueError("toolbar artwork must not use transforms, opacity or effects")
+            cells, fills = set(), set()
+            adaptive = root.find(SVG + "style")
+            if adaptive is not None:
+                if (adaptive.get("id") != "current-color-scheme" or not
+                        re.search(r"\.ColorScheme-Text\s*\{\s*color:\s*#ffffff\s*;", adaptive.text or "")):
+                    raise ValueError("one-colour action must follow panel text and default to white")
+            for element in root:
+                if element.tag in {SVG + "title", SVG + "style"}:
+                    continue
+                allowed = {"fill", "d", "class"} if adaptive is not None else {"fill", "d"}
+                if (element.tag != SVG + "path" or set(element.attrib) - allowed or
+                        not PATH_DATA.fullmatch(element.get("d", ""))):
+                    raise ValueError("toolbar requires whole-cell filled paths without effects")
+                fill = element.get("fill", "")
+                if adaptive is not None:
+                    role = element.get("class")
+                    if fill != "currentColor" or role not in {"ColorScheme-Text", "ColorScheme-NegativeText", "ColorScheme-PositiveText", "ColorScheme-Highlight"}:
+                        raise ValueError("adaptive toolbar paths must use a panel colour role")
+                    if role != "ColorScheme-Text" and not re.search(r"\." + re.escape(role) + r"\s*\{\s*color:\s*#[0-9a-fA-F]{6}\s*;", adaptive.text or ""):
+                        raise ValueError("semantic toolbar accent needs its colour-scheme definition")
+                elif not FILL.fullmatch(fill):
+                    raise ValueError("toolbar requires solid colours")
+                fills.add(fill)
+                cells |= path_cells(element.get("d"))
+            if not cells or any(not (0 <= x < size and 0 <= y < size) for x, y in cells):
+                raise ValueError("toolbar pixels lie outside their native grid")
+            if len(fills) == 1 and adaptive is None:
+                raise ValueError("one-colour toolbar glyph needs the panel colour-scheme stylesheet")
+        except (OSError, ET.ParseError, ValueError, IndexError) as error:
+            errors.append(f"{path.relative_to(THEME)}: {error}")
+    return errors
+
+
 def main():
     paths = sorted(path for path in APPS.glob("*.svg") if path.name not in TRAY_EXCEPTIONS)
     links = []
@@ -500,6 +552,9 @@ def main():
         print(error, file=sys.stderr)
         failures += 1
     for error in check_toolbar_review():
+        print(error, file=sys.stderr)
+        failures += 1
+    for error in check_toolbar_artwork():
         print(error, file=sys.stderr)
         failures += 1
     for path in sorted(links):

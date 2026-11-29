@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>distribute-unclump</title>
-  <path fill="#253244" d="M4 4h4v1H4zM4 5h1v1H4zM7 5h1v1H7zM12 5h4v1H12zM4 6h1v1H4zM7 6h1v1H7zM12 6h1v1H12zM15 6h1v1H15zM4 7h4v1H4zM12 7h1v1H12zM15 7h1v1H15zM12 8h4v1H12zM4 9h4v1H4zM4 10h1v1H4zM7 10h1v1H7zM4 11h1v1H4zM7 11h1v1H7zM4 12h4v1H4zM12 14h4v1H12zM12 15h1v1H12zM15 15h1v1H15zM12 16h1v1H12zM15 16h1v1H15zM12 17h4v1H12z"/>
-  <path fill="#faf2dc" d="M5 5h1v1H5zM13 6h1v1H13zM5 10h1v1H5zM13 15h1v1H13z"/>
-  <path fill="#385e88" d="M6 5h1v1H6zM5 6h2v1H5zM14 6h1v1H14zM13 7h2v1H13zM6 10h1v1H6zM5 11h2v1H5zM14 15h1v1H14zM13 16h2v1H13z"/>
+  <path fill="#4d606d" d="M4 4h4v1h-4zM4 5h1v1h-1zM7 5h1v1h-1zM12 5h4v1h-4zM4 6h1v1h-1zM7 6h1v1h-1zM12 6h1v1h-1zM15 6h1v1h-1zM4 7h4v1h-4zM12 7h1v1h-1zM15 7h1v1h-1zM12 8h4v1h-4zM4 9h4v1h-4zM4 10h1v1h-1zM7 10h1v1h-1zM4 11h1v1h-1zM7 11h1v1h-1zM4 12h4v1h-4zM12 14h4v1h-4zM12 15h1v1h-1zM15 15h1v1h-1zM12 16h1v1h-1zM15 16h1v1h-1zM12 17h4v1h-4z"/>
+  <path fill="#e1e3d8" d="M5 5h1v1h-1zM13 6h1v1h-1zM5 10h1v1h-1zM13 15h1v1h-1z"/>
+  <path fill="#526a7b" d="M6 5h1v1h-1zM5 6h2v1h-2zM14 6h1v1h-1zM13 7h2v1h-2zM6 10h1v1h-1zM5 11h2v1h-2zM14 15h1v1h-1zM13 16h2v1h-2z"/>
 </svg>

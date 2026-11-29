@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>tools-wizard</title>
-  <path fill="#b9804e" d="M6 3h2v1H6zM6 4h2v1H6zM3 5h2v1H3zM3 6h2v1H3zM4 7h2v1H4zM4 8h2v1H4z"/>
-  <path fill="#eed28a" d="M10 4h2v1H10zM10 5h2v1H10z"/>
-  <path fill="#253244" d="M9 5h1v1H9zM8 6h1v1H8zM10 6h1v1H10zM7 7h1v1H7zM9 7h1v1H9zM7 8h1v1H7zM6 9h1v1H6zM8 9h1v1H8zM5 10h1v1H5zM7 10h1v1H7zM4 11h1v1H4zM6 11h1v1H6zM4 12h2v1H4z"/>
-  <path fill="#866a9f" d="M9 6h1v1H9zM8 7h1v1H8zM8 8h1v1H8zM7 9h1v1H7zM6 10h1v1H6zM5 11h1v1H5z"/>
+  <path fill="#c8a567" d="M6 3h2v1h-2zM6 4h2v1h-2zM3 5h2v1h-2zM3 6h2v1h-2zM4 7h2v1h-2zM4 8h2v1h-2z"/>
+  <path fill="#dfc68d" d="M10 4h2v1h-2zM10 5h2v1h-2z"/>
+  <path fill="#4d606d" d="M9 5h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM7 8h1v1h-1zM6 9h1v1h-1zM8 9h1v1h-1zM5 10h1v1h-1zM7 10h1v1h-1zM4 11h1v1h-1zM6 11h1v1h-1zM4 12h2v1h-2z"/>
+  <path fill="#9476b0" d="M9 6h1v1h-1zM8 7h1v1h-1zM8 8h1v1h-1zM7 9h1v1h-1zM6 10h1v1h-1zM5 11h1v1h-1z"/>
 </svg>

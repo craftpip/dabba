@@ -1,9 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>Recent files</title>
-  <path fill="#373d45" d="M7 3h14v2h2v2h2v21H7z"/>
-  <path fill="#fffaf0" d="M9 5h10v5h4v16H9z"/>
-  <path fill="#8da1b2" d="M11 9h6v2h-6z M11 13h8v2h-8z M11 17h6v2h-6z"/>
-  <path fill="#293e53" d="M19 17h7v1h2v2h1v7h-1v2h-2v1H19v-1H17v-2H16V20h1V18h2z"/>
-  <path fill="#f4f5e5" d="M19 19h7v2h1v5h-1v2H19v-2H18V21h1z"/>
-  <path fill="#386385" d="M22 20h2v4h2v2H22z"/>
+  <path fill="#e1e3d8" d="M9 5h10v1h-10zM9 6h10v1h-10zM9 7h10v1h-10zM9 8h10v1h-10zM9 9h2v1h-2zM17 9h2v1h-2zM9 10h2v1h-2zM17 10h6v1h-6zM9 11h14v1h-14zM9 12h14v1h-14zM9 13h2v1h-2zM19 13h4v1h-4zM9 14h2v1h-2zM19 14h4v1h-4zM9 15h14v1h-14zM9 16h14v1h-14zM9 17h2v1h-2zM17 17h2v1h-2zM9 18h2v1h-2zM9 19h8v1h-8zM19 19h7v1h-7zM9 20h7v1h-7zM19 20h3v1h-3zM24 20h2v1h-2zM9 21h7v1h-7zM18 21h4v1h-4zM24 21h3v1h-3zM9 22h7v1h-7zM18 22h4v1h-4zM24 22h3v1h-3zM9 23h7v1h-7zM18 23h4v1h-4zM24 23h3v1h-3zM9 24h7v1h-7zM18 24h4v1h-4zM26 24h1v1h-1zM9 25h7v1h-7zM18 25h4v1h-4zM26 25h1v1h-1zM19 26h7v1h-7zM19 27h7v1h-7z"/>
+  <path fill="#526a7b" d="M7 3h14v1h-14zM7 4h14v1h-14zM7 5h2v1h-2zM19 5h4v1h-4zM7 6h2v1h-2zM19 6h4v1h-4zM7 7h2v1h-2zM19 7h6v1h-6zM7 8h2v1h-2zM19 8h6v1h-6zM7 9h2v1h-2zM19 9h6v1h-6zM7 10h2v1h-2zM23 10h2v1h-2zM7 11h2v1h-2zM23 11h2v1h-2zM7 12h2v1h-2zM23 12h2v1h-2zM7 13h2v1h-2zM23 13h2v1h-2zM7 14h2v1h-2zM23 14h2v1h-2zM7 15h2v1h-2zM23 15h2v1h-2zM7 16h2v1h-2zM23 16h2v1h-2zM7 17h2v1h-2zM19 17h7v1h-7zM7 18h2v1h-2zM17 18h11v1h-11zM7 19h2v1h-2zM17 19h2v1h-2zM26 19h2v1h-2zM7 20h2v1h-2zM16 20h3v1h-3zM22 20h2v1h-2zM26 20h3v1h-3zM7 21h2v1h-2zM16 21h2v1h-2zM22 21h2v1h-2zM27 21h2v1h-2zM7 22h2v1h-2zM16 22h2v1h-2zM22 22h2v1h-2zM27 22h2v1h-2zM7 23h2v1h-2zM16 23h2v1h-2zM22 23h2v1h-2zM27 23h2v1h-2zM7 24h2v1h-2zM16 24h2v1h-2zM22 24h4v1h-4zM27 24h2v1h-2zM7 25h2v1h-2zM16 25h2v1h-2zM22 25h4v1h-4zM27 25h2v1h-2zM7 26h12v1h-12zM26 26h3v1h-3zM7 27h12v1h-12zM26 27h2v1h-2zM17 28h11v1h-11zM19 29h7v1h-7z"/>
+  <path fill="#8da1b2" d="M11 9h6v1h-6zM11 10h6v1h-6zM11 13h8v1h-8zM11 14h8v1h-8zM11 17h6v1h-6zM11 18h6v1h-6z"/>
 </svg>

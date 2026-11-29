@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>text_letter_spacing</title>
-  <path fill="#2d3a4c" d="M7 11h4v1H7zM19 11h6v1H19zM7 12h4v1H7zM19 12h6v1H19zM5 13h2v1H5zM11 13h2v1H11zM19 13h2v1H19zM25 13h2v1H25zM5 14h2v1H5zM11 14h2v1H11zM19 14h2v1H19zM25 14h2v1H25zM5 15h8v1H5zM19 15h6v1H19zM5 16h8v1H5zM19 16h6v1H19zM5 17h2v1H5zM11 17h2v1H11zM19 17h2v1H19zM25 17h2v1H25zM5 18h2v1H5zM11 18h2v1H11zM19 18h2v1H19zM25 18h2v1H25zM5 19h2v1H5zM11 19h2v1H11zM15 19h2v1H15zM19 19h6v1H19zM5 20h2v1H5zM11 20h2v1H11zM15 20h2v1H15zM19 20h6v1H19z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; } .ColorScheme-NegativeText { color: #da4453; } .ColorScheme-PositiveText { color: #27ae60; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M7 11h4v1h-4zM19 11h6v1h-6zM7 12h4v1h-4zM19 12h6v1h-6zM5 13h2v1h-2zM11 13h2v1h-2zM19 13h2v1h-2zM25 13h2v1h-2zM5 14h2v1h-2zM11 14h2v1h-2zM19 14h2v1h-2zM25 14h2v1h-2zM5 15h8v1h-8zM19 15h6v1h-6zM5 16h8v1h-8zM19 16h6v1h-6zM5 17h2v1h-2zM11 17h2v1h-2zM19 17h2v1h-2zM25 17h2v1h-2zM5 18h2v1h-2zM11 18h2v1h-2zM19 18h2v1h-2zM25 18h2v1h-2zM5 19h2v1h-2zM11 19h2v1h-2zM15 19h2v1h-2zM19 19h6v1h-6zM5 20h2v1h-2zM11 20h2v1h-2zM15 20h2v1h-2zM19 20h6v1h-6z"/>
 </svg>

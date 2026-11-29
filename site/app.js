@@ -50,7 +50,7 @@ const findIcon = (c, n) => state.icons.find((i) => i.c === c && i.n === n);
 // currentColor. Everything else is a plain image.
 function iconEl(icon, size, url = src(icon), attrs = '') {
   return icon.m
-    ? `<span class="mono" style="--src:url('${url}');width:${size}px;height:${size}px"${attrs}></span>`
+    ? `<span class="mono${icon.tone === 'negative' ? ' mono-negative' : icon.tone === 'positive' ? ' mono-positive' : ''}" style="--src:url('${url}');width:${size}px;height:${size}px"${attrs}></span>`
     : `<img src="${url}" alt="" width="${size}" height="${size}"${attrs}>`;
 }
 // The icon in a window's title bar, for its task button and the minimize zoom.

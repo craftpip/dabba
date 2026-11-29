@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>format-text-capitalize</title>
-  <path fill="#b9804e" d="M3 1h3v1H3zM3 2h3v1H3z"/>
-  <path fill="#428bb8" d="M4 3h2v1H4zM3 4h4v1H3zM2 5h2v1H2zM6 5h2v1H6zM2 6h2v1H2zM6 6h2v1H6zM2 7h6v1H2zM2 8h2v1H2zM6 8h2v1H6zM2 9h2v1H2zM6 9h2v1H6z"/>
-  <path fill="#385e88" d="M8 4h2v1H8zM8 5h2v1H8zM8 6h5v1H8zM8 7h2v1H8zM12 7h2v1H12zM8 8h2v1H8zM12 8h2v1H12zM8 9h2v1H8zM12 9h2v1H12zM8 10h5v1H8z"/>
+  <path fill="#c8a567" d="M3 1h3v1h-3zM3 2h3v1h-3z"/>
+  <path fill="#4a8eb9" d="M4 3h2v1h-2zM3 4h4v1h-4zM2 5h2v1h-2zM6 5h2v1h-2zM2 6h2v1h-2zM6 6h2v1h-2zM2 7h6v1h-6zM2 8h2v1h-2zM6 8h2v1h-2zM2 9h2v1h-2zM6 9h2v1h-2z"/>
+  <path fill="#526a7b" d="M8 4h2v1h-2zM8 5h2v1h-2zM8 6h5v1h-5zM8 7h2v1h-2zM12 7h2v1h-2zM8 8h2v1h-2zM12 8h2v1h-2zM8 9h2v1h-2zM12 9h2v1h-2zM8 10h5v1h-5z"/>
 </svg>

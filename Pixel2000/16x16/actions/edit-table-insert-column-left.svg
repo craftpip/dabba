@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>edit-table-insert-column-left</title>
-  <path fill="#253244" d="M2 2h12v1H2zM2 3h1v1H2zM13 3h1v1H13zM2 4h1v1H2zM13 4h1v1H13zM2 5h1v1H2zM13 5h1v1H13zM2 6h1v1H2zM13 6h1v1H13zM2 7h1v1H2zM13 7h1v1H13zM2 8h1v1H2zM13 8h1v1H13zM2 9h1v1H2zM13 9h1v1H13zM2 10h1v1H2zM13 10h1v1H13zM2 11h1v1H2zM13 11h1v1H13zM2 12h1v1H2zM13 12h1v1H13zM2 13h12v1H2z"/>
-  <path fill="#ffffff" d="M3 3h9v1H3zM3 4h1v1H3zM3 5h1v1H3zM3 6h1v1H3zM3 7h1v1H3zM3 8h1v1H3zM3 9h1v1H3zM3 10h1v1H3zM3 11h1v1H3z"/>
-  <path fill="#6d7b88" d="M12 3h1v1H12zM3 12h1v1H3z"/>
-  <path fill="#385e88" d="M4 4h9v1H4zM4 5h1v1H4zM7 5h1v1H7zM10 5h1v1H10zM4 6h1v1H4zM7 6h1v1H7zM10 6h1v1H10zM4 7h9v1H4zM4 8h1v1H4zM7 8h1v1H7zM10 8h1v1H10zM4 9h1v1H4zM7 9h1v1H7zM10 9h1v1H10zM4 10h9v1H4zM4 11h1v1H4zM7 11h1v1H7zM10 11h1v1H10zM4 12h1v1H4zM7 12h1v1H7zM10 12h1v1H10z"/>
-  <path fill="#a5d2e8" d="M5 5h2v1H5zM5 6h2v1H5zM5 8h2v1H5zM5 9h2v1H5zM5 11h2v1H5zM5 12h2v1H5z"/>
-  <path fill="#faf2dc" d="M8 5h2v1H8zM11 5h2v1H11zM8 6h2v1H8zM11 6h2v1H11zM8 8h2v1H8zM11 8h2v1H11zM8 9h2v1H8zM11 9h2v1H11zM8 11h2v1H8zM11 11h2v1H11zM8 12h2v1H8zM11 12h2v1H11z"/>
+  <path fill="#4d606d" d="M2 2h12v1h-12zM2 3h1v1h-1zM13 3h1v1h-1zM2 4h1v1h-1zM13 4h1v1h-1zM2 5h1v1h-1zM13 5h1v1h-1zM2 6h1v1h-1zM13 6h1v1h-1zM2 7h1v1h-1zM13 7h1v1h-1zM2 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM13 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h1v1h-1zM13 11h1v1h-1zM2 12h1v1h-1zM13 12h1v1h-1zM2 13h12v1h-12z"/>
+  <path fill="#526a7b" d="M3 3h10v1h-10zM3 4h10v1h-10zM3 5h2v1h-2zM7 5h1v1h-1zM10 5h1v1h-1zM3 6h2v1h-2zM7 6h1v1h-1zM10 6h1v1h-1zM3 7h10v1h-10zM3 8h2v1h-2zM7 8h1v1h-1zM10 8h1v1h-1zM3 9h2v1h-2zM7 9h1v1h-1zM10 9h1v1h-1zM3 10h10v1h-10zM3 11h2v1h-2zM7 11h1v1h-1zM10 11h1v1h-1zM3 12h2v1h-2zM7 12h1v1h-1zM10 12h1v1h-1z"/>
+  <path fill="#a9cbd7" d="M5 5h2v1h-2zM5 6h2v1h-2zM5 8h2v1h-2zM5 9h2v1h-2zM5 11h2v1h-2zM5 12h2v1h-2z"/>
+  <path fill="#e1e3d8" d="M8 5h2v1h-2zM11 5h2v1h-2zM8 6h2v1h-2zM11 6h2v1h-2zM8 8h2v1h-2zM11 8h2v1h-2zM8 9h2v1h-2zM11 9h2v1h-2zM8 11h2v1h-2zM11 11h2v1h-2zM8 12h2v1h-2zM11 12h2v1h-2z"/>
 </svg>

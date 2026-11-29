@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>media-playlist-shuffle</title>
-  <path fill="#866a9f" d="M15 5h1v1H15zM16 6h1v1H16zM4 7h1v1H4zM17 7h1v1H17zM5 8h2v1H5zM15 8h2v1H15zM7 9h2v1H7zM13 9h3v1H13zM9 10h1v1H9zM12 10h1v1H12zM10 11h2v1H10zM9 12h1v1H9zM12 12h1v1H12zM7 13h2v1H7zM13 13h2v1H13zM5 14h2v1H5zM15 14h2v1H15zM4 15h1v1H4zM17 15h1v1H17z"/>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #ffffff; } .ColorScheme-NegativeText { color: #da4453; } .ColorScheme-PositiveText { color: #27ae60; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M15 5h1v1h-1zM16 6h1v1h-1zM4 7h1v1h-1zM17 7h1v1h-1zM5 8h2v1h-2zM15 8h2v1h-2zM7 9h2v1h-2zM13 9h3v1h-3zM9 10h1v1h-1zM12 10h1v1h-1zM10 11h2v1h-2zM9 12h1v1h-1zM12 12h1v1h-1zM7 13h2v1h-2zM13 13h2v1h-2zM5 14h2v1h-2zM15 14h2v1h-2zM4 15h1v1h-1zM17 15h1v1h-1z"/>
 </svg>

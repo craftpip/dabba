@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>format-list-unordered</title>
-  <path fill="#b9804e" d="M4 5h2v1H4zM4 6h2v1H4zM4 8h2v1H4zM4 9h2v1H4zM4 11h2v1H4zM4 12h2v1H4zM4 14h2v1H4zM4 15h2v1H4z"/>
-  <path fill="#428bb8" d="M8 5h11v1H8zM8 6h11v1H8z"/>
-  <path fill="#385e88" d="M8 8h11v1H8zM8 9h11v1H8zM8 11h11v1H8zM8 12h11v1H8zM8 14h11v1H8zM8 15h11v1H8z"/>
+  <path fill="#c8a567" d="M4 5h2v1h-2zM4 6h2v1h-2zM4 8h2v1h-2zM4 9h2v1h-2zM4 11h2v1h-2zM4 12h2v1h-2zM4 14h2v1h-2zM4 15h2v1h-2z"/>
+  <path fill="#4a8eb9" d="M8 5h11v1h-11zM8 6h11v1h-11z"/>
+  <path fill="#526a7b" d="M8 8h11v1h-11zM8 9h11v1h-11zM8 11h11v1h-11zM8 12h11v1h-11zM8 14h11v1h-11zM8 15h11v1h-11z"/>
 </svg>

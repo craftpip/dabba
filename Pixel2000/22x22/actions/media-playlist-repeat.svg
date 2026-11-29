@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
   <title>media-playlist-repeat</title>
-  <path fill="#51885c" d="M15 5h1v1H15zM16 6h1v1H16zM4 7h2v1H4zM10 7h8v1H10zM4 8h1v1H4zM16 8h2v1H16zM4 9h1v1H4zM15 9h1v1H15zM17 9h1v1H17zM4 10h1v1H4zM17 10h1v1H17zM4 11h1v1H4zM17 11h1v1H17zM4 12h1v1H4zM17 12h1v1H17zM4 13h1v1H4zM6 13h1v1H6zM17 13h1v1H17zM4 14h2v1H4zM17 14h1v1H17zM4 15h14v1H4zM5 16h1v1H5zM6 17h1v1H6z"/>
-  <path fill="#a7d391" d="M6 7h4v1H6z"/>
+  <path fill="#5b9e64" d="M15 5h1v1h-1zM16 6h1v1h-1zM4 7h2v1h-2zM10 7h8v1h-8zM4 8h1v1h-1zM16 8h2v1h-2zM4 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM4 10h1v1h-1zM17 10h1v1h-1zM4 11h1v1h-1zM17 11h1v1h-1zM4 12h1v1h-1zM17 12h1v1h-1zM4 13h1v1h-1zM6 13h1v1h-1zM17 13h1v1h-1zM4 14h2v1h-2zM17 14h1v1h-1zM4 15h14v1h-14zM5 16h1v1h-1zM6 17h1v1h-1z"/>
+  <path fill="#a6c38e" d="M6 7h4v1h-4z"/>
 </svg>
