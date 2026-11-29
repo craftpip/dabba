@@ -31,6 +31,9 @@ should use an AI sparkle. Keep its file silhouette and writing cues, with a
 prominent purple four-point sparkle overlapping the paper and a smaller gold
 sparkle. This latest correction changes Markdown only; do not roll it out to
 other formats or install it without the owner's next instruction.
+The owner then explicitly requested **MD** lettering on Markdown, in addition
+to the AI sparkles. This is a Markdown-only exception to the no-extension-label
+rule. Keep its lettering on the pixel grid and readable at 24 and 32 px.
 
 The earlier approved four were a starting point, not permanent approval of
 every later iteration. All earlier constraints still apply where compatible
