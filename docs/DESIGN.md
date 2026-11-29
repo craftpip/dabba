@@ -23,6 +23,10 @@ a PDF ribbon, a small picture, and a zipper. Keep the recognizable file
 silhouette. No format lettering on these drawings: recognition comes from
 the symbol. This supersedes the rejected floating-symbol trial; removing
 decorative boxes does not mean removing the file's own silhouette.
+The owner accepted this direction but asked for more colour: keep the file
+shapes, use clearer blue text lines, a red PDF mark, blue/green/gold picture
+details, and a warm archive colour. ZIP needs recognizable zipper teeth and
+a visible metal pull, rather than a small key-like mark. No lettering.
 
 - Remove decorative outer boxes, inset frames, and oversized coloured shells
   from file-type icons. Preserve the actual format symbol; a spreadsheet grid,

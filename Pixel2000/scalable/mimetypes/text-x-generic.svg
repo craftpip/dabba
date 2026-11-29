@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>Text file</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#d8d7d0" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
   <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#777d80" d="M10 10h8v1h-8z M10 13h12v1H10z M10 16h10v1H10z M10 19h12v1H10z M10 22h9v1h-9z"/>
+  <path fill="#577d9e" d="M10 10h8v1h-8z M10 13h12v1H10z M10 16h10v1H10z M10 19h12v1H10z M10 22h9v1h-9z"/>
 </svg>
