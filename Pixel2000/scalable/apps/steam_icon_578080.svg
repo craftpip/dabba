@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>PUBG: BATTLEGROUNDS</title>
+  <path fill="#23282e" d="M12 3h10v2h4v3h3v7h1v9h-3v3h-4v2H12v-2H7v-3H3v-3H2v-8h3V9h3V6h4z"/>
+  <path fill="#5c635f" d="M12 4h10v2h4v3h2v7h1v7h-3v3h-4v2H12v-2H7v-3H4V13h2v-3h3V7h3z"/>
+  <path fill="#838d87" d="M12 5h10v2h4v4h2v5h-3v3h-5v-5H7v-3h3V8h2z"/>
+  <path fill="#bcc3ac" d="M12 5h9v2h-8v2h-3v3H7v-2h3V7h2z M23 10h3v6h-3z"/>
+  <path fill="#5c635f" d="M5 14h15v3h3v5h-3v3H8v-3H4v-2H3v-5h2z"/>
+  <path fill="#23282e" d="M5 16h14v3h3v2h-4v2H8v-3H5z"/>
+  <path fill="#4e7d89" d="M5 16h13v2H8v2H5z"/>
+  <path fill="#d6a54a" d="M24 19h3v5h-3z M20 25h4v2h-4z"/>
+</svg>

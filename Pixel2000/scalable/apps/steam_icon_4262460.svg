@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>ROB RUN</title>
+  <path fill="#243039" d="M5 3h22v2h2v22h-2v2H5v-2H3V5h2z"/>
+  <path fill="#3286a6" d="M5 4h22v2h1v16H4V6h1z"/>
+  <path fill="#61b9c8" d="M5 9h22v8H5z M6 5h20v2H6z"/>
+  <path fill="#eed4a1" d="M4 16h4v-2h4v4h6v-3h5v3h5v9h-2v1H6v-1H4z"/>
+  <path fill="#ae825e" d="M4 23h24v4h-2v1H6v-1H4z"/>
+  <path fill="#243039" d="M13 6h6v2h2v7h3v3h3v6h-3v4H8v-4H5v-5h3v-4h3V8h2z"/>
+  <path fill="#705142" d="M13 9h2V7h4v3h1v5h-2v3h-4v-3h-2v-4h1z M8 17h4v3h8v-3h3v3h2v3h-3v5H10v-5H7v-3h1z"/>
+  <path fill="#ae825e" d="M13 9h2V7h3v3h-3v2h-2z M8 18h4v2h-2v3H7v-3h1z"/>
+  <path fill="#243039" d="M13 11h6v4h-2v2h-3v-2h-1z M12 21h8v6h-8z"/>
+  <path fill="#eed4a1" d="M14 12h4v1h-4z"/>
+</svg>

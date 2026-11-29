@@ -56,6 +56,18 @@ LAUNCHER_KEYS = {
     'system-software-update': 'software-updater',
 }
 
+# Launchers that exist only on the owner's machine: personal scripts, local
+# builds and web apps pointed at self-hosted servers. Nobody else will have
+# these keys, so the public theme doesn't draw them. Match by icon key or by
+# desktop file id.
+PERSONAL = {
+    'opencode-131', 'opencode-164', 'opencode-164-7890',     # local OpenCode builds
+    'win2k-comfyui', 'win2k-comfy-control',                   # ComfyUI start scripts
+    'chrome-gkepdopffndkpbdkkffcmokinmihjand-Default',        # Jellyfin (own server)
+    'chrome-bhcgklblgekkjamahiafknkehcadchfd-Default',        # qBittorrent web UI
+    'chrome-nbcfbiolmcfcebhgiedjokhhocpkoepc-Default',        # Friends List
+}
+
 
 # Widely used apps that may not be installed on the machine running this.
 # (name, icon key, what to keep from the real logo)
@@ -183,6 +195,21 @@ def group_of(cats):
     return 'Other'
 
 
+def is_game(app):
+    """Games are out of scope: the theme draws no icons for them."""
+    cats = set((app.get_categories() or '').split(';'))
+    return 'Game' in cats and 'Education' not in cats
+
+
+BROWSER_WEBAPP = re.compile(r'(chrome|msedge|brave|chromium)-[a-p]{32}-.*')
+
+
+def is_browser_webapp(key):
+    """Chrome/Edge web apps and extensions (chrome-<32 letters>-Default) are out
+    of scope: their icons come from the site, and they differ per install."""
+    return bool(BROWSER_WEBAPP.fullmatch(Path(key or '').stem))
+
+
 def main():
     have = {p.stem for p in APPS.glob('*.svg')}
     rows = {}
@@ -191,6 +218,11 @@ def main():
         if not isinstance(app, Gio.DesktopAppInfo) or not app.should_show():
             continue
         key = original_key(app)
+        app_id = app.get_id() or ''
+        if PERSONAL & {key, Path(key or '').stem, app_id, app_id.removesuffix('.desktop')}:
+            continue
+        if is_game(app) or is_browser_webapp(key):
+            continue
         if not key or Path(key).stem in have or key in have:
             continue
         name = app.get_name()

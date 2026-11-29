@@ -40,9 +40,13 @@ The site lives in `site/` and is deployed by `.github/workflows/pages.yml`.
 Preview it locally:
 
 ```sh
-python3 tools/build-site.py
-python3 -m http.server -d _site 8000
+docker compose up -d
 ```
+
+Open **http://127.0.0.1:8765/**. This serves `site/` and `Pixel2000/` live;
+reload to see edits.
+Use `python3 tools/build-site.py` to build the static publication output in
+`_site/`, rather than serving that replaceable directory during reviews.
 
 ## Contributing
 

@@ -1,16 +1,22 @@
 #!/usr/bin/env python3
-"""Serve the built site plus the review test bench API (development only).
+"""Serve the site live from the repo, plus the review test bench API
+(development only).
+
+Pages come from site/ and icons from Pixel2000/ as they are on disk, and
+icons.json is rebuilt whenever a theme folder changes. A newly drawn icon
+shows up on the next reload, with no build step.
 
 The site shows its review controls only when GET api/review answers, so the
 public GitHub Pages build (static files, no API) never shows them.
 
-    python3 tools/build-site.py
-    python3 tools/review-server.py --port 8420      # or: docker compose up -d
+    python3 tools/review-server.py --port 8765      # or: docker compose up -d
+    python3 tools/review-server.py --site _site     # serve a finished build instead
 
 Marks are kept in review/marks.json (git-ignored):
     {"apps/firefox": {"name": "firefox", "folder": "apps", "note": "...", "marked": "2026-11-28T15:00:00"}}
 """
 import argparse
+import importlib.util
 import json
 import os
 import tempfile
@@ -22,6 +28,47 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LOCK = threading.Lock()
+MANIFEST_LOCK = threading.Lock()
+
+
+def load_builder():
+    spec = importlib.util.spec_from_file_location('build_site', ROOT / 'tools/build-site.py')
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+class LiveManifest:
+    """icons.json built on demand, cached until the theme changes on disk."""
+
+    def __init__(self):
+        self.key, self.body = None, b''
+
+    @staticmethod
+    def signature():
+        # Adding, removing or renaming a file changes its folder's mtime;
+        # editing one changes its own. Group lists live in tools/.
+        stamps = [(str(p), p.stat().st_mtime_ns) for p in (ROOT / 'Pixel2000').rglob('*')
+                  if p.is_dir() or p.suffix == '.svg']
+        stamps += [(str(p), p.stat().st_mtime_ns) for p in (ROOT / 'tools').glob('*.*')
+                   if p.suffix in ('.py', '.tsv')]
+        # Commits and staging change the dates, not the files.
+        stamps += [(str(p), p.stat().st_mtime_ns) for p in (ROOT / '.git/index', ROOT / '.git/HEAD')
+                   if p.exists()]
+        return hash(tuple(stamps))
+
+    @staticmethod
+    def site_signature():
+        return hash(tuple((str(p), p.stat().st_mtime_ns) for p in sorted((ROOT / 'site').rglob('*'))))
+
+    def get(self):
+        with MANIFEST_LOCK:
+            key = self.signature()
+            if key != self.key:
+                manifest = load_builder().build_manifest()  # reload: picks up script edits too
+                self.body = json.dumps(manifest, separators=(',', ':')).encode()
+                self.key = key
+            return self.body
 
 
 def load(path):
@@ -42,6 +89,19 @@ def save(path, marks):
 
 class Handler(SimpleHTTPRequestHandler):
     marks_path = None
+    live = None  # LiveManifest when serving straight from the repo
+
+    def translate_path(self, path):
+        # Live mode: pages from site/, the theme from the repo's Pixel2000/.
+        if self.live and path.split('?')[0].startswith('/Pixel2000/'):
+            rel = super().translate_path(path)[len(self.directory):].lstrip('/')
+            return str(ROOT / rel)
+        return super().translate_path(path)
+
+    def end_headers(self):
+        if self.live:
+            self.send_header('Cache-Control', 'no-cache')
+        super().end_headers()
 
     def end_json(self, code, body):
         data = json.dumps(body, ensure_ascii=False).encode()
@@ -56,6 +116,19 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path.split('?')[0] == '/api/review':
             with LOCK:
                 return self.end_json(200, load(self.marks_path))
+        # Live reload: the page polls this and redraws when a drawing changes,
+        # or reloads itself when the site's own code changes.
+        if self.live and self.path.split('?')[0] == '/api/version':
+            return self.end_json(200, {'icons': str(LiveManifest.signature()),
+                                       'site': str(LiveManifest.site_signature())})
+        if self.live and self.path.split('?')[0] == '/icons.json':
+            data = self.live.get()
+            self.send_response(200)
+            self.send_header('Content-Type', 'application/json; charset=utf-8')
+            self.send_header('Content-Length', str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+            return None
         return super().do_GET()
 
     def do_POST(self):
@@ -92,13 +165,19 @@ class Handler(SimpleHTTPRequestHandler):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--port', type=int, default=8420)
-    ap.add_argument('--site', default=str(ROOT / '_site'))
+    ap.add_argument('--port', type=int, default=8765)
+    ap.add_argument('--site', help='serve this finished build (e.g. _site) instead of the live repo')
     ap.add_argument('--marks', default=str(ROOT / 'review/marks.json'))
     a = ap.parse_args()
     Handler.marks_path = Path(a.marks)
-    server = ThreadingHTTPServer(('0.0.0.0', a.port), partial(Handler, directory=a.site))
-    print(f'Serving {a.site} with review marks in {a.marks} on port {a.port}')
+    if a.site:
+        site = a.site
+    else:
+        site = str(ROOT / 'site')
+        Handler.live = LiveManifest()
+    server = ThreadingHTTPServer(('0.0.0.0', a.port), partial(Handler, directory=site))
+    mode = '' if a.site else ' (live: new icons show on reload)'
+    print(f'Serving {site}{mode} with review marks in {a.marks} on port {a.port}')
     server.serve_forever()
 
 

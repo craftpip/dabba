@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Team Fortress 2</title>
+  <path fill="#332b28" d="M6 3h20v2h3v14h-2v4h-3v3h-4v3h-8v-3H8v-3H5v-4H3V5h3z"/>
+  <path fill="#9e4938" d="M6 5h10v22h-3v-2H9v-3H6v-4H4V7h2z"/>
+  <path fill="#47798d" d="M16 5h10v2h2v11h-2v4h-3v3h-4v2h-3z"/>
+  <path fill="#e07555" d="M6 6h10v2H8v10H6z"/>
+  <path fill="#79adba" d="M17 6h9v2h-9z M24 8h2v7h-2z"/>
+  <path fill="#332b28" d="M12 9h8v2h3v3h2v7h-3v3H10v-3H7v-7h2v-3h3z"/>
+  <path fill="#e07555" d="M12 11h8v2h3v7h-2v2H11v-2H9v-7h3z"/>
+  <path fill="#f6c774" d="M13 11h6v2h3v2H10v-2h3z"/>
+  <path fill="#9e4938" d="M9 18h14v2h-2v2H11v-2H9z"/>
+  <path fill="#332b28" d="M14 14h4v2h2v3h-8v-3h2z"/>
+  <path fill="#f6c774" d="M15 15h2v2h-2z"/>
+</svg>
