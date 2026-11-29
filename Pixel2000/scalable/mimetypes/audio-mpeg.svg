@@ -1,12 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>audio-mpeg</title>
-  <path fill="#282651" d="M5 5h22v2h3v2h1v16h-1v3h-2v2h-2v1H6v-1H4v-2H2v-3H1V9h1V7h3z"/>
-  <path fill="#5753a4" d="M5 6h22v2h2v2h1v14h-1v3h-2v2h-2v1H7v-1H5v-2H3v-3H2V10h1V8h2z"/>
-  <path fill="#8587d9" d="M5 6h22v2H5z M3 9h2v14H3z"/>
-  <path fill="#c2c4ff" d="M6 6h4v2H6z M22 6h4v2h-4z"/>
-  <path fill="#282651" d="M4 8h24v17h-24z"/>
-  <path fill="#f6f4ff" d="M5 9h22v15h-22z"/>
-  <path fill="#282651" d="M13 9h10v2h-10z M13 11h2v2h-2z M21 11h2v2h-2z M13 13h2v2h-2z M21 13h2v2h-2z M13 15h2v2h-2z M21 15h2v2h-2z M9 17h6v2h-6z M17 17h6v2h-6z M7 19h10v2h-10z M19 19h6v2h-6z M9 21h6v2h-6z M17 21h6v2h-6z"/>
-  <path fill="#ffd37d" d="M15 11h6v2h-6z"/>
-  <path fill="#c2c4ff" d="M8 25h1v1h-1z M12 25h1v1h-1z M8 26h2v1h-2z M11 26h2v1h-2z M8 27h1v1h-1z M10 27h1v1h-1z M12 27h1v1h-1z M8 28h1v1h-1z M12 28h1v1h-1z M8 29h1v1h-1z M12 29h1v1h-1z M14 25h3v1h-3z M14 26h1v1h-1z M17 26h1v1h-1z M14 27h3v1h-3z M14 28h1v1h-1z M14 29h1v1h-1z M19 25h3v1h-3z M22 26h1v1h-1z M20 27h2v1h-2z M22 28h1v1h-1z M19 29h3v1h-3z"/>
+  <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
+  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#8865a0" d="M14 12h9v3h-2v8h-2v2h-4v-2h-1v-2h5v-6h-3v8h-2v2h-4v-2H9v-2h5z"/>
+  <path fill="#bd8357" d="M16 12h5v2h-5z"/>
 </svg>

@@ -1,13 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 32 32" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" shape-rendering="crispEdges">
   <title>application-vnd.ms-publisher</title>
-  <path fill="#482714" d="M4 1h17v1h2v2h2v2h2v2h2v2h1v20h-1v1H3v-1H2V3h2z"/>
-  <path fill="#ad641f" d="M4 2h17v8h8v20H3V4h1z"/>
-  <path fill="#d18b35" d="M4 2h17v1H5v26H3V4h1z"/>
-  <path fill="#ffdb88" d="M22 3h1v2h2v2h2v2h2v1h-7z"/>
-  <path fill="#482714" d="M4 8h24v16h-24z"/>
-  <path fill="#fff1c5" d="M5 9h22v14h-22z"/>
-  <path fill="#482714" d="M7 10h7v5h-7z M18 17h7v5h-7z M7 18h6v4h-6z M10 15h2v3h-2z M12 15h10v2h-10z"/>
-  <path fill="#ffdb88" d="M8 11h5v3h-5z M19 18h5v3h-5z"/>
-  <path fill="#ffd37d" d="M8 19h4v2h-4z"/>
-  <path fill="#ffdb88" d="M9 25h3v1h-3z M9 26h1v1h-1z M12 26h1v1h-1z M9 27h3v1h-3z M9 28h1v1h-1z M9 29h1v1h-1z M14 25h1v1h-1z M17 25h1v1h-1z M14 26h1v1h-1z M17 26h1v1h-1z M14 27h1v1h-1z M17 27h1v1h-1z M14 28h1v1h-1z M17 28h1v1h-1z M15 29h2v1h-2z M19 25h3v1h-3z M19 26h1v1h-1z M22 26h1v1h-1z M19 27h3v1h-3z M19 28h1v1h-1z M22 28h1v1h-1z M19 29h3v1h-3z"/>
+  <path fill="#61666b" d="M5 3h10v1h1v1h1v1h1v1h1v14H5z"/>
+  <path fill="#dadcd9" d="M6 4h9v4h3v12H6z"/>
+  <path fill="#aeb1b0" d="M15 4h1v1h1v1h1v1h-3z"/>
+  <path fill="#577d9e" d="M8 10h7v1h-7z"/>
+  <path fill="#577d9e" d="M8 12h8v1h-8z"/>
+  <path fill="#577d9e" d="M8 14h8v1h-8z"/>
+  <path fill="#577d9e" d="M8 16h8v1h-8z"/>
 </svg>

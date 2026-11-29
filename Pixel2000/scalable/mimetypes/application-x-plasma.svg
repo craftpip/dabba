@@ -1,13 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-x-plasma</title>
-  <path fill="#3a2452" d="M3 4h26v1h2v24h-1v2H2v-2H1V5h2z"/>
-  <path fill="#784d9b" d="M3 5h26v1h1v23h-1v1H3v-1H2V6h1z"/>
-  <path fill="#aa77cb" d="M3 5h26v2H4v22H2V6h1z"/>
-  <path fill="#deb8ef" d="M23 5h2v2h-2z M27 5h2v2h-2z"/>
-  <path fill="#3a2452" d="M4 8h24v17h-24z"/>
-  <path fill="#f9efff" d="M5 9h22v15h-22z"/>
-  <path fill="#3a2452" d="M7 9h18v2h-18z M7 11h2v2h-2z M23 11h2v2h-2z M7 13h18v2h-18z M7 15h2v2h-2z M23 15h2v2h-2z M7 17h2v2h-2z M15 17h4v2h-4z M23 17h2v2h-2z M7 19h2v2h-2z M23 19h2v2h-2z M7 21h18v2h-18z"/>
-  <path fill="#784d9b" d="M9 11h14v2h-14z"/>
-  <path fill="#deb8ef" d="M9 15h2v2h-2z M9 17h2v2h-2z M9 19h2v2h-2z"/>
-  <path fill="#deb8ef" d="M6 25h3v1h-3z M6 26h1v1h-1z M9 26h1v1h-1z M6 27h3v1h-3z M6 28h1v1h-1z M6 29h1v1h-1z M11 25h1v1h-1z M11 26h1v1h-1z M11 27h1v1h-1z M11 28h1v1h-1z M11 29h4v1h-4z M17 25h2v1h-2z M16 26h1v1h-1z M19 26h1v1h-1z M16 27h4v1h-4z M16 28h1v1h-1z M19 28h1v1h-1z M16 29h1v1h-1z M19 29h1v1h-1z M22 25h3v1h-3z M21 26h1v1h-1z M22 27h2v1h-2z M24 28h1v1h-1z M21 29h3v1h-3z"/>
+  <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
+  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#577d9e" d="M14 12h5v2h3v3h2v5h-2v3h-3v2h-5v-2h-3v-3H9v-5h2v-3h3z"/>
+  <path fill="#dadcd9" d="M14 17h5v5h-5z"/>
+  <path fill="#61666b" d="M15 18h3v3h-3z"/>
 </svg>

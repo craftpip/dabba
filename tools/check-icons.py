@@ -362,6 +362,41 @@ def check_symbolic(path):
             raise ValueError("symbolic path extends outside the 32-cell canvas")
 
 
+def check_file_types():
+    """Keep MIME drawings on their grids and prevent the rejected broad shells."""
+    errors = []
+    for path in sorted(THEME.glob("*/mimetypes/*.svg")):
+        if path.is_symlink():
+            continue
+        try:
+            root = ET.parse(path).getroot()
+            size = int(root.get("viewBox", "").split()[-1])
+            folder = path.parts[-3]
+            expected = 32 if folder == "scalable" else int(folder.split("x")[0])
+            if root.get("viewBox") != f"0 0 {expected} {expected}":
+                raise ValueError(f"expected a native {expected}-cell grid")
+            if root.get("shape-rendering") != "crispEdges":
+                raise ValueError("file artwork must use crispEdges")
+            cells = set()
+            for element in root:
+                if element.tag == SVG + "title":
+                    continue
+                if element.tag != SVG + "path" or not PATH_DATA.fullmatch(element.get("d", "")):
+                    raise ValueError("file artwork must use integer filled paths, without text elements")
+                cells |= path_cells(element.get("d"))
+            if not cells or any(not (0 <= x < size and 0 <= y < size) for x, y in cells):
+                raise ValueError("empty artwork or pixels outside the drawing grid")
+            xs, ys = zip(*cells)
+            margin = 4 if size == 32 else 2
+            if min(xs) < margin or max(xs) >= size - margin:
+                raise ValueError("file silhouette is too broad; leave transparent side margins")
+            if size == 32 and (min(ys) < 3 or max(ys) >= 30):
+                raise ValueError("file silhouette needs transparent top and bottom margins")
+        except (OSError, ET.ParseError, ValueError, IndexError) as error:
+            errors.append(f"{path.relative_to(THEME)}: {error}")
+    return errors
+
+
 def main():
     paths = sorted(path for path in APPS.glob("*.svg") if path.name not in TRAY_EXCEPTIONS)
     links = []
@@ -391,6 +426,9 @@ def main():
         print(error, file=sys.stderr)
         failures += 1
     for error in check_mime_equivalents():
+        print(error, file=sys.stderr)
+        failures += 1
+    for error in check_file_types():
         print(error, file=sys.stderr)
         failures += 1
     for path in sorted(links):

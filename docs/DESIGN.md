@@ -14,19 +14,27 @@ The desktop should look like a coherent set of old-school icons, with bold silho
 
 The owner's latest review refines the existing Pixel2000 philosophy; it does
 not replace it. Keep the Windows 2000 familiarity, original pixel drawings,
-recognizable format-specific symbols, and readable format lettering. The
+recognizable format-specific symbols. The
 files and their formats matter more than decorative icon artwork.
 
-For the current four-icon trial (TXT, PDF, PNG, ZIP), use standard file-icon
+The owner approved the four examples (TXT, PDF, PNG, ZIP) as the reference for
+all file types. Use standard file-icon
 metaphors redrawn by hand on the pixel grid: a narrow document with text lines,
 a PDF ribbon, a small picture, and a zipper. Keep the recognizable file
-silhouette. No format lettering on these drawings: recognition comes from
+silhouette. No format lettering on file-type drawings: recognition comes from
 the symbol. This supersedes the rejected floating-symbol trial; removing
 decorative boxes does not mean removing the file's own silhouette.
 The owner accepted this direction but asked for more colour: keep the file
 shapes, use clearer blue text lines, a red PDF mark, blue/green/gold picture
 details, and a warm archive colour. ZIP needs recognizable zipper teeth and
 a visible metal pull, rather than a small key-like mark. No lettering.
+Apply that philosophy to each format's purpose rather than duplicating the
+four examples indiscriminately. Use meaningful symbols such as spreadsheet
+grids, presentation slides, music notes, film, books, source code, and locks.
+The four approved scalable files stay unchanged during the wider redraw.
+Existing native-size versions must follow the same direction, with separately
+drawn small-grid details. `tools/redraw-file-types.py` contains the hand-authored
+geometry and the explicit mapping of file types to their subjects.
 
 - Remove decorative outer boxes, inset frames, and oversized coloured shells
   from file-type icons. Preserve the actual format symbol; a spreadsheet grid,
@@ -76,7 +84,9 @@ Export transparent SVGs made from filled paths and rectangles. Use `shape-render
 
 ## Lettering and sharpness
 
-- Treat format names such as **ZIP**, **DOCX**, **XLSX**, and **PPTX** as functional labels. Draw them as separate, grid-aligned shapes with `icons/pixel-lettering.py` or equivalent hand-drawn paths. Never downsample a logo or page with its tiny original lettering and rely on the sampled text.
+- File-type icons do not carry format-name lettering. The standard file shape
+  and its meaningful symbol identify the type. For lettering used elsewhere
+  in the theme, draw separate grid-aligned paths; never downsample tiny text.
 - Reserve a smooth, solid, high-contrast area for the label. Give lettering priority over decoration or texture. Use 2-cell-wide letter pixels for short labels if there is room; use an explicit small icon variant when the full-size lettering is too small at toolbar or list size.
 - Preview at 24 and 32 px at actual size. If letters merge, become gray blobs, or require zoom to recognize, revise the glyphs or their layout before applying the icon. Take enlarged screenshots only with nearest-neighbor scaling; judge legibility at unscaled display size.
 

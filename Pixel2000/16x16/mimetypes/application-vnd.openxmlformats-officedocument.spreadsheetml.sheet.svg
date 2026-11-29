@@ -1,13 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
-  <title>XLSX spreadsheet</title>
-  <path fill="#123b32" d="M2 4h8V3h1V2h3v2h2v9h-1v1H1v-1H0V5h2z"/>
-  <path fill="#247854" d="M2 5h9V4h1V3h1v2h2v8H1V6h1z"/>
-  <path fill="#41a571" d="M2 5h1v7H2z"/>
-  <path fill="#b0ead0" d="M12 3h1v2h-1z"/>
-  <path fill="#123b32" d="M2 5h12v9h-12z"/>
-  <path fill="#f1fff5" d="M3 6h10v7h-10z"/>
-  <path fill="#123b32" d="M4 7h8v6h-8z"/>
-  <path fill="#41a571" d="M5 8h6v1h-6z"/>
-  <path fill="#b0ead0" d="M5 10h2v2h-2z"/>
-  <path fill="#ffdf82" d="M8 10h3v2h-3z"/>
+  <title>application-vnd.openxmlformats-officedocument.spreadsheetml.sheet</title>
+  <path fill="#61666b" d="M4 2h6v1h1v1h1v1h1v9H4z"/>
+  <path fill="#dadcd9" d="M5 3h5v3h2v7H5z"/>
+  <path fill="#aeb1b0" d="M10 3h1v1h1v1h-2z"/>
+  <path fill="#4f8960" d="M6 7h5v5h-5z"/>
+  <path fill="#d5dec9" d="M7 8h1v3h-1z"/>
+  <path fill="#d5dec9" d="M9 8h1v3h-1z"/>
+  <path fill="#d5dec9" d="M7 9h3v1h-3z"/>
 </svg>

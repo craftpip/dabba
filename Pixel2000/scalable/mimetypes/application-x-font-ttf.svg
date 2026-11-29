@@ -1,12 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-x-font-ttf</title>
-  <path fill="#353644" d="M5 2h22v2h2v2h1v24h-2v1H4v-1H2V6h1V4h2z"/>
-  <path fill="#646780" d="M5 3h22v2h1v2h1v22h-1v1H4v-1H3V7h1V5h1z"/>
-  <path fill="#9ca3b6" d="M5 3h22v2H5z M3 7h2v20H3z"/>
-  <path fill="#d2d8eb" d="M8 5h16v2H8z"/>
-  <path fill="#353644" d="M4 8h24v17h-24z"/>
-  <path fill="#f0f3f7" d="M5 9h22v15h-22z"/>
-  <path fill="#353644" d="M13 9h6v2h-6z M11 11h4v2h-4z M17 11h4v2h-4z M9 13h4v2h-4z M19 13h4v2h-4z M9 15h14v2h-14z M9 17h4v2h-4z M19 17h4v2h-4z M7 19h4v2h-4z M21 19h4v2h-4z M7 21h4v2h-4z M21 21h4v2h-4z"/>
-  <path fill="#d2d8eb" d="M15 11h2v2h-2z M13 13h6v2h-6z M13 17h6v2h-6z M11 19h10v2h-10z M11 21h10v2h-10z"/>
-  <path fill="#d2d8eb" d="M8 25h5v1h-5z M10 26h1v1h-1z M10 27h1v1h-1z M10 28h1v1h-1z M10 29h1v1h-1z M14 25h5v1h-5z M16 26h1v1h-1z M16 27h1v1h-1z M16 28h1v1h-1z M16 29h1v1h-1z M20 25h4v1h-4z M20 26h1v1h-1z M20 27h3v1h-3z M20 28h1v1h-1z M20 29h1v1h-1z"/>
+  <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
+  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#8865a0" d="M14 12h5v2h2v3h1v7h-3v-4h-5v4h-3v-7h1v-3h2z"/>
+  <path fill="#dadcd9" d="M15 15h3v3h-3z"/>
 </svg>

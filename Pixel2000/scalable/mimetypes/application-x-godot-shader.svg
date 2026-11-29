@@ -1,14 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-x-godot-shader</title>
-  <path fill="#123b32" d="M3 4h26v1h2v24h-1v2H2v-2H1V5h2z"/>
-  <path fill="#247854" d="M3 5h26v1h1v23h-1v1H3v-1H2V6h1z"/>
-  <path fill="#59a97f" d="M3 5h26v2H4v22H2V6h1z"/>
-  <path fill="#b0ead0" d="M23 5h2v2h-2z M27 5h2v2h-2z"/>
-  <path fill="#123b32" d="M4 8h24v17h-24z"/>
-  <path fill="#f1fff5" d="M5 9h22v15h-22z"/>
-  <path fill="#123b32" d="M15 9h2v2h-2z M13 11h6v2h-6z M13 13h2v2h-2z M17 13h2v2h-2z M11 15h2v2h-2z M19 15h2v2h-2z M9 17h2v2h-2z M21 17h2v2h-2z M7 19h8v2h-8z M17 19h8v2h-8z M15 21h2v2h-2z"/>
-  <path fill="#247854" d="M15 17h2v2h-2z M19 17h2v2h-2z M15 19h2v2h-2z"/>
-  <path fill="#ffd37d" d="M11 17h2v2h-2z"/>
-  <path fill="#b0ead0" d="M15 13h2v2h-2z M13 15h6v2h-6z M13 17h2v2h-2z M17 17h2v2h-2z"/>
-  <path fill="#b0ead0" d="M7 25h3v1h-3z M6 26h1v1h-1z M7 27h2v1h-2z M9 28h1v1h-1z M6 29h3v1h-3z M11 25h1v1h-1z M14 25h1v1h-1z M11 26h1v1h-1z M14 26h1v1h-1z M11 27h4v1h-4z M11 28h1v1h-1z M14 28h1v1h-1z M11 29h1v1h-1z M14 29h1v1h-1z M16 25h3v1h-3z M16 26h1v1h-1z M19 26h1v1h-1z M16 27h1v1h-1z M19 27h1v1h-1z M16 28h1v1h-1z M19 28h1v1h-1z M16 29h3v1h-3z M21 25h3v1h-3z M21 26h1v1h-1z M24 26h1v1h-1z M21 27h3v1h-3z M21 28h1v1h-1z M23 28h1v1h-1z M21 29h1v1h-1z M24 29h1v1h-1z"/>
+  <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
+  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#577d9e" d="M10 12h6v6h-6z"/>
+  <path fill="#c14943" d="M17 12h6v6h-6z"/>
+  <path fill="#4f8960" d="M10 19h6v6h-6z"/>
+  <path fill="#d5ac58" d="M17 19h6v6h-6z"/>
 </svg>

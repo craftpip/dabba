@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>application-vnd.ms-powerpoint.addin.macroenabled.12</title>
-  <path fill="#562f21" d="M2 4h28v1h1v20h-2v2H27v4H5v-4H3v-2H1V5h1z"/>
-  <path fill="#a75b3b" d="M2 5h28v19h-2v2h-2v4H6v-4H4v-2H2z"/>
-  <path fill="#dc8b5f" d="M2 5h28v2H4v17H2z"/>
-  <path fill="#ffd1ad" d="M8 6h16v1H8z"/>
-  <path fill="#562f21" d="M4 8h24v16h-24z"/>
-  <path fill="#fff0e3" d="M5 9h22v14h-22z"/>
-  <path fill="#562f21" d="M7 10h18v10h-18z M15 20h3v2h-3z"/>
-  <path fill="#a75b3b" d="M8 11h16v8h-16z"/>
-  <path fill="#ffd1ad" d="M9 12h14v6h-14z"/>
-  <path fill="#d95b58" d="M10 15h3v2h-3z M14 13h3v4h-3z M18 12h3v5h-3z"/>
-  <path fill="#ffd1ad" d="M6 25h3v1h-3z M6 26h1v1h-1z M9 26h1v1h-1z M6 27h3v1h-3z M6 28h1v1h-1z M6 29h1v1h-1z M11 25h3v1h-3z M11 26h1v1h-1z M14 26h1v1h-1z M11 27h3v1h-3z M11 28h1v1h-1z M11 29h1v1h-1z M17 25h2v1h-2z M16 26h1v1h-1z M19 26h1v1h-1z M16 27h4v1h-4z M16 28h1v1h-1z M19 28h1v1h-1z M16 29h1v1h-1z M19 29h1v1h-1z M21 25h1v1h-1z M25 25h1v1h-1z M21 26h2v1h-2z M24 26h2v1h-2z M21 27h1v1h-1z M23 27h1v1h-1z M25 27h1v1h-1z M21 28h1v1h-1z M25 28h1v1h-1z M21 29h1v1h-1z M25 29h1v1h-1z"/>
+  <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
+  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#bd784b" d="M10 12h13v10h-13z"/>
+  <path fill="#ece2cd" d="M11 13h11v8h-11z"/>
+  <path fill="#d99752" d="M12 18h2v2h-2z"/>
+  <path fill="#b76d4f" d="M15 16h2v4h-2z"/>
+  <path fill="#d99752" d="M18 14h2v6h-2z"/>
+  <path fill="#61666b" d="M16 22h2v3h-2z"/>
+  <path fill="#61666b" d="M12 25h10v1h-10z"/>
+  <path fill="#b29459" d="M21 24h3v3h-3z"/>
 </svg>

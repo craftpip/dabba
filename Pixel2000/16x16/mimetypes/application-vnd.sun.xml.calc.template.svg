@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
   <title>application-vnd.sun.xml.calc.template</title>
-  <path fill="#123b32" d="M3 7h16V5h2V4h7v3h2v2h1v20h-1v2H2v-2H1V9h2z"/>
-  <path fill="#247854" d="M3 8h17V6h2V5h5v3h2v2h1v18h-1v2H2V10h1z"/>
-  <path fill="#59a97f" d="M3 8h2v21H3z M5 8h14v1H5z"/>
-  <path fill="#b0ead0" d="M22 5h5v3h-5z"/>
-  <path fill="#123b32" d="M4 8h24v17h-24z"/>
-  <path fill="#f1fff5" d="M5 9h22v15h-22z"/>
-  <path fill="#123b32" d="M7 9h18v2h-18z M7 11h2v2h-2z M11 11h2v2h-2z M17 11h2v2h-2z M23 11h2v2h-2z M7 13h18v2h-18z M7 15h2v2h-2z M11 15h2v2h-2z M17 15h2v2h-2z M23 15h2v2h-2z M7 17h18v2h-18z M7 19h2v2h-2z M11 19h2v2h-2z M17 19h2v2h-2z M23 19h2v2h-2z M7 21h18v2h-18z"/>
-  <path fill="#b0ead0" d="M9 11h2v2h-2z M13 11h4v2h-4z M19 11h4v2h-4z M9 15h2v2h-2z M13 15h4v2h-4z M19 15h4v2h-4z M9 19h2v2h-2z M13 19h4v2h-4z M19 19h4v2h-4z"/>
-  <path fill="#b0ead0" d="M9 25h3v1h-3z M8 26h1v1h-1z M9 27h2v1h-2z M11 28h1v1h-1z M8 29h3v1h-3z M13 25h5v1h-5z M15 26h1v1h-1z M15 27h1v1h-1z M15 28h1v1h-1z M15 29h1v1h-1z M20 25h3v1h-3z M19 26h1v1h-1z M19 27h1v1h-1z M19 28h1v1h-1z M20 29h3v1h-3z"/>
+  <path fill="#61666b" d="M4 2h6v1h1v1h1v1h1v9H4z"/>
+  <path fill="#dadcd9" d="M5 3h5v3h2v7H5z"/>
+  <path fill="#aeb1b0" d="M10 3h1v1h1v1h-2z"/>
+  <path fill="#4f8960" d="M6 7h5v5h-5z"/>
+  <path fill="#d5dec9" d="M7 8h1v3h-1z"/>
+  <path fill="#d5dec9" d="M9 8h1v3h-1z"/>
+  <path fill="#d5dec9" d="M7 9h3v1h-3z"/>
 </svg>
