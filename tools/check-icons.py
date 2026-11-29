@@ -21,6 +21,12 @@ CROSS_CONTEXT_ALIASES = {
     "scalable/mimetypes/inode-directory.svg": "scalable/places/folder.svg",
     "scalable/mimetypes/inode-directory-symbolic.svg": "scalable/places/folder.svg",
 }
+START_BUTTON_ALIASES = {
+    "apps/start-here.svg": "apps/start-here-kde.svg",
+    "apps/start-here-kde-plasma.svg": "apps/start-here-kde.svg",
+    "places/start-here-symbolic.svg": "places/start-here-kde-symbolic.svg",
+    "places/start-here-kde-plasma-symbolic.svg": "places/start-here-kde-symbolic.svg",
+}
 SVG = "{http://www.w3.org/2000/svg}"
 INTEGER = re.compile(r"-?[0-9]+")
 FILL = re.compile(r"#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})")
@@ -558,6 +564,18 @@ def main():
     if not directory.is_symlink() or directory.resolve() != folder.resolve():
         print("mimetypes/inode-directory.svg: must alias places/folder.svg", file=sys.stderr)
         failures += 1
+    # KDE's default symbolic Start button previously resolved to an Activities
+    # folder. Both launcher families need their own drawing and proper aliases.
+    for relative in set(START_BUTTON_ALIASES.values()):
+        drawing = THEME / "scalable" / relative
+        if not drawing.is_file() or drawing.is_symlink():
+            print(f"{relative}: default Start button requires its own launcher drawing", file=sys.stderr)
+            failures += 1
+    for relative, target in START_BUTTON_ALIASES.items():
+        alias = THEME / "scalable" / relative
+        if not alias.is_symlink() or alias.resolve() != (THEME / "scalable" / target).resolve():
+            print(f"{relative}: Start button must alias {target}", file=sys.stderr)
+            failures += 1
     for error in check_index_theme():
         print(f"index.theme: {error}", file=sys.stderr)
         failures += 1

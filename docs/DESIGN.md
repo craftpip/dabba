@@ -13,11 +13,15 @@ The desktop should look like a coherent set of old-school icons, with bold silho
 ## Application launcher: Linux Tux
 
 The owner replaced the white tulip launcher with the Linux Tux penguin.
-Use an original seated pixel penguin with a dark body, white eyes and belly,
-and gold beak and feet. Keep it readable at 24 and 32 px, without a tile,
+This is the theme’s default Start-button icon. Use an original seated pixel
+penguin with a rounded head, inward-looking eyes, a broad bill, pear-shaped
+white belly, flippers and splayed gold feet. Use at most six flat colours. Keep it readable at 24 and 32 px, without a tile,
 lettering or a glow. This is coloured launcher artwork, not a tray indicator.
 `apps/start-here-kde.svg` is the drawing; `start-here` and
-`start-here-kde-plasma` continue to alias it. Do not restore the tulip or
+`start-here-kde-plasma` continue to alias it. The three corresponding symbolic
+Start-button names use a matching adaptive Tux drawing in `places/`, with
+transparent eyes and belly; they must not point to a folder drawing.
+Do not restore the tulip or
 substitute the Plasma logo without a new request.
 
 ## Approved expressive file-type style: apply across file types
