@@ -21,6 +21,30 @@ GOLD = '#d5ac58'
 PURPLE = '#8865a0'
 TEAL = '#418c8b'
 
+# Clearer subject colours from the owner's follow-up review. Paper, outline,
+# fold and the four approved scalable references keep their original colours.
+SUBJECT_COLOURS = {
+    '#577d9e': '#326fb5', '#4f8960': '#328c4e', '#c14943': '#cd493d',
+    '#d5ac58': '#dfaa32', '#8865a0': '#8950ae', '#418c8b': '#208d91',
+    '#c97d47': '#d87936', '#b08b3e': '#bd8b24', '#997448': '#a46b32',
+    '#80a4bd': '#64a3ca', '#a4c581': '#a8cf65', '#a4cac1': '#8ecdc6',
+    '#75b3a3': '#58b6a5', '#bd784b': '#cc7137', '#d99752': '#e5a143',
+    '#b76d4f': '#bf583b', '#b5c482': '#b9cf66', '#ab8743': '#bf8b2e',
+    '#a8c2d0': '#94c6df', '#b98753': '#c18a42', '#78a9c6': '#65a9d5',
+    '#e1b74e': '#e6b333', '#91aabc': '#85b5d0', '#527a94': '#3f7fb0',
+    '#b78943': '#c58a29', '#a7c7cf': '#a3d3df', '#8a7656': '#a87532',
+    '#b25d79': '#bb3e67', '#d699a5': '#e292aa', '#a36d4d': '#aa653c',
+    '#c19b74': '#d39a60', '#4e7fa5': '#347ab2', '#678b74': '#4a9866',
+    '#bd8357': '#ce7d37', '#789eae': '#599ab7', '#a46a64': '#b65b51',
+    '#6c8b75': '#4c9364', '#8774a3': '#8e5cbd', '#a77c43': '#b67e30',
+    '#d6b16b': '#dfb250', '#5c8b79': '#338f75', '#a0baa4': '#79bea0',
+    '#c4d0ad': '#c0d591', '#8c7258': '#9a693a', '#bba879': '#d0ad62',
+    '#ae8a4d': '#bf8a32', '#b79143': '#c4942b', '#b58c43': '#c5942e',
+    '#d9b86d': '#e2b64d', '#b8caa0': '#a9cf83', '#b38a42': '#c49429',
+    '#e0bc63': '#e7b938', '#a7864f': '#b88a35', '#a9bfa0': '#94c387',
+    '#75a9bc': '#4eadd3', '#88ab88': '#6fb06b', '#bd8045': '#d77b29',
+}
+
 
 def classify(name):
     n = name.lower()
@@ -372,7 +396,7 @@ def artwork(kind, size=32, template=False):
         else:
             # No current native-size file uses an unimplemented miniature.
             raise ValueError(f'Native {size} symbol not authored: {kind}')
-    return parts
+    return [(SUBJECT_COLOURS.get(colour, colour), data) for colour, data in parts]
 
 
 def svg(name, kind, size=32):

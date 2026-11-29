@@ -4,13 +4,13 @@
   <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
   <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
   <path fill="#61666b" d="M10 12h13v13h-13z"/>
-  <path fill="#c14943" d="M11 13h11v3h-11z"/>
+  <path fill="#cd493d" d="M11 13h11v3h-11z"/>
   <path fill="#e4ddcc" d="M11 16h11v8h-11z"/>
-  <path fill="#577d9e" d="M12 18h2v2h-2z"/>
-  <path fill="#577d9e" d="M16 18h2v2h-2z"/>
-  <path fill="#577d9e" d="M20 18h2v2h-2z"/>
-  <path fill="#577d9e" d="M12 21h2v2h-2z"/>
-  <path fill="#577d9e" d="M16 21h2v2h-2z"/>
-  <path fill="#577d9e" d="M20 21h2v2h-2z"/>
-  <path fill="#d5ac58" d="M16 21h2v2h-2z"/>
+  <path fill="#326fb5" d="M12 18h2v2h-2z"/>
+  <path fill="#326fb5" d="M16 18h2v2h-2z"/>
+  <path fill="#326fb5" d="M20 18h2v2h-2z"/>
+  <path fill="#326fb5" d="M12 21h2v2h-2z"/>
+  <path fill="#326fb5" d="M16 21h2v2h-2z"/>
+  <path fill="#326fb5" d="M20 21h2v2h-2z"/>
+  <path fill="#dfaa32" d="M16 21h2v2h-2z"/>
 </svg>

@@ -3,8 +3,8 @@
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
   <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
   <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#4e7fa5" d="M13 11h7v2h2v5h-7v3h-4v-2H9v-5h4z"/>
-  <path fill="#d5ac58" d="M15 16h7v-2h2v7h-3v4h-7v-2h-2v-4h3z"/>
+  <path fill="#347ab2" d="M13 11h7v2h2v5h-7v3h-4v-2H9v-5h4z"/>
+  <path fill="#dfaa32" d="M15 16h7v-2h2v7h-3v4h-7v-2h-2v-4h3z"/>
   <path fill="#dadcd9" d="M16 12h1v1h-1z"/>
   <path fill="#dadcd9" d="M18 23h1v1h-1z"/>
 </svg>

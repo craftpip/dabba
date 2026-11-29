@@ -31,6 +31,10 @@ a visible metal pull, rather than a small key-like mark. No lettering.
 Apply that philosophy to each format's purpose rather than duplicating the
 four examples indiscriminately. Use meaningful symbols such as spreadsheet
 grids, presentation slides, music notes, film, books, source code, and locks.
+The follow-up review rejected washed-out subject colours and oversimplified
+generic symbols. Keep the quiet paper and compact silhouette, but give the
+subject clearer blues, greens, reds, purples and golds. Add functional detail
+that explains the file, rather than extra decoration or a return to thick frames.
 The four approved scalable files stay unchanged during the wider redraw.
 Existing native-size versions must follow the same direction, with separately
 drawn small-grid details. `tools/redraw-file-types.py` contains the hand-authored
