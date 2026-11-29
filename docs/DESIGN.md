@@ -25,9 +25,12 @@ or extend beyond it; it does not need to fit inside the paper rectangle. Keep
 the overall pixel canvas crisp and reasonably compact, without heavy frames,
 embossing or blur. Familiarity and expressive, purposeful detail come first.
 PDF must retain the familiar red PDF/Acrobat ribbon. Do not write extension
-labels such as DOCX or TXT on the drawing. Familiar identifying marks (Word's
-W and Markdown's M/down-arrow) are provisional symbols in this first pass,
-subject to the owner's review of letterforms.
+labels such as DOCX or TXT on the drawing. The owner liked the revised pilot,
+including Word's familiar W mark, and requested one further change: Markdown
+should use an AI sparkle. Keep its file silhouette and writing cues, with a
+prominent purple four-point sparkle overlapping the paper and a smaller gold
+sparkle. This latest correction changes Markdown only; do not roll it out to
+other formats or install it without the owner's next instruction.
 
 The earlier approved four were a starting point, not permanent approval of
 every later iteration. All earlier constraints still apply where compatible

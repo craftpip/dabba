@@ -1,15 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>Markdown document with M and down-arrow emblem</title>
+  <title>Markdown document with AI sparkles</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
   <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
   <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#748f9d" d="M10 10h9v2h-9z"/>
-  <path fill="#748f9d" d="M10 14h2v2h-2z"/>
-  <path fill="#748f9d" d="M14 14h9v1h-9z"/>
-  <path fill="#748f9d" d="M10 17h2v2h-2z"/>
-  <path fill="#748f9d" d="M14 17h7v1h-7z"/>
-  <path fill="#334e72" d="M5 18h2v1h-2z M12 18h2v1h-2z M4 19h4v1h-4z M11 19h4v1h-4z M4 20h5v1h-5z M10 20h5v1h-5z M4 21h11v1h-11z M4 22h11v1h-11z M4 23h11v1h-11z M4 24h4v1h-4z M9 24h1v1h-1z M11 24h4v1h-4z M4 25h4v1h-4z M11 25h4v1h-4z M4 26h4v1h-4z M11 26h4v1h-4z M4 27h4v1h-4z M11 27h4v1h-4z M5 28h2v1h-2z M12 28h2v1h-2z"/>
-  <path fill="#5479a5" d="M5 19h2v1h-2z M12 19h2v1h-2z M5 20h3v1h-3z M11 20h3v1h-3z M5 21h4v1h-4z M10 21h4v1h-4z M5 22h2v1h-2z M8 22h3v1h-3z M12 22h2v1h-2z M5 23h2v1h-2z M9 23h1v1h-1z M12 23h2v1h-2z M5 24h2v1h-2z M12 24h2v1h-2z M5 25h2v1h-2z M12 25h2v1h-2z M5 26h2v1h-2z M12 26h2v1h-2z M5 27h2v1h-2z M12 27h2v1h-2z"/>
-  <path fill="#334e72" d="M22 17h3v1h-3z M21 18h5v1h-5z M21 19h5v1h-5z M21 20h5v1h-5z M20 21h7v1h-7z M19 22h9v1h-9z M20 23h7v1h-7z M21 24h5v1h-5z M22 25h3v1h-3z M23 26h1v1h-1z"/>
-  <path fill="#5479a5" d="M22 18h3v1h-3z M22 19h3v1h-3z M22 20h3v1h-3z M22 21h3v1h-3z M20 22h7v1h-7z M21 23h5v1h-5z M22 24h3v1h-3z M23 25h1v1h-1z"/>
+  <path fill="#6389a1" d="M10 10h8v2h-8z M10 15h2v2h-2z M14 15h8v1h-8z M10 19h2v2h-2z M14 19h6v1h-6z"/>
+  <path fill="#51446e" d="M10 14h3v4h2v2h3v3h-3v2h-2v4h-3v-4H8v-2H4v-3h4v-2h2z"/>
+  <path fill="#9a70cf" d="M11 16h1v3h2v2h2v1h-2v2h-2v3h-1v-3H9v-2H6v-1h3v-2h2z"/>
+  <path fill="#d2b9ed" d="M11 19h1v2h2v1h-2v2h-1v-2H9v-1h2z"/>
+  <path fill="#aa7b2c" d="M23 12h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/>
+  <path fill="#eac562" d="M23 14h2v2h-2z"/>
 </svg>
