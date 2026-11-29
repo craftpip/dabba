@@ -1,7 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>Text file</title>
+  <title>Text document with editor pencil</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#577d9e" d="M10 10h8v1h-8z M10 13h12v1H10z M10 16h10v1H10z M10 19h12v1H10z M10 22h9v1h-9z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#718b9c" d="M10 10h8v1h-8z"/>
+  <path fill="#718b9c" d="M10 13h12v1h-12z"/>
+  <path fill="#718b9c" d="M10 16h10v1h-10z"/>
+  <path fill="#718b9c" d="M10 20h11v1h-11z"/>
+  <path fill="#8d6832" d="M7 22h5v4h-5z"/>
+  <path fill="#8d6832" d="M9 20h5v4h-5z"/>
+  <path fill="#8d6832" d="M11 18h5v4h-5z"/>
+  <path fill="#8d6832" d="M13 16h5v4h-5z"/>
+  <path fill="#8d6832" d="M15 14h5v4h-5z"/>
+  <path fill="#8d6832" d="M17 12h5v4h-5z"/>
+  <path fill="#8d6832" d="M19 10h5v4h-5z"/>
+  <path fill="#dda939" d="M8 23h3v3h-3z"/>
+  <path fill="#dda939" d="M10 21h3v3h-3z"/>
+  <path fill="#dda939" d="M12 19h3v3h-3z"/>
+  <path fill="#dda939" d="M14 17h3v3h-3z"/>
+  <path fill="#dda939" d="M16 15h3v3h-3z"/>
+  <path fill="#dda939" d="M18 13h3v3h-3z"/>
+  <path fill="#dda939" d="M20 11h3v3h-3z"/>
+  <path fill="#b9655b" d="M19 10h4v3h-4z"/>
+  <path fill="#b9c0bc" d="M18 13h3v2h-3z"/>
+  <path fill="#d7bf82" d="M6 24h4v2H8v2H5v-2h1z"/>
+  <path fill="#434e59" d="M4 27h3v2H4z"/>
 </svg>

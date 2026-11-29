@@ -12,6 +12,16 @@ import json
 ROOT = Path(__file__).resolve().parents[1]
 THEME = ROOT / 'Pixel2000'
 REFERENCES = {'text-x-generic', 'application-pdf', 'image-png', 'application-zip'}
+# The owner is reviewing this small set. Do not overwrite it or propagate its
+# new direction to other icons before explicit approval.
+PILOT_REFERENCES = REFERENCES | {
+    'text-x-markdown', 'application-msword', 'application-vnd.ms-word',
+    'application-vnd.ms-word.document.macroEnabled.12',
+    'application-vnd.openxmlformats-officedocument.wordprocessingml.document',
+    'application-msword-template', 'application-vnd.ms-word.template.macroEnabled.12',
+    'application-vnd.openxmlformats-officedocument.wordprocessingml.template',
+    'application-rtf', 'text-rtf',
+}
 INK = '#61666b'
 PAPER = '#dadcd9'
 BLUE = '#577d9e'
@@ -490,15 +500,18 @@ def main():
         size=32 if path.parts[-3]=='scalable' else int(path.parts[-3].split('x')[0])
         kind=classify(path.stem)
         plan.append((path,kind,size))
-        if not (size==32 and path.stem in REFERENCES):
+        if not (size==32 and path.stem in PILOT_REFERENCES):
             svg(path.stem,kind,size)  # Validate every layout before touching any drawing.
     report=[]
     for path,kind,size in plan:
-        keep=size==32 and path.stem in REFERENCES
+        keep=size==32 and path.stem in PILOT_REFERENCES
         if not keep:path.write_text(svg(path.stem,kind,size))
-        report.append({'file':str(path.relative_to(ROOT)),'symbol':kind,'grid':size,'approved_reference':keep})
+        report.append({'file':str(path.relative_to(ROOT)),'symbol':kind,'grid':size,
+                       'protected_reference':keep, 'pilot_under_review':keep,
+                       'approved_reference':False})
     (ROOT/'_preview/approved-file-type-redo-symbols.json').write_text(json.dumps(report,indent=2)+'\n')
-    print(f'{len(plan)} drawings: four approved references retained; {len(plan)-4} redrawn.')
+    protected=sum(size==32 and path.stem in PILOT_REFERENCES for path,kind,size in plan)
+    print(f'{len(plan)} drawings: {protected} pilot references protected; {len(plan)-protected} redrawn.')
 
 
 if __name__=='__main__':main()

@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>Image file</title>
+  <title>Image document with overlapping landscape print</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#d8dcd8" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#78a9c6" d="M10 12h13v12H10z"/>
-  <path fill="#e1b74e" d="M12 14h3v3h-3z"/>
-  <path fill="#4f8960" d="M10 21h2v-2h2v-2h2v2h2v2h2v-2h2v2h1v3H10z"/>
+  <path fill="#dedfd7" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#4b6672" d="M4 14h23v15h-23z"/>
+  <path fill="#e0e5df" d="M5 15h21v13h-21z"/>
+  <path fill="#69b2d5" d="M6 16h19v10h-19z"/>
+  <path fill="#edbc49" d="M8 17h4v4h-4z"/>
+  <path fill="#639c57" d="M6 23h2v-2h2v-2h3v2h2v2h2v-2h2v-2h2v2h2v2h2v3H6z"/>
+  <path fill="#34765c" d="M6 25h5v-2h3v1h3v-2h3v2h5v2H6z"/>
 </svg>

@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>application-rtf</title>
+  <title>Word document with application mark</title>
   <path fill="#61666b" d="M7 4h13v1h1v1h1v1h1v1h1v1h1v1h1v18H7z"/>
-  <path fill="#dadcd9" d="M8 5h12v6h5v16H8z"/>
-  <path fill="#aeb1b0" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
-  <path fill="#326fb5" d="M10 10h8v2h-8z"/>
-  <path fill="#326fb5" d="M10 14h12v1h-12z"/>
-  <path fill="#326fb5" d="M10 17h10v1h-10z"/>
-  <path fill="#326fb5" d="M10 20h12v1h-12z"/>
-  <path fill="#326fb5" d="M10 23h9v1h-9z"/>
+  <path fill="#dce2e2" d="M8 5h12v6h5v16H8z"/>
+  <path fill="#b3b9b7" d="M20 5h1v1h1v1h1v1h1v1h1v1h-5z"/>
+  <path fill="#7da3bf" d="M11 11h8v1h-8z"/>
+  <path fill="#7da3bf" d="M11 14h12v1h-12z"/>
+  <path fill="#7da3bf" d="M16 18h7v1h-7z"/>
+  <path fill="#7da3bf" d="M17 22h6v1h-6z"/>
+  <path fill="#25507d" d="M5 17h3v1h-3z M15 17h3v1h-3z M4 18h5v1h-5z M14 18h5v1h-5z M4 19h5v1h-5z M11 19h1v1h-1z M14 19h5v1h-5z M4 20h5v1h-5z M10 20h3v1h-3z M14 20h5v1h-5z M4 21h15v1h-15z M4 22h15v1h-15z M4 23h15v1h-15z M4 24h15v1h-15z M5 25h13v1h-13z M5 26h6v1h-6z M12 26h6v1h-6z M6 27h5v1h-5z M12 27h5v1h-5z M7 28h3v1h-3z M13 28h3v1h-3z"/>
+  <path fill="#3b82c7" d="M5 18h3v1h-3z M15 18h3v1h-3z M5 19h3v1h-3z M15 19h3v1h-3z M5 20h3v1h-3z M11 20h1v1h-1z M15 20h3v1h-3z M5 21h3v1h-3z M10 21h3v1h-3z M15 21h3v1h-3z M5 22h3v1h-3z M10 22h3v1h-3z M15 22h3v1h-3z M5 23h3v1h-3z M9 23h5v1h-5z M15 23h3v1h-3z M5 24h3v1h-3z M9 24h2v1h-2z M12 24h2v1h-2z M15 24h3v1h-3z M6 25h5v1h-5z M12 25h5v1h-5z M6 26h4v1h-4z M13 26h4v1h-4z M7 27h3v1h-3z M13 27h3v1h-3z"/>
 </svg>

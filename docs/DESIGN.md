@@ -10,7 +10,31 @@ The desktop should look like a coherent set of old-school icons, with bold silho
 
 **Folders share one identity.** The plain folder uses the pale-yellow palette and stepped tab. Documents, Downloads, Music, Videos, Pictures, Templates, Public, Home, Desktop and the Dolphin Places use the same open stepped folder with a distinct motif for each destination.
 
-## File-type review: keep the style, reduce the decoration
+## Current file-type pilot: review before any wider rollout
+
+The latest owner request limits changes to Markdown, TXT, PDF, PNG, ZIP and
+Microsoft Word document/template variants, including the RTF companion keys.
+The exact 14-drawing scope is recorded in `_preview/expressive-file-pilot-scope.json`.
+Iterate on that set in the existing explorer until the owner explicitly likes
+it; apply the agreed direction to other files only after explicit approval.
+Do not reinstall a trial or create a separate preview page or shortcut.
+
+Keep the recognizable file silhouette, but give the image enough prominence
+to explain its purpose immediately. A meaningful symbol can overlap the paper
+or extend beyond it; it does not need to fit inside the paper rectangle. Keep
+the overall pixel canvas crisp and reasonably compact, without heavy frames,
+embossing or blur. Familiarity and expressive, purposeful detail come first.
+PDF must retain the familiar red PDF/Acrobat ribbon. Do not write extension
+labels such as DOCX or TXT on the drawing. Familiar identifying marks (Word's
+W and Markdown's M/down-arrow) are provisional symbols in this first pass,
+subject to the owner's review of letterforms.
+
+The earlier approved four were a starting point, not permanent approval of
+every later iteration. All earlier constraints still apply where compatible
+with this latest pilot request. `tools/redraw-file-types.py` protects these
+scalable trial drawings from being overwritten by its wider generator.
+
+## Earlier file-type review: keep the style, reduce the decoration
 
 The owner's latest review refines the existing Pixel2000 philosophy; it does
 not replace it. Keep the Windows 2000 familiarity, original pixel drawings,
