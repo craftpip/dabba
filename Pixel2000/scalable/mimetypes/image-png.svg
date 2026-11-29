@@ -1,13 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>image-png</title>
-  <path fill="#3a2452" d="M4 4h24v1h2v2h1v22h-1v2H2v-2H1V7h1V5h2z"/>
-  <path fill="#784d9b" d="M4 5h24v1h1v2h1v20h-1v2H3v-2H2V8h1V6h1z"/>
-  <path fill="#aa77cb" d="M4 5h24v2H4z M2 8h2v20H2z"/>
-  <path fill="#deb8ef" d="M24 5h3v2h-3z"/>
-  <path fill="#3a2452" d="M4 7h24v18h-24z"/>
-  <path fill="#f9efff" d="M5 8h22v16h-22z"/>
-  <path fill="#3a2452" d="M7 9h6v2h-6z M19 9h6v2h-6z M7 11h6v2h-6z M19 11h6v2h-6z M13 13h6v2h-6z M13 15h6v2h-6z M7 17h4v2h-4z M21 17h4v2h-4z M7 19h4v2h-4z M21 19h4v2h-4z M13 21h6v2h-6z"/>
-  <path fill="#784d9b" d="M11 13h2v2h-2z M11 15h2v2h-2z M11 17h10v2h-10z M11 19h10v2h-10z M11 21h2v2h-2z"/>
-  <path fill="#deb8ef" d="M13 9h6v2h-6z M13 11h6v2h-6z M7 13h4v2h-4z M19 13h6v2h-6z M7 15h4v2h-4z M19 15h6v2h-6z M7 21h4v2h-4z M19 21h6v2h-6z"/>
-  <path fill="#deb8ef" d="M9 25h3v1h-3z M9 26h1v1h-1z M12 26h1v1h-1z M9 27h3v1h-3z M9 28h1v1h-1z M9 29h1v1h-1z M14 25h1v1h-1z M17 25h1v1h-1z M14 26h2v1h-2z M17 26h1v1h-1z M14 27h1v1h-1z M16 27h2v1h-2z M14 28h1v1h-1z M17 28h1v1h-1z M14 29h1v1h-1z M17 29h1v1h-1z M20 25h3v1h-3z M19 26h1v1h-1z M19 27h1v1h-1z M21 27h2v1h-2z M19 28h1v1h-1z M22 28h1v1h-1z M20 29h3v1h-3z"/>
+  <title>PNG flat file-type sample</title>
+  <path fill="#756585" d="M7 7h6v2h-6z M19 7h6v2h-6z M7 9h6v2h-6z M19 9h6v2h-6z M13 11h6v2h-6z M13 13h6v2h-6z M7 15h4v2h-4z M21 15h4v2h-4z M7 17h4v2h-4z M21 17h4v2h-4z M13 19h6v2h-6z"/>
+  <path fill="#988ba7" d="M11 11h2v2h-2z M11 13h2v2h-2z M11 15h10v2h-10z M11 17h10v2h-10z M11 19h2v2h-2z"/>
+  <path fill="#ada2b9" d="M13 7h6v2h-6z M13 9h6v2h-6z M7 11h4v2h-4z M19 11h6v2h-6z M7 13h4v2h-4z M19 13h6v2h-6z M7 19h4v2h-4z M19 19h6v2h-6z"/>
+  <path fill="#95879f" d="M7 22h1v1h-1z M8 22h1v1h-1z M9 22h1v1h-1z M10 22h1v1h-1z M11 22h1v1h-1z M7 23h1v1h-1z M8 23h1v1h-1z M9 23h1v1h-1z M10 23h1v1h-1z M11 23h1v1h-1z M7 24h1v1h-1z M8 24h1v1h-1z M10 24h1v1h-1z M11 24h1v1h-1z M7 25h1v1h-1z M8 25h1v1h-1z M9 25h1v1h-1z M10 25h1v1h-1z M11 25h1v1h-1z M7 26h1v1h-1z M8 26h1v1h-1z M9 26h1v1h-1z M10 26h1v1h-1z M11 26h1v1h-1z M7 27h1v1h-1z M8 27h1v1h-1z M7 28h1v1h-1z M8 28h1v1h-1z M13 22h1v1h-1z M14 22h1v1h-1z M16 22h1v1h-1z M17 22h1v1h-1z M13 23h1v1h-1z M14 23h1v1h-1z M16 23h1v1h-1z M17 23h1v1h-1z M13 24h1v1h-1z M14 24h1v1h-1z M15 24h1v1h-1z M16 24h1v1h-1z M17 24h1v1h-1z M13 25h1v1h-1z M14 25h1v1h-1z M15 25h1v1h-1z M16 25h1v1h-1z M17 25h1v1h-1z M13 26h1v1h-1z M14 26h1v1h-1z M15 26h1v1h-1z M16 26h1v1h-1z M17 26h1v1h-1z M13 27h1v1h-1z M14 27h1v1h-1z M16 27h1v1h-1z M17 27h1v1h-1z M13 28h1v1h-1z M14 28h1v1h-1z M16 28h1v1h-1z M17 28h1v1h-1z M19 22h1v1h-1z M20 22h1v1h-1z M21 22h1v1h-1z M22 22h1v1h-1z M23 22h1v1h-1z M19 23h1v1h-1z M20 23h1v1h-1z M21 23h1v1h-1z M22 23h1v1h-1z M23 23h1v1h-1z M19 24h1v1h-1z M20 24h1v1h-1z M19 25h1v1h-1z M20 25h1v1h-1z M22 25h1v1h-1z M23 25h1v1h-1z M19 26h1v1h-1z M20 26h1v1h-1z M22 26h1v1h-1z M23 26h1v1h-1z M19 27h1v1h-1z M20 27h1v1h-1z M21 27h1v1h-1z M22 27h1v1h-1z M23 27h1v1h-1z M19 28h1v1h-1z M20 28h1v1h-1z M21 28h1v1h-1z M22 28h1v1h-1z M23 28h1v1h-1z"/>
 </svg>

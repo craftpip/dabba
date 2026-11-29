@@ -12,6 +12,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 adaptive_mono = __import__("adaptive-mono")
 APPS = THEME / "scalable/apps"
 ICON_SUFFIXES = {".svg", ".svgz", ".png", ".xpm"}
+# Four owner-requested File Types samples: keep the removed oversized shells out.
+COMPACT_MIME_SAMPLES = {
+    "text-x-generic.svg", "application-pdf.svg", "image-png.svg", "application-zip.svg",
+}
 CROSS_CONTEXT_ALIASES = {
     # Directory MIME keys share the Places folder artwork, including the existing symbolic alias.
     "scalable/mimetypes/inode-directory.svg": "scalable/places/folder.svg",
@@ -368,6 +372,12 @@ def main():
         if path.suffix in ICON_SUFFIXES and (path.is_symlink() or path.is_file()):
             icon_folders[path.stem].add(path.parent)
     failures = 0
+    for name in sorted(COMPACT_MIME_SAMPLES):
+        path = THEME / "scalable/mimetypes" / name
+        cells = covered_cells(path.read_text())
+        if not cells or any(x < 4 or x >= 28 or y < 4 or y >= 30 for x, y in cells):
+            print(f"mimetypes/{name}: compact artwork must leave transparent margins; no oversized shell", file=sys.stderr)
+            failures += 1
     # A directory is a folder, not a file format with its own MIME drawing.
     directory = THEME / "scalable/mimetypes/inode-directory.svg"
     folder = THEME / "scalable/places/folder.svg"

@@ -1,13 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>text-x-generic</title>
-  <path fill="#172e52" d="M4 1h17v1h2v2h2v2h2v2h2v2h1v20h-1v1H3v-1H2V3h2z"/>
-  <path fill="#315eae" d="M4 2h17v8h8v20H3V4h1z"/>
-  <path fill="#76a0f2" d="M4 2h17v1H5v26H3V4h1z"/>
-  <path fill="#adccff" d="M22 3h1v2h2v2h2v2h2v1h-7z"/>
-  <path fill="#172e52" d="M4 8h24v16h-24z"/>
-  <path fill="#f4f8ff" d="M5 9h22v14h-22z"/>
-  <path fill="#315eae" d="M8 11h4v4h-4z M8 18h4v4h-4z"/>
-  <path fill="#172e52" d="M15 11h9v2h-9z M15 14h7v2h-7z M15 18h9v2h-9z M15 21h6v1h-6z"/>
-  <path fill="#ffd37d" d="M9 12h2v2h-2z M9 19h2v2h-2z"/>
-  <path fill="#adccff" d="M7 25h5v1h-5z M9 26h1v1h-1z M9 27h1v1h-1z M9 28h1v1h-1z M9 29h1v1h-1z M13 25h1v1h-1z M17 25h1v1h-1z M14 26h1v1h-1z M16 26h1v1h-1z M15 27h1v1h-1z M14 28h1v1h-1z M16 28h1v1h-1z M13 29h1v1h-1z M17 29h1v1h-1z M19 25h5v1h-5z M21 26h1v1h-1z M21 27h1v1h-1z M21 28h1v1h-1z M21 29h1v1h-1z"/>
+  <title>TXT flat file-type sample</title>
+  <path fill="#8595ad" d="M8 9h4v4h-4z M8 16h4v4h-4z"/>
+  <path fill="#5e708c" d="M15 9h9v2h-9z M15 12h7v2h-7z M15 16h9v2h-9z M15 19h6v1h-6z"/>
+  <path fill="#9daabd" d="M9 10h2v2h-2z M9 17h2v2h-2z"/>
+  <path fill="#858b92" d="M7 22h1v1h-1z M8 22h1v1h-1z M9 22h1v1h-1z M10 22h1v1h-1z M11 22h1v1h-1z M7 23h1v1h-1z M8 23h1v1h-1z M9 23h1v1h-1z M10 23h1v1h-1z M11 23h1v1h-1z M8 24h1v1h-1z M9 24h1v1h-1z M8 25h1v1h-1z M9 25h1v1h-1z M8 26h1v1h-1z M9 26h1v1h-1z M8 27h1v1h-1z M9 27h1v1h-1z M8 28h1v1h-1z M9 28h1v1h-1z M13 22h1v1h-1z M14 22h1v1h-1z M16 22h1v1h-1z M17 22h1v1h-1z M13 23h1v1h-1z M14 23h1v1h-1z M16 23h1v1h-1z M17 23h1v1h-1z M14 24h1v1h-1z M15 24h1v1h-1z M16 24h1v1h-1z M14 25h1v1h-1z M15 25h1v1h-1z M16 25h1v1h-1z M14 26h1v1h-1z M15 26h1v1h-1z M16 26h1v1h-1z M13 27h1v1h-1z M14 27h1v1h-1z M16 27h1v1h-1z M17 27h1v1h-1z M13 28h1v1h-1z M14 28h1v1h-1z M16 28h1v1h-1z M17 28h1v1h-1z M19 22h1v1h-1z M20 22h1v1h-1z M21 22h1v1h-1z M22 22h1v1h-1z M23 22h1v1h-1z M19 23h1v1h-1z M20 23h1v1h-1z M21 23h1v1h-1z M22 23h1v1h-1z M23 23h1v1h-1z M20 24h1v1h-1z M21 24h1v1h-1z M20 25h1v1h-1z M21 25h1v1h-1z M20 26h1v1h-1z M21 26h1v1h-1z M20 27h1v1h-1z M21 27h1v1h-1z M20 28h1v1h-1z M21 28h1v1h-1z"/>
 </svg>
