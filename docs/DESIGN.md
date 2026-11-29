@@ -94,6 +94,24 @@ This review supersedes older instructions to put every format inside a
 coloured page or label band. Older session plans are historical; they must
 not reintroduce those decorations or override this refinement.
 
+## Toolbar redo: review a small set first
+
+The owner requested a toolbar redo after saving the existing project changes.
+Following the earlier request to approve a small set before broader drawing,
+review Back, Forward, Up, Refresh, Copy, Cut, Paste and Save first. The entire
+Toolbar tab has 1,396 drawings; the first review changes only these eight
+`actions/` keys and their existing 16/22 px versions. Keep all other icons
+unchanged until the direction is approved. Record the complete tab scope in
+`_preview/toolbar-redo-scope.txt` and the pilot in
+`_preview/toolbar-pilot-scope.json`.
+
+Keep the established Windows-style familiarity: compact blue navigation
+arrows, a clear green refresh arrow, overlapping paper for Copy, scissors for
+Cut, a warm clipboard for Paste and a blue floppy disk for Save. Use flat
+colours, quiet one-cell outlines and generous transparent margins. Draw each
+small grid separately. Review in the existing Toolbar explorer at
+http://127.0.0.1:8765/; do not add a sample page or shortcut, or install a trial.
+
 ## Theme-aware exception: right-side system icons only
 
 - The black right side of the Plasma taskbar uses **pure white (`#ffffff`) system glyphs on transparent backgrounds**. This includes volume, network, Bluetooth, battery, notifications, microphone, brightness, device indicators, and both states of the Status and Notifications chevron.

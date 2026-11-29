@@ -426,6 +426,45 @@ def check_file_types():
     return errors
 
 
+TOOLBAR_REVIEW_NAMES = (
+    "go-previous", "go-next", "go-up", "view-refresh",
+    "edit-copy", "edit-cut", "edit-paste", "document-save",
+)
+
+
+def check_toolbar_review():
+    """Catch clipped native drawings and mismatched navigation directions."""
+    errors = []
+    for folder, size in (("scalable", 32), ("16x16", 16), ("22x22", 22)):
+        drawings = {}
+        for name in TOOLBAR_REVIEW_NAMES:
+            path = THEME / folder / "actions" / f"{name}.svg"
+            try:
+                root = ET.parse(path).getroot()
+                if root.get("viewBox") != f"0 0 {size} {size}" or root.get("shape-rendering") != "crispEdges":
+                    raise ValueError(f"requires a crisp native {size}-cell grid")
+                for element in root:
+                    if element.tag == SVG + "title":
+                        continue
+                    if (element.tag != SVG + "path" or set(element.attrib) != {"fill", "d"}
+                            or not FILL.fullmatch(element.get("fill", ""))
+                            or not PATH_DATA.fullmatch(element.get("d", ""))):
+                        raise ValueError("toolbar artwork requires solid integer filled paths")
+                pixels = colour_cells(path.read_text())
+                if not pixels or any(x < 1 or y < 1 or x >= size-1 or y >= size-1 for x, y in pixels):
+                    raise ValueError("toolbar drawing is clipped or lacks a transparent edge")
+                drawings[name] = pixels
+            except (OSError, ET.ParseError, ValueError) as error:
+                errors.append(f"{path.relative_to(THEME)}: {error}")
+        if all(n in drawings for n in ("go-previous", "go-next", "go-up")):
+            left = drawings["go-previous"]
+            right = {(size-1-x, y): colour for (x, y), colour in left.items()}
+            up = {(size-1-y, x): colour for (x, y), colour in left.items()}
+            if drawings["go-next"] != right or drawings["go-up"] != up:
+                errors.append(f"{folder}/actions: Back, Forward and Up must have matching weights and directions")
+    return errors
+
+
 def main():
     paths = sorted(path for path in APPS.glob("*.svg") if path.name not in TRAY_EXCEPTIONS)
     links = []
@@ -458,6 +497,9 @@ def main():
         print(error, file=sys.stderr)
         failures += 1
     for error in check_file_types():
+        print(error, file=sys.stderr)
+        failures += 1
+    for error in check_toolbar_review():
         print(error, file=sys.stderr)
         failures += 1
     for path in sorted(links):
