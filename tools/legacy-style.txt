@@ -369,7 +369,6 @@ software-updater
 spectacle
 spotify-client
 starred
-start-here-kde
 state-download
 state-error
 state-information

@@ -1,6 +1,6 @@
 # Pixel2000 design decisions
 
-These rules apply to all artwork in `Pixel2000/`. The reference look is the chunky retro pass: the MP3 player, the white tulip launcher, and the simplified pink Handy icon. Use Windows 2000–style silhouettes, hard edges, and a little stepped shading. Keep each app recognizable through its original subject, silhouette, and signature colors. Simplify small details freely; for example, Handy is a white hand on a pink tile, with the eyes and mouth removed.
+These rules apply to all artwork in `Pixel2000/`. The reference look is the chunky retro pass: the MP3 player, the Linux Tux launcher, and the simplified pink Handy icon. Use Windows 2000–style silhouettes, hard edges, and a little stepped shading. Keep each app recognizable through its original subject, silhouette, and signature colors. Simplify small details freely; for example, Handy is a white hand on a pink tile, with the eyes and mouth removed.
 
 ## Design intent
 
@@ -9,6 +9,16 @@ The desktop should look like a coherent set of old-school icons, with bold silho
 **Recognition comes first.** For a classic Windows icon, preserve the visual cues someone would remember before reading its name: manila color and stepped tab for folders, silver casing and a small lamp for a drive, and a ribbed bin with distinct empty and full states for Trash. Decorative detail can change. Do not replace a familiar metaphor with a generic badge just to make icons look more alike.
 
 **Folders share one identity.** The plain folder uses the pale-yellow palette and stepped tab. Documents, Downloads, Music, Videos, Pictures, Templates, Public, Home, Desktop and the Dolphin Places use the same open stepped folder with a distinct motif for each destination.
+
+## Application launcher: Linux Tux
+
+The owner replaced the white tulip launcher with the Linux Tux penguin.
+Use an original seated pixel penguin with a dark body, white eyes and belly,
+and gold beak and feet. Keep it readable at 24 and 32 px, without a tile,
+lettering or a glow. This is coloured launcher artwork, not a tray indicator.
+`apps/start-here-kde.svg` is the drawing; `start-here` and
+`start-here-kde-plasma` continue to alias it. Do not restore the tulip or
+substitute the Plasma logo without a new request.
 
 ## Approved expressive file-type style: apply across file types
 
@@ -132,7 +142,7 @@ Do not add separate sample pages or shortcuts. Install only when requested.
 
 - The black right side of the Plasma taskbar uses **pure white (`#ffffff`) system glyphs on transparent backgrounds**. This includes volume, network, Bluetooth, battery, notifications, microphone, brightness, device indicators, and both states of the Status and Notifications chevron.
 - These glyphs are flat: **no backshadow or drop shadow, no glow, no outline halo, no gradient, and no drawn background tile**. The black comes from the panel. Show muted, disconnected, charging, and similar states with a slash, fill level, gaps, or a change in glyph shape; use opacity only when needed for a disabled state.
-- Treat white as a role, not a position rule by itself. A third-party app logo stays in its original palette even when shown near the right edge. App launchers, running-app icons, and file-type icons use their own fixed palettes and do not follow the panel's color scheme. The white petal in the tulip and the white hand in Handy are parts of those original designs, not monochrome theme variants.
+- Treat white as a role, not a position rule by itself. A third-party app logo stays in its original palette even when shown near the right edge. App launchers, running-app icons, and file-type icons use their own fixed palettes and do not follow the panel's color scheme. The white belly of Tux and the white hand in Handy are parts of those original designs, not monochrome theme variants.
 - Scope the white treatment to Plasma's right-side system indicators. When a glyph name is shared with another desktop surface, prefer a panel-specific asset or override and verify the shared icon doesn't unintentionally turn white elsewhere.
 
 ## Size and pixel grid
