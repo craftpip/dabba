@@ -1,6 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>klines</title>
-  <path fill="#252633" d="M9 3h14v3h4v4h3v7h-3v4h-4v4h-4v5h-6v-5H9v-4H5v-4H2v-7h3V6h4z"/>
-  <path fill="#c6798c" d="M10 4h12v3h4v4h3v5h-3v4h-4v4h-4v5h-4v-5h-4v-4H6v-4H3v-5h3V7h4z"/>
-  <path fill="#dce3d5" d="M10 6h9v3h-7v5H7v-4h3z"/>
+  <path fill="#252633" d="M3 3h26v26H3z"/>
+  <path fill="#d4d9ce" d="M4 4h24v24H4z"/>
+  <path fill="#bf6f6c" d="M6 6h6v6H6z"/>
+  <path fill="#bf6f6c" d="M14 14h6v6H14z"/>
+  <path fill="#bf6f6c" d="M22 22h5v5H22z"/>
+  <path fill="#6c9daf" d="M22 6h5v6H22z"/>
+  <path fill="#7b9f70" d="M6 22h6v5H6z"/>
 </svg>

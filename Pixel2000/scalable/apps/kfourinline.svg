@@ -1,15 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kfourinline</title>
   <path fill="#252633" d="M3 3h26v26H3z"/>
-  <path fill="#e4d9bc" d="M4 4h24v24H4z"/>
-  <path fill="#b69c70" d="M4 4h6v6H4z"/>
-  <path fill="#b69c70" d="M16 4h6v6H16z"/>
-  <path fill="#b69c70" d="M10 10h6v6H10z"/>
-  <path fill="#b69c70" d="M22 10h6v6H22z"/>
-  <path fill="#b69c70" d="M4 16h6v6H4z"/>
-  <path fill="#b69c70" d="M16 16h6v6H16z"/>
-  <path fill="#b69c70" d="M10 22h6v6H10z"/>
-  <path fill="#b69c70" d="M22 22h6v6H22z"/>
-  <path fill="#c66b61" d="M11 11h4v4H11z"/>
-  <path fill="#c66b61" d="M23 23h4v4H23z"/>
+  <path fill="#5a97b9" d="M4 4h24v24H4z"/>
+  <path fill="#e8ce86" d="M7 7h5v5H7z"/>
+  <path fill="#d16b60" d="M20 7h5v5H20z"/>
+  <path fill="#d16b60" d="M7 15h5v5H7z"/>
+  <path fill="#e8ce86" d="M20 15h5v5H20z"/>
+  <path fill="#e8ce86" d="M7 23h5v4H7z"/>
+  <path fill="#d16b60" d="M20 23h5v4H20z"/>
+  <path fill="#e8ce86" d="M14 7h4v5H14z"/>
+  <path fill="#d16b60" d="M14 15h4v5H14z"/>
 </svg>

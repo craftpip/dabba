@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kalgebra</title>
-  <path fill="#252633" d="M3 3h26v26H3z"/>
-  <path fill="#e7e7de" d="M4 4h24v24H4z"/>
-  <path fill="#a4b3bb" d="M5 21h22v1H5z"/>
-  <path fill="#a4b3bb" d="M10 5h1v22H10z"/>
-  <path fill="#a38e6d" d="M5 20h4v-4h4v-6h4V7h4v6h3v5h3v3h-5v-5h-3v-5h-2v3h-3v5h-4v4H5z"/>
+  <path fill="#252633" d="M6 3h21v4H10v18h17v4H6z"/>
+  <path fill="#bba477" d="M7 4h19v2H9v20h17v2H7z"/>
+  <path fill="#526b7b" d="M12 8h13v3h-8v3h3v3h-3v4h8v3H12v-4h3v-4h-3v-3h3v-2h-3z"/>
 </svg>

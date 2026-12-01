@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>org.kde.kontrast</title>
-  <path fill="#252633" d="M23 4h4v4h-2v3h-3v3h-3v3h-3v3h-3v3h-3v3H5v-5h3v-3h3v-3h3v-3h3V9h3V6h3z"/>
-  <path fill="#e6bd54" d="M22 6h3v2h-3v3h-3v3h-3v3h-3v3h-3v3H7v-2h3v-3h3v-3h3v-3h3V9h3z"/>
-  <path fill="#d98f86" d="M23 5h3v3H23z"/>
+  <path fill="#252633" d="M10 2h12v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H10v-2H6v-2H4v-4H2V10h2V6h2V4h4z"/>
+  <path fill="#73af99" d="M11 3h10v1H11zM10 4h12v1H10zM7 5h18v1H7zM6 6h20v1H6zM5 7h22v3H5zM4 10h24v1H4zM3 11h26v10H3zM4 21h24v1H4zM5 22h22v3H5zM6 25h20v1H6zM7 26h18v1H7zM10 27h12v1H10zM11 28h10v1H11z"/>
+  <path fill="#4c826f" d="M27 18h2v3h-1v1h-1v3h-1v1h-1v1h-3v1h-1v1H11v-1h-1v-1h11v-2h3v-3h3z"/>
+  <path fill="#f2f1e8" d="M13 6h6v3h3v5h3v12h-4v-6H11v6H7V14h3V9h3zM14 12v4h4v-4z"/>
+  <path fill="#252633" d="M16 6h3v3h3v5h3v12h-4v-6h-5v-4h2v-4h-2z"/>
 </svg>

@@ -1,15 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>KSudoku</title>
   <path fill="#252633" d="M3 3h26v26H3z"/>
-  <path fill="#e4d9bc" d="M4 4h24v24H4z"/>
-  <path fill="#b69c70" d="M4 4h6v6H4z"/>
-  <path fill="#b69c70" d="M16 4h6v6H16z"/>
-  <path fill="#b69c70" d="M10 10h6v6H10z"/>
-  <path fill="#b69c70" d="M22 10h6v6H22z"/>
-  <path fill="#b69c70" d="M4 16h6v6H4z"/>
-  <path fill="#b69c70" d="M16 16h6v6H16z"/>
-  <path fill="#b69c70" d="M10 22h6v6H10z"/>
-  <path fill="#b69c70" d="M22 22h6v6H22z"/>
-  <path fill="#74a6ac" d="M11 11h4v4H11z"/>
-  <path fill="#74a6ac" d="M23 23h4v4H23z"/>
+  <path fill="#e7e6da" d="M4 4h24v24H4z"/>
+  <path fill="#7b8a91" d="M11 4h2v24H11z"/>
+  <path fill="#7b8a91" d="M20 4h2v24H20z"/>
+  <path fill="#7b8a91" d="M4 11h24v2H4z"/>
+  <path fill="#7b8a91" d="M4 20h24v2H4z"/>
+  <path fill="#4f7f98" d="M6 6h2v4H6zM15 5h4v2h-2v2h2v2h-4V9h1V7h-1zM23 15h3v2h-1v2h-2zM15 23h4v3h-4z"/>
 </svg>

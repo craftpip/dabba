@@ -1,9 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kapman</title>
-  <path fill="#252633" d="M8 9h16v2h3v4h2v10h-6v-4H9v4H3V15h2v-4h3z"/>
-  <path fill="#b7c0c6" d="M9 10h14v2h3v4h2v8h-4v-4H8v4H4v-8h2v-4h3z"/>
-  <path fill="#252633" d="M8 14h8v2H8z"/>
-  <path fill="#252633" d="M11 11h2v8H11z"/>
-  <path fill="#d0ad59" d="M21 13h3v3H21z"/>
-  <path fill="#d0ad59" d="M18 17h3v3H18z"/>
+  <path fill="#252633" d="M10 3h12v3h5v5h-6v4h-5v3h5v4h6v5h-5v3H10v-3H5v-5H2V11h3V6h5z"/>
+  <path fill="#e5bb56" d="M11 4h10v3h5v3h-6v4h-5v5h5v4h6v3h-5v3H11v-3H6v-5H3V12h3V7h5z"/>
+  <path fill="#252633" d="M15 7h3v3H15z"/>
 </svg>

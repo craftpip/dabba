@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>latte-dock</title>
   <path fill="#252633" d="M10 2h12v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H10v-2H6v-2H4v-4H2V10h2V6h2V4h4z"/>
-  <path fill="#c4a16c" d="M10 3h12v2h4v2h1v3h2v12h-2v3h-1v2h-4v2H10v-2H6v-2H5v-3H3V10h2V7h1V5h4z"/>
-  <path fill="#987b4e" d="M27 18h2v4h-2v3h-1v2h-4v2H10v-2h11v-2h3v-3h3z"/>
+  <path fill="#c4a16c" d="M11 3h10v1H11zM10 4h12v1H10zM7 5h18v1H7zM6 6h20v1H6zM5 7h22v3H5zM4 10h24v1H4zM3 11h26v10H3zM4 21h24v1H4zM5 22h22v3H5zM6 25h20v1H6zM7 26h18v1H7zM10 27h12v1H10zM11 28h10v1H11z"/>
+  <path fill="#987b4e" d="M27 18h2v3h-1v1h-1v3h-1v1h-1v1h-3v1h-1v1H11v-1h-1v-1h11v-2h3v-3h3z"/>
   <path fill="#f2f1e8" d="M8 8h17v11h-4v5H10v-3H7V8h1z"/>
   <path fill="#ac8051" d="M10 10h12v3H10z"/>
   <path fill="#9b774d" d="M11 24h12v2H11z"/>

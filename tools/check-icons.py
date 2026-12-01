@@ -151,6 +151,9 @@ def check(path):
     if not points:
         raise ValueError("icon contains no artwork")
     xs, ys = zip(*points)
+    if path.parent == APPS and any(not (1 <= x <= 31 and 1 <= y <= 31)
+                                   for x, y in points):
+        raise ValueError("app artwork escapes its transparent margin; check absolute lettering coordinates")
     longest = max(max(xs) - min(xs), max(ys) - min(ys))
     if not 20 <= longest <= 30:
         raise ValueError(f"longest side is {longest}px, expected 20–30px")
@@ -229,6 +232,17 @@ def check_markup():
 # App icons whose real logo is itself a square, so a full tile is the logo.
 # Anything else must be drawn as the emblem alone, not on a square backplate.
 TILE_LOGOS = {
+    # JetBrains IDE logos are black square labels over coloured square fields.
+    "jetbrains-aqua", "jetbrains-clion", "jetbrains-datagrip",
+    "jetbrains-dataspell", "jetbrains-fleet", "jetbrains-gateway",
+    "jetbrains-goland", "jetbrains-idea", "jetbrains-mps", "jetbrains-phpstorm",
+    "jetbrains-pycharm", "jetbrains-rider", "jetbrains-rubymine",
+    "jetbrains-rustrover", "jetbrains-webstorm", "jetbrains-writerside",
+    # Shotcut's actual application mark is a square split into blue panels.
+    "org.shotcut.Shotcut",
+    # These rectangles are the functional game board, chalkboard or editor.
+    "bovo", "fifteenpuzzle", "kfourinline", "ksudoku", "klines", "kblocks",
+    "cantor", "kbruch", "kmenuedit",
     # Adobe's app logos are coloured squares with a two-letter mark.
     "AdobeAfterEffect", "AdobeAnimate", "AdobeAudition", "AdobeBridge",
     "AdobeCharacterAnimator", "AdobeDreamweaver", "AdobeFlash", "AdobeIllustrator",
@@ -298,6 +312,25 @@ def colour_cells(text):
 # pixels (a pixel with no same-coloured neighbour reads as noise), and an
 # outline in a dark shade of the icon's own colour.
 MAX_APP_COLOURS = 6
+# Different app purposes must not regress to exactly the same generic drawing.
+DISTINCT_APP_PURPOSES = (
+    ("ktip", "activity-log-manager"),       # tip lightbulb versus history clock
+    ("help-browser", "security-low"),      # lifebuoy versus security shield
+    ("kmouth", "multimedia-volume-control"), # speech tool versus volume control
+    ("plasma-mobile-phone", "internet-telephony"), # phone hardware versus handset
+    ("org.kde.ark", "io.github.peazip.PeaZip"), # zipper archive versus pea archive
+    ("ksirk", "kolf"),                    # cannon versus golf flag
+    ("juk", "k3b"),                       # music library versus disc burner
+)
+
+
+def check_app_purposes():
+    errors = []
+    for left, right in DISTINCT_APP_PURPOSES:
+        if colour_cells((APPS / (left + ".svg")).read_text()) == colour_cells((APPS / (right + ".svg")).read_text()):
+            errors.append(f"apps: distinct purposes share the same drawing: {left}, {right}")
+    return errors
+
 # App icons drawn before that style. Each one is being redrawn; remove its
 # name here when it is. Never add a new icon to this list.
 LEGACY_STYLE = set((Path(__file__).resolve().parent / "legacy-style.txt").read_text().split())
@@ -606,6 +639,9 @@ def main():
         print(error, file=sys.stderr)
         failures += 1
     for error in check_mime_equivalents():
+        print(error, file=sys.stderr)
+        failures += 1
+    for error in check_app_purposes():
         print(error, file=sys.stderr)
         failures += 1
     for error in check_file_types():

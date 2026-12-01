@@ -4,9 +4,9 @@
   <path fill="#c4aa66" d="M7 4h18v2h2v3h2v15h-2v2h-2v2H7v-2H5v-3H3V9h2V6h2z"/>
   <path fill="#947c43" d="M27 18h2v6h-2v2h-2v2H7v-2h17v-2h3z"/>
   <path fill="#252633" d="M10 5h13v3h4v9h-3v10H8v-7H5V10h5z"/>
-  <path fill="#858675" d="M11 6h11v3h4v7H8v-5h3z"/>
+  <path fill="#b4b198" d="M11 6h11v3h4v7H8v-5h3z"/>
   <path fill="#b4b198" d="M10 18h13v8H10z"/>
-  <path fill="#343a36" d="M8 15h18v4H8z"/>
-  <path fill="#444940" d="M16 19h7v7H16z"/>
-  <path fill="#dad1ad" d="M11 20h4v4H11z"/>
+  <path fill="#252633" d="M8 15h18v4H8z"/>
+  <path fill="#252633" d="M16 19h7v7H16z"/>
+  <path fill="#f2f1e8" d="M11 20h4v4H11z"/>
 </svg>

@@ -10,7 +10,7 @@ INK='#252633'; PAPER='#f2f1e8'; BLUE='#378fd0'; GREEN='#54a366'; GOLD='#e8b44d';
 def p(color,d): return f'<path fill="{color}" d="{d}"/>'
 def r(color,x,y,w,h): return p(color,f'M{x} {y}h{w}v{h}H{x}z')
 def disc(body=BLUE,shade='#23618d',edge=INK):
- return [p(edge,'M10 2h12v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H10v-2H6v-2H4v-4H2V10h2V6h2V4h4z'),p(body,'M10 3h12v2h4v2h1v3h2v12h-2v3h-1v2h-4v2H10v-2H6v-2H5v-3H3V10h2V7h1V5h4z'),p(shade,'M27 18h2v4h-2v3h-1v2h-4v2H10v-2h11v-2h3v-3h3z')]
+ return [p(edge,'M10 2h12v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H10v-2H6v-2H4v-4H2V10h2V6h2V4h4z'),p(body,'M11 3h10v1H11zM10 4h12v1H10zM7 5h18v1H7zM6 6h20v1H6zM5 7h22v3H5zM4 10h24v1H4zM3 11h26v10H3zM4 21h24v1H4zM5 22h22v3H5zM6 25h20v1H6zM7 26h18v1H7zM10 27h12v1H10zM11 28h10v1H11z'),p(shade,'M27 18h2v3h-1v1h-1v3h-1v1h-1v1h-3v1h-1v1H11v-1h-1v-1h11v-2h3v-3h3z')]
 def tile(body=BLUE,shade='#23618d',edge=INK):
  return [p(edge,'M7 3h18v2h3v3h2v16h-2v3h-3v2H7v-2H4v-3H2V8h2V5h3z'),p(body,'M7 4h18v2h2v3h2v15h-2v2h-2v2H7v-2H5v-3H3V9h2V6h2z'),p(shade,'M27 18h2v6h-2v2h-2v2H7v-2h17v-2h3z')]
 def screen(body='#455361',accent=BLUE):
@@ -33,17 +33,17 @@ FONT={
 'J':'M0 0h6v2H0zM4 2h2v6H4zM0 6h2v2H0zM2 8h2v2H2z',
 'K':'M0 0h2v10H0zM4 0h2v2H4zM2 2h2v2H2zM2 4h2v2H2zM4 6h2v4H4z',
 'L':'M0 0h2v10H0zM2 8h4v2H2z',
-'M':'M0 0h2v10H0zM4 0h2v10H4zM2 2h2v4H2z',
-'N':'M0 0h2v10H0zM4 0h2v10H4zM2 2h2v4H2z',
+'M':'M0 0h2v10H0zM6 0h2v10H6zM2 2h2v2H2zM4 2h2v2H4zM3 4h2v2H3z',
+'N':'M0 0h2v10H0zM6 0h2v10H6zM2 2h2v3H2zM4 5h2v3H4z',
 'O':'M0 2h2v6H0zM2 0h2v2H2zM4 2h2v6H4zM2 8h2v2H2z',
 'P':'M0 0h2v10H0zM2 0h2v2H2zM4 2h2v2H4zM2 4h2v2H2z',
-'Q':'M0 2h2v6H0zM2 0h2v2H2zM4 2h2v6H4zM2 8h2v2H2zM4 8h2v2H4z',
+'Q':'M0 2h2v6H0zM2 0h2v2H2zM4 2h2v6H4zM2 8h2v2H2zM4 6h2v2H4zM6 8h2v2H6z',
 'R':'M0 0h2v10H0zM2 0h2v2H2zM4 2h2v2H4zM2 4h2v2H2zM4 6h2v4H4z',
 'S':'M2 0h4v2H2zM0 2h2v2H0zM2 4h2v2H2zM4 6h2v2H4zM0 8h4v2H0z',
 'T':'M0 0h6v2H0zM2 2h2v8H2z',
 'U':'M0 0h2v8H0zM4 0h2v8H4zM2 8h2v2H2z',
 'V':'M0 0h2v6H0zM4 0h2v6H4zM2 6h2v4H2z',
-'W':'M0 0h2v8H0zM4 0h2v8H4zM2 6h2v4H2z',
+'W':'M0 0h2v8H0zM6 0h2v8H6zM3 4h2v4H3zM1 8h2v2H1zM5 8h2v2H5z',
 'X':'M0 0h2v4H0zM4 0h2v4H4zM2 4h2v2H2zM0 6h2v4H0zM4 6h2v4H4z',
 'Y':'M0 0h2v4H0zM4 0h2v4H4zM2 4h2v6H2z',
 'Z':'M0 0h6v2H0zM4 2h2v2H4zM2 4h2v2H2zM0 6h2v2H0zM0 8h6v2H0z',
@@ -60,10 +60,12 @@ FONT={
 }
 def lettering(text,color=PAPER,x=None,y=10):
  import re
- if x is None:x=(32-(len(text)*7-1))//2
+ widths=[8 if ch in 'MNWQ' else 6 for ch in text.upper()]
+ if x is None:x=(32-(sum(widths)+len(text)-1))//2
+ elif len(widths)==1 and widths[0]==8 and x==13:x=12
  out=[]
  for i,ch in enumerate(text.upper()):
-  offset_x=x+i*7
+  offset_x=x+sum(widths[:i])+i
   def move(m):
    if m[1] is not None:
     return 'M'+str(int(m[1])+offset_x)+' '+str(int(m[2])+y)
@@ -443,13 +445,22 @@ def object_art(kind,c=BLUE):
  if kind=='magnifier':return mark('magnify',INK)+[p('#9ecbdc','M10 7h8v2h4v9h-3v3h-8v-3H7v-8h3z'),r(PAPER,11,9,6,2),p(c,'M23 23h3v3h2v3h-3v-3h-2z')]
  if kind=='binoculars':return [p(INK,'M7 4h7v9h4V4h7v9h3v15H4V13h3z'),r('#5e666e',8,5,5,13),r('#5e666e',19,5,5,13),r('#768894',5,15,10,12),r('#768894',17,15,10,12),r('#293946',7,19,6,6),r('#293946',19,19,6,6),r(c,8,20,3,3),r(c,20,20,3,3)]
  if kind=='flask':return mark('flask',INK)+[p('#c4d9de','M14 6h4v10h3v4h3v6H8v-6h3v-4h3z'),p(c,'M11 20h10v3h3v3H8v-3h3z'),r('#e6efdf',14,17,3,3)]
- if kind=='atom':return [p(INK,'M12 3h8v6h6v3h4v8h-4v3h-6v6h-8v-6H6v-3H2v-8h4V9h6z'),p('#93acbe','M13 4h6v7h6v2h4v6h-4v2h-6v7h-6v-7H7v-2H3v-6h4v-2h6z'),r(c,12,12,8,8),r('#d2dce1',14,14,4,4)]
+ if kind=='atom':return [
+  p('#52636f','M8 10h3v4h5v-4h3v6h-3v5h-4v-3H8zM20 12h4v9h-4z'),
+  p(INK,'M4 4h7v2h3v7h-3v3H4v-3H1V6h3zM22 3h6v3h3v6h-3v3h-6v-3h-3V6h3zM13 20h8v3h3v6h-3v2h-8v-2h-3v-6h3z'),
+  p(c,'M5 5h5v2h3v5h-3v3H5v-3H2V7h3z'),
+  p('#93ad82','M23 4h4v3h3v4h-3v3h-4v-3h-3V7h3z'),
+  p('#c18b73','M14 21h6v3h3v4h-3v2h-6v-2h-3v-4h3z')]
+
  if kind=='globe':return disc('#6cafd3','#4381ad')+[p('#8dbb75','M10 5h8v3h-4v4h-4v4H5v-5h2V7h3zM20 15h7v6h-3v5h-5v-5h-3v-4h4z'),r('#b9dce2',14,4,5,2)]
  if kind=='network':return [r(INK,11,2,10,10),r('#8fb3c3',12,3,8,8),r(INK,15,12,2,7),r(INK,7,17,18,2),r(INK,7,18,2,5),r(INK,23,18,2,5),r(INK,2,22,13,8),r(INK,18,22,12,8),r(c,3,23,11,6),r(c,19,23,10,6)]
  if kind=='clock':return disc('#e8e8df','#bdc2bf')+[p(INK,'M15 7h2v9h7v2h-9z'),r(c,15,4,2,2),r(c,5,15,2,2),r(c,25,15,2,2),r(c,15,25,2,2)]
  if kind=='stopwatch':return [r(INK,12,1,8,4),r(INK,15,5,2,3)]+[p(INK,'M10 7h12v3h4v4h2v10h-3v4h-5v3h-8v-3H7v-4H4V14h2v-4h4z'),p('#a9bdc6','M11 8h10v3h4v4h2v8h-3v4h-5v3h-6v-3H8v-4H5v-8h2v-4h4z'),r('#304c5e',10,13,12,12),r(c,15,14,2,7),r(c,17,19,4,2)]
  if kind=='bell':return mark('bell',INK)+[p('#e9bb59','M14 6h4v3h3v3h2v10h3v1H6v-1h3V12h2V9h3z'),r('#ba863d',10,20,13,2),r('#ebc76f',14,27,4,1)]
- if kind=='gear':return mark('gear',INK)+[p('#a7b4bd','M13 5h6v4h4v4h4v6h-4v4h-4v4h-6v-4H9v-4H5v-6h4V9h4zM11 11v10h10V11z'),r(c,13,13,6,6)]
+ if kind=='gear':return [
+  p(INK,'M11 5h10v3h3v3h3v10h-3v3h-3v3H11v-3H8v-3H5V11h3V8h3zM12 2h8v3h-8zM12 27h8v3h-8zM2 12h3v8H2zM27 12h3v8h-3zM5 5h5v5H5zM22 5h5v5h-5zM5 22h5v5H5zM22 22h5v5h-5z'),
+  p('#a7b4bd','M12 6h8v3h3v3h3v8h-3v3h-3v3h-8v-3H9v-3H6v-8h3V9h3zM13 3h6v3h-6zM13 26h6v3h-6zM3 13h3v6H3zM26 13h3v6h-3zM6 6h3v3H6zM23 6h3v3h-3zM6 23h3v3H6zM23 23h3v3h-3z'),
+  r(INK,11,11,10,10),r(c,13,13,6,6)]
  if kind=='shield':return mark('shield',INK)+[p(c,'M15 6h2v2h8v9h-2v4h-3v3h-3v3h-2v-3h-3v-3H9v-4H7V8h8z'),p('#b6d4da','M15 8h2v15h-2v-3h-3v-3h-2v-7h5z')]
  if kind=='lock':return [p(INK,'M11 3h10v3h3v9h4v15H4V15h4V6h3z'),p('#a7b9c6','M12 4h8v3h3v8h-4V8h-6v7H9V7h3z'),r(c,5,16,22,13),r('#e9d09c',14,20,4,3),r('#e9d09c',15,23,2,3)]
  if kind=='key':return mark('key',INK)+[p('#e4bc59','M19 6h6v3h3v6h-3v3h-7v3h-3v3h-4v3H6v-4h4v-3h3v-3h3V9h3zM20 8v7h6V8z')]
@@ -460,14 +471,20 @@ def object_art(kind,c=BLUE):
  if kind=='dice':return [r(INK,4,3,24,26),r('#e5e4d8',5,4,22,24),r('#bfc3c1',5,25,22,3)]+[r(c,x,y,4,4) for x,y in [(8,7),(20,7),(14,14),(8,21),(20,21)]]
  if kind=='cards':return [p(INK,'M2 5h18v4h4v3h5v17H9v-3H5V14H2z'),r('#547c9d',3,6,16,20),r('#c5cfce',6,10,17,18),r(PAPER,10,13,18,15),p(INK,'M17 15h4v3h3v4h-3v3h-2v-3h-5v-4h3z')]
  if kind=='bomb':return [p(INK,'M19 2h6v4h-3v4h4v4h3v11h-4v4H9v-4H5V14h3v-4h9V6h2z'),p('#52666c','M10 11h12v4h5v9h-3v4H10v-4H6v-9h4z'),r('#c0d3d4',10,13,4,3),p('#df9c4d','M20 3h4v2h-3v4h-3V6h2z')]
- if kind=='gem':return [p(INK,'M9 3h14v3h4v4h3v7h-3v4h-4v4h-4v5h-6v-5H9v-4H5v-4H2v-7h3V6h4z'),p(c,'M10 4h12v3h4v4h3v5h-3v4h-4v4h-4v5h-4v-5h-4v-4H6v-4H3v-5h3V7h4z'),p('#dce3d5','M10 6h9v3h-7v5H7v-4h3z')]
+ if kind=='gem':return [
+ p(INK,'M9 3h14v3h4v4h3v5h-3v4h-4v4h-4v5h-6v-5H9v-4H5v-4H2v-5h3V6h4z'),
+ p(c,'M10 4h12v3h4v4h3v3h-3v4h-4v4h-4v5h-4v-5h-4v-4H6v-4H3v-3h3V7h4z'),
+ p('#e5c8d4','M10 5h10v3h-7v4H5v-2h2V8h3z'),
+ p('#87576e','M17 13h10v2h-3v4h-4v4h-3z')]
+
  if kind=='tetris':return [r(INK,2,3,28,26)]+[r(col,x,y,7,7) for x,y,col in [(3,4,BLUE),(12,4,RED),(21,4,GOLD),(3,13,BLUE),(12,13,GOLD),(21,13,GOLD),(3,22,GREEN),(12,22,GREEN),(21,22,PURPLE)]]
  if kind=='gridgame':return [r(INK,3,3,26,26),r('#e4d9bc',4,4,24,24)]+[r('#b69c70',x,y,6,6) for x,y in [(4,4),(16,4),(10,10),(22,10),(4,16),(16,16),(10,22),(22,22)]]+[r(c,11,11,4,4),r(c,23,23,4,4)]
  if kind=='mahjong':return [r(INK,5,2,22,28),r('#e7dcc2',6,3,20,26),r('#b8a37d',7,26,18,2),p(c,'M15 6h2v5h7v3h-7v9h-2v-9H8v-3h7z'),r(c,10,18,3,6),r(c,20,18,3,6)]
  if kind=='recycle':return [p(INK,'M11 2h10v5h5v7h4v8h-5v7H14v-4H4v-8H1V9h7V5h3z'),p(c,'M12 3h8v5h5v5h4v8h-5v7h-9v-5h6v-4h-9v5H5v-8H2v-6h7V6h3z'),r('#c0d2b4',12,11,8,8)]
  if kind=='brushgrid':return object_art('picture',c)+[p('#b36555','M22 15h4v3h-3v3h-3v3h-3v3h-4v-4h3v-3h3v-3h3z')]
  if kind=='film':return mark('film',INK)+[r('#566e82',11,7,10,18),p(c,'M13 10h3v3h3v4h-3v3h-3z'),r('#c2cdd3',7,8,2,3),r('#c2cdd3',7,15,2,3),r('#c2cdd3',23,8,2,3),r('#c2cdd3',23,15,2,3)]
- if kind=='chartline':return [r(INK,3,3,26,26),r('#e7e7de',4,4,24,24),r('#a4b3bb',5,21,22,1),r('#a4b3bb',10,5,1,22),p(c,'M5 20h4v-4h4v-6h4V7h4v6h3v5h3v3h-5v-5h-3v-5h-2v3h-3v5h-4v4H5z')]
+ if kind=='chartline':return [r('#a8b8c0',7,5,1,21),r('#a8b8c0',7,23,22,1),r(INK,5,3,2,25),r(INK,5,26,24,2),p(c,'M8 21h4v-4h4v-7h4V6h3v8h3v7h3v3h-5v-7h-3v-5h-2v8h-4v4H8z')]
+
  if kind=='map':return [p(INK,'M2 5h9v3h10V4h9v24h-9v3H11v-3H2z'),r('#c8d5a8',3,6,7,21),r('#94bc95',11,9,9,21),r('#c8d5a8',21,5,8,22),p('#76b5d1','M3 15h8v3h9v-5h9v4h-6v5H10v-3H3z'),p('#e8d88b','M8 6h2v21H8zM18 9h2v21h-2z')]
  if kind=='train':return [p(INK,'M8 2h16v3h4v21h-3v4h-5v-3h-8v3H7v-4H4V5h4z'),r('#c5d0d6',5,6,22,19),r('#457b9e',7,8,18,10),r('#a5d2df',9,10,6,5),r('#a5d2df',17,10,6,5),r(c,6,21,20,3),r('#e8d190',8,19,3,2),r('#e8d190',21,19,3,2)]
  if kind=='plane':return [p(INK,'M13 2h6v10h4v3h6v7H19v8h-6v-8H3v-7h6v-3h4z'),p('#b3c9d4','M14 3h4v11h5v3h5v4H18v8h-4v-8H4v-4h5v-3h5z'),r(c,14,5,4,16)]
@@ -884,3 +901,172 @@ add('steam_icon_570',tile('#b55a4e','#803d37')+[
 add('steam_icon_578080',tile('#c4aa66','#947c43')+[
  p(INK,'M10 5h13v3h4v9h-3v10H8v-7H5V10h5z'),p('#858675','M11 6h11v3h4v7H8v-5h3z'),
  p('#b4b198','M10 18h13v8H10z'),r('#343a36',8,15,18,4),r('#444940',16,19,7,7),r('#dad1ad',11,20,4,4)], 'PUBG’s recognisable combat helmet, dark visor and exposed lower face')
+# Apps readability review: repair small-size silhouettes and restore distinct purposes.
+# These are original whole-cell edits; approved reference artwork remains untouched.
+add('applications-all homerun',[
+ p(INK,'M3 3h11v11H3zM18 3h11v11H18zM3 18h11v11H3zM18 18h11v11H18z'),
+ r('#6d9cbe',4,4,9,9),r('#6da788',19,4,9,9),r('#d5ab62',4,19,9,9),r('#b280ae',19,19,9,9)], 'Remove the generic backplate; separate the four application blocks')
+add('cervisia',[
+ r(INK,3,3,12,12),r(INK,17,3,12,12),r(INK,3,17,9,12),r(INK,14,17,15,12),
+ r('#d56859',4,4,10,10),r('#b84a45',18,4,10,10),r('#b84a45',4,18,7,10),r('#d56859',15,18,13,10)], 'Separate the red source-control masonry blocks instead of framing them as a tile')
+add('cantor',[
+ p(INK,'M4 5h24v22H4z'),r('#a88d60',5,6,22,20),r('#4b5758',7,8,18,15),
+ p('#e4ddc8','M8 15h3v3h2v-7h2V9h8v2h-6v10h-6v-3H8z'),r('#d7d2bc',18,19,5,2)], 'Readable square-root chalk mark on the app’s actual chalkboard')
+add('kalgebra kalgebrabackend applications-education-mathematics',[
+ p(INK,'M6 3h21v4H10v18h17v4H6z'),
+ p('#bba477','M7 4h19v2H9v20h17v2H7z'),
+ p('#526b7b','M12 8h13v3h-8v3h3v3h-3v4h8v3H12v-4h3v-4h-3v-3h3v-2h-3z')], 'Replace the ambiguous generic graph with a broad mathematical sigma')
+add('octave octavebackend',[
+ p(INK,'M11 3h12v3h4v5h2v11h-4v5H13v-4H7v-5H3V9h4V5h4z'),
+ p('#61a7c9','M12 4h10v3h4v5h2v9h-4v5H14v-4H8v-5H4v-7h4V6h4z'),
+ p('#d78957','M4 13h7v8H4zM22 20h6v6h-6z'),
+ p('#e3e7df','M13 8h8v3h3v8h-3v3h-8v-3h-3v-8h3z')], 'Restore Octave’s blue open ring and two orange attachment blocks')
+add('libreoffice-math',paper('#ba648b')+[
+ p('#ba648b','M9 16h3v3h2v-8h2V9h8v3h-6v11h-6v-3H9z')], 'Keep the document silhouette and replace the generic plot with a readable radical')
+add('ktip',[
+ p(INK,'M11 2h10v3h5v13h-3v5h-3v6h-8v-6H9v-5H6V5h5z'),
+ p('#e7c66e','M12 3h8v3h5v11h-3v5H10v-5H7V6h5z'),
+ p('#f3e0a3','M12 5h6v3h-5v7h-3V8h2z'),r('#758995',12,23,8,4),r(INK,13,28,6,2),
+ p('#a88a49','M13 13h2v6h2v-6h2v8h-6z')], 'Restore the familiar tip lightbulb; remove the unrelated clock')
+add('help-browser',disc('#d8ddd8','#acb6ba')+[
+ p('#c86e66','M10 4h12v5H10zM23 11h5v10h-5zM10 23h12v5H10zM4 11h5v10H4z'),
+ p(INK,'M12 10h8v3h3v7h-3v3h-8v-3H9v-7h3z'),p('#dce4e1','M13 12h6v2h2v5h-2v2h-6v-2h-2v-5h2z')], 'Use the familiar help lifebuoy, with separate red bands and an open centre')
+add('kapman',[
+ p(INK,'M10 3h12v3h5v5h-6v4h-5v3h5v4h6v5h-5v3H10v-3H5v-5H2V11h3V6h5z'),
+ p('#e5bb56','M11 4h10v3h5v3h-6v4h-5v5h5v4h6v3h-5v3H11v-3H6v-5H3V12h3V7h5z'),r(INK,15,7,3,3)], 'Restore Kapman’s open-mouthed yellow character instead of a generic gamepad')
+add('kfourinline',[
+ r(INK,3,3,26,26),r('#5a97b9',4,4,24,24),
+ r('#e8ce86',7,7,5,5),r('#d16b60',20,7,5,5),r('#d16b60',7,15,5,5),r('#e8ce86',20,15,5,5),
+ r('#e8ce86',7,23,5,4),r('#d16b60',20,23,5,4),r('#e8ce86',14,7,4,5),r('#d16b60',14,15,4,5)], 'Distinct red and yellow Connect Four counters in a blue rack')
+add('bovo',[
+ r(INK,3,3,26,26),r('#d9d5c1',4,4,24,24),r('#8193a0',12,4,2,24),r('#8193a0',20,4,2,24),r('#8193a0',4,12,24,2),r('#8193a0',4,20,24,2),
+ p('#578eac','M6 6h2v2h2v2H8V8H6zM23 15h2v2h2v2h-2v-2h-2z'),
+ p('#bf6b64','M15 15h3v3h-3zM6 23h4v3H6z')], 'Replace unrelated chess squares with recognizable noughts-and-crosses cells')
+add('fifteenpuzzle',[
+ r(INK,3,3,26,26),r('#5b7b88',4,4,24,24),
+ r('#8cb9c3',5,5,6,6),r('#8cb9c3',13,5,6,6),r('#8cb9c3',21,5,6,6),
+ r('#8cb9c3',5,13,6,6),r('#8cb9c3',13,13,6,6),r('#8cb9c3',21,13,6,6),
+ r('#8cb9c3',5,21,6,6),r('#8cb9c3',13,21,6,6)], 'Sliding puzzle with eight separate raised blocks and a clearly empty slot')
+add('ksudoku',[
+ r(INK,3,3,26,26),r('#e7e6da',4,4,24,24),r('#7b8a91',11,4,2,24),r('#7b8a91',20,4,2,24),r('#7b8a91',4,11,24,2),r('#7b8a91',4,20,24,2),
+ p('#4f7f98','M6 6h2v4H6zM15 5h4v2h-2v2h2v2h-4V9h1V7h-1zM23 15h3v2h-1v2h-2zM15 23h4v3h-4z')], 'Sudoku grid with separated, sparse number-like clues rather than a chessboard')
+add('klines',[
+ r(INK,3,3,26,26),r('#d4d9ce',4,4,24,24),r('#bf6f6c',6,6,6,6),r('#bf6f6c',14,14,6,6),r('#bf6f6c',22,22,5,5),r('#6c9daf',22,6,5,6),r('#7b9f70',6,22,6,5)], 'Distinct coloured balls arranged along a diagonal on the game board')
+add('kdiamond',[
+ p(INK,'M8 2h4v3h3v4h-3v3H8V9H5V5h3zM21 2h4v3h3v4h-3v3h-4V9h-3V5h3zM8 18h4v3h3v4h-3v3H8v-3H5v-4h3zM21 18h4v3h3v4h-3v3h-4v-3h-3v-4h3z'),
+ r('#c77977',8,4,4,6),r('#d4b464',21,4,4,6),r('#76a98c',8,20,4,6),r('#6da1bd',21,20,4,6)], 'Four separated coloured gems instead of one generic pink cross')
+add('kmouth',[
+ p(INK,'M3 5h26v20H14v4H8v-4H3z'),r('#77aa72',4,6,24,18),
+ p(PAPER,'M8 13h4v-3h3V8h3v14h-3v-2h-3v-3H8zM22 10h2v3h2v5h-2v3h-2v-4h2v-3h-2z')], 'White speaking glyph in a green speech bubble instead of a loudspeaker cabinet')
+add('plasma-mobile-phone',[
+ r(INK,8,2,16,28),r('#b6cbd3',9,3,14,26),r('#3c788f',11,7,10,16),r('#75b7c7',12,8,4,11),r(INK,13,4,6,2),r(INK,14,25,4,2)], 'Recognizable upright phone with a clear screen and bottom button')
+add('internet-telephony',tile('#709aa9','#4d7486')+[
+ p(PAPER,'M8 7h5v7h-3v4h4v3h5v-3h6v7h-8v-3h-5v-3H8v-4H5v-5h3z')], 'Restore a clear phone handset rather than an audio cabinet')
+add('skrooge skrooge-initial',disc('#d9af62','#a98544')+[
+ p(PAPER,'M11 7h10v3h3v10h-3v4h-3v3h-4v-3h-3v-4H8V10h3z'),r('#d9af62',14,10,4,11)], 'Restore Skrooge’s gold coin and pale mascot centre')
+add('skrooge-black',disc('#747e86','#4d5965')+[
+ p(PAPER,'M11 7h10v3h3v10h-3v4h-3v3h-4v-3h-3v-4H8V10h3z'),r('#747e86',14,10,4,11)], 'Keep the distinct grey Skrooge coin variant recognizable')
+# Merge decorative shades where they diluted the small-size silhouettes.
+def replace_colours(key,mapping):
+ ART[key]=[part for part in ART[key]]
+ for old,new in mapping.items():ART[key]=[part.replace(old,new) for part in ART[key]]
+ WHY[key]='Merge excess shades into clearer, larger flat faces'
+replace_colours('com.calibre_ebook.calibre',{'#e5cb9c':PAPER,'#d2e0b2':PAPER,'#f1deae':PAPER})
+replace_colours('com.gexperts.Tilix',{'#447668':'#60998b'})
+replace_colours('com.github.IsmaelMartinez.teams_for_linux',{'#9890cd':'#a7a1dd'})
+replace_colours('preferences-desktop-tablet',{'#a78755':'#d8caa7'})
+replace_colours('steam_icon_4262460',{'#8f6b51':'#58483d','#d5c39a':PAPER,'#c9b689':PAPER,'#292d32':INK})
+replace_colours('steam_icon_578080',{'#858675':'#b4b198','#343a36':INK,'#444940':INK,'#dad1ad':PAPER})
+replace_colours('uninstall',{'#c9975e':'#edcc91','#b6854f':'#edcc91','#986b40':'#edcc91','#e5d9a2':PAPER})
+add('steam',disc('#284461','#172b43')+[
+ p(PAPER,'M20 6h6v2h3v7h-3v3h-7v-3h-3V9h4zM21 9v5h5V9z'),
+ p(PAPER,'M15 13h4v5h-4v4h-4v-4h4zM8 18h6v3h2v5h-3v2H7v-3H4v-5h4zM8 21v4h5v-4z')], 'Separate Steam’s two ring hubs and strengthen their diagonal connector')
+# The favourite symbol needs five points; the earlier mark read as a cross.
+star_outline=p(INK,'M14 3h4v5h2v4h9v3h-3v3h-4v4h2v6h-4v-2h-4v-2h-4v2H8v2H4v-6h2v-4H3v-3H1v-3h11V8h2z')
+star_inside='M15 5h2v4h2v4h8v1h-3v3h-4v5h2v4h-1v-2h-4v-2h-2v2h-5v2H6v-4h2v-5H5v-3H3v-1h10V9h2z'
+for key,color in [('starred','#e1ba58'),('non-starred','#c0c8cb'),('semi-starred','#c0c8cb'),('semi-starred-rtl','#c0c8cb')]:
+ art=[star_outline,p(color,star_inside)]
+ if key=='semi-starred':art += [p('#e1ba58','M15 5h1v17h-1v2h-5v2H6v-4h2v-5H5v-3H3v-1h10V9h2z')]
+ if key=='semi-starred-rtl':art += [p('#e1ba58','M16 5h1v4h2v4h8v1h-3v3h-4v5h2v4h-1v-2h-4v-2h-1z')]
+ add(key,art,'Redraw the favourite as a five-point star, keeping the selected half explicit')
+# Broader tool bodies keep functional pencil/brush strokes intact at 24 px.
+pencil_outline=p(INK,'M23 3h4v2h2v4h-2v3h-3v3h-3v3h-3v3h-3v3h-3v3H4v-7h3v-3h3v-3h3v-3h3V8h3V5h4z')
+pencil_body=p('#e6bd54','M22 6h4v3h-3v3h-3v3h-3v3h-3v3h-3v3H7v-3h3v-3h3v-3h3v-3h3V9h3z')
+for key in ['krename','khangman','kile','org.kde.kontrast']:
+ add(key,[pencil_outline,pencil_body,r('#d98f86',24,4,3,3)],'Widen the pencil body so its coloured core stays connected at 24 px')
+for key in ['calligrakarbon','org.mypaint.MyPaint']:
+ add(key,[pencil_outline,p('#aa754b','M22 6h4v3h-3v3h-3v3h-3v3h-3v3h-3v3H7v-3h3v-3h3v-3h3v-3h3V9h3z'),r('#b6c5cc',10,17,6,5),p('#4f86b4','M7 20h6v4h-3v3H4v-4h3z')], 'Strengthen the wooden handle and keep a broad, recognizable brush tip')
+# Keep the app palette at six meaningful flat faces, without reducing contrast.
+for key,mapping in [
+ ('artikulate',{'#4381ad':'#6cafd3','#b9dce2':PAPER}),
+ ('blinken',{'#c0b67b':'#8d8656'}),('chromium',{'#3579bb':'#4975ac'}),
+ ('com.github.PintaProject.Pinta',{'#775a44':INK}),
+ ('com.rafaelmardojai.Blanket',{'#b7c8da':'#b9d0df'}),
+ ('digikam',{'#263947':INK}),('showfoto',{'#263947':INK}),
+ ('eu.betterbird.Betterbird',{'#b19a61':'#d8cce7'}),
+ ('firefox',{'#ff9c3c':'#ffbf4f','#b178db':'#7e4cbd'}),
+ ('fr.handbrake.ghb',{'#dce4d6':'#f2d78e'}),('image-missing',{'#a78755':'#d8caa7'}),
+ ('io.mrarm.mcpelauncher',{'#9b8870':'#746657'}),('kamoso',{'#6796ad':'#d2dadd'}),
+ ('org.kde.qrca',{'#7ba5ad':'#d2dadd'}),
+ ('kimagemapeditor',{'#a78755':'#d8caa7'}),('kipi-expoblending',{'#a78755':'#d8caa7'}),
+ ('kxstitch',{'#a78755':'#d8caa7'}),('symboleditor',{'#a78755':'#d8caa7'}),
+ ('kmenuedit',{'#d7a957':'#c59b62'}),('org.darktable.Darktable',{'#9a9ea7':'#767d89'}),
+ ('plasma-browser-integration',{'#414b58':INK}),
+ ('software-updater',{'#f1dbab':'#edcc91','#7b6048':INK}),
+ ('uninstall',{'#f1dbab':'#edcc91','#7b6048':INK}),
+ ('steam_icon_431960',{'#d4e3e9':'#d5e2e3'}),
+ ('spectacle',{'#d8858e':'#e9d5c1','#d2dde1':'#bbc4ce'}),
+]:replace_colours(key,mapping)
+add('kbreakout',[
+ r(INK,2,5,28,20),r(PAPER,3,6,26,18),r('#405a68',5,8,22,14),r(INK,12,25,8,3),r(INK,8,28,16,2),
+ r('#c56c61',6,9,6,3),r('#739ebc',14,9,6,3),r('#d4b368',22,9,4,3),
+ r('#739ebc',6,14,6,3),r('#d4b368',14,14,6,3),r(PAPER,13,20,9,2),r('#d4b368',21,17,2,2)], 'Reduce the brick palette while keeping the ball, paddle and bricks separate')
+for key in ['call-incoming','call-outgoing','call-missed']:
+ ART[key]=[part.replace('M7 7h5v7h-2v4h4v-2h8v6h-7v-2h-4v-3H8v-4H6V9h1z','M7 7h5v7h-2v3h4v-1h8v6h-7v-2h-4v-3H8v-4H6V9h1z') for part in ART[key]]
+ WHY[key]='Merge the handset’s isolated corner into a connected two-cell stroke'
+ART['help-browser']=[part.replace('M23 11h5v10h-5z','M23 11h5v11h-5z') for part in ART['help-browser']]
+# Join tiny leftover corners to existing faces without adding decorative dots.
+ART['steam'] += [r(PAPER,26,7,1,1),r(PAPER,6,25,1,1)]
+ART['krita'] += [r('#e5ba61',19,19,1,1)]
+ART['okular'] += [r('#85b9d0',24,6,1,1)]
+WHY['krita']='Merge the isolated background corner into the adjoining gold paint face'
+WHY['okular']='Join the folded-page corner to the blue reading mark'
+ART['firefox'] += [r('#ffbf4f',25,6,1,1)]
+ART['software-updater'] += [r('#6f9e73',18,27,1,1)]
+ART['uninstall'] += [r('#bd6b65',18,27,1,1)]
+# Four recognisable stepped diamonds, each with an open gap to its neighbours.
+def small_gem(x,y,color):
+ return [p(INK,f'M{x+4} {y}h4v2h2v2h2v4h-2v2h-2v2h-4v-2h-2v-2h-2v-4h2v-2h2z'),
+ p(color,f'M{x+4} {y+1}h4v2h2v2h1v2h-1v2h-2v2h-4v-2h-2v-2h-1v-2h1v-2h2z')]
+add('kdiamond',small_gem(2,2,'#c77977')+small_gem(18,2,'#d4b464')+small_gem(2,18,'#76a98c')+small_gem(18,18,'#6da1bd'),'Use four broad stepped diamonds with clear gaps, rather than small cross-shaped marks')
+# Final purpose-specific corrections from the contact-sheet review.
+add('org.kde.ark',object_art('package')+[
+ r(INK,14,7,4,16),r('#edcc91',14,8,2,3),r('#edcc91',16,13,2,3),r('#edcc91',14,18,2,3)], 'Add a clear central zipper to distinguish the archive manager from a software package')
+add('io.github.peazip.PeaZip',[
+ p(INK,'M6 3h16v3h5v5h2v17H3V8h3z'),p('#83ae62','M7 4h14v3h5v5h2v15H4V9h3z'),
+ r('#afca87',6,8,7,17),p('#d9dfaa','M17 11h6v3h3v7h-3v3h-6v-3h-3v-7h3z'),r('#648b4a',18,15,4,5)], 'Restore PeaZip’s green archive and prominent pea symbol instead of reusing a cardboard package')
+add('org.kde.kontrast',disc('#73af99','#4c826f')+[
+ p(PAPER,'M13 6h6v3h3v5h3v12h-4v-6H11v6H7V14h3V9h3zM14 12v4h4v-4z'),
+ p(INK,'M16 6h3v3h3v5h3v12h-4v-6h-5v-4h2v-4h-2z')], 'Restore the high-contrast split A that explains the colour-contrast tool')
+add('ksirk',[
+ p(INK,'M20 3h8v6h-3v3h-5v4h-5v4H5v-6h5v-4h5V6h5z'),
+ p('#62757a','M21 4h6v4h-3v3h-5v4h-5v4H6v-4h5v-4h5V7h5z'),
+ r(INK,5,24,23,5),p(INK,'M8 18h10v3h3v7h-3v3H8v-3H5v-7h3z'),r('#a99676',8,21,10,7),r(INK,12,22,3,5)], 'Restore KSirk’s cannon silhouette, separating it from the golf flag')
+add('org.gnome.Boxes',[
+ p(INK,'M4 6h10v3h4V3h10v23H18v3H4z'),r('#9cc7d3',5,7,8,21),r('#4c7f9e',14,10,4,15),r('#b8d5dc',19,4,8,21),
+ r('#d5e5e4',7,9,4,10),r('#72a7b8',20,6,5,12)], 'Use two offset open virtual-machine boxes instead of an ambiguous round cube')
+add('virt-manager',screen('#35586c')+[
+ r('#c0d8dc',7,10,8,8),r('#7fa8bd',17,13,8,8),r('#6e96af',7,19,8,2)], 'Virtual Machine Manager’s monitor and clearly separate guest display panes')
+add('virtualbox',[
+ p(INK,'M13 2h6v3h6v3h4v17h-6v3h-6v3h-6v-3H5v-3H2V8h5V5h6z'),
+ p('#75a6c7','M14 3h4v3h6v3h4v15h-6v3h-6v3h-4v-3H6v-3H3V9h5V6h6z'),
+ p('#c2d9e2','M14 4h4v3h6v3h3v2H16v3h-2v-3H4v-2h5V7h5z'),
+ p('#3a6d9c','M16 16h4v-3h7v11h-5v3h-6z'),p(PAPER,'M6 14h3v8h4v-8h2v11h-6v-3H6z')], 'VirtualBox’s blue three-face cube and pale V identify the application at small sizes')
+add('juk',object_art('cd')+[
+ p('#b87054','M19 7h7v4h-3v10h-2v3h-6v-5h4z')], 'Add a clear music note to distinguish the music library from a generic disc')
+add('k3b',object_art('cd')+[
+ p('#ce864b','M22 6h3v4h3v9h-3v4h-5v-4h-3v-5h3V9h2z'),p('#efc56f','M22 14h3v6h-3z')], 'Add a broad burning flame to distinguish disc burning from music playback')
+ART['software-updater']=[part.replace('M22 18h2v3h3v3h-3v3h-2v-3h-3v-3h3z','M22 18h2v2h2v2h-2v5h-2v-5h-2v-2h2z') for part in ART['software-updater']]
+for key in ['juk','k3b']:
+ replace_colours(key,{'#e8e9df':'#eef0eb','#a7bfd3':'#94a6b5'})
+replace_colours('virt-manager',{'#6e96af':'#7fa8bd','#378fd0':'#c0d8dc'})

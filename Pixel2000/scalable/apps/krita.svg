@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>Krita</title>
   <path fill="#252633" d="M10 2h12v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H10v-2H6v-2H4v-4H2V10h2V6h2V4h4z"/>
-  <path fill="#c893c6" d="M10 3h12v2h4v2h1v3h2v12h-2v3h-1v2h-4v2H10v-2H6v-2H5v-3H3V10h2V7h1V5h4z"/>
-  <path fill="#8c619c" d="M27 18h2v4h-2v3h-1v2h-4v2H10v-2h11v-2h3v-3h3z"/>
+  <path fill="#c893c6" d="M11 3h10v1H11zM10 4h12v1H10zM7 5h18v1H7zM6 6h20v1H6zM5 7h22v3H5zM4 10h24v1H4zM3 11h26v10H3zM4 21h24v1H4zM5 22h22v3H5zM6 25h20v1H6zM7 26h18v1H7zM10 27h12v1H10zM11 28h10v1H11z"/>
+  <path fill="#8c619c" d="M27 18h2v3h-1v1h-1v3h-1v1h-1v1h-3v1h-1v1H11v-1h-1v-1h11v-2h3v-3h3z"/>
   <path fill="#7fc8dd" d="M5 17h9v-4h9v5h-4v7H9v-3H5z"/>
   <path fill="#e5ba61" d="M14 20h10v3h-3v3H11v-3h3z"/>
   <path fill="#252633" d="M5 4h4v3h3v3h3v3h3v3h3v3h-4v-2h-3v-3h-3v-3H8V8H5z"/>
   <path fill="#ddd3df" d="M20 16h4v4h-4z"/>
+  <path fill="#e5ba61" d="M19 19h1v1H19z"/>
 </svg>

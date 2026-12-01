@@ -4,8 +4,9 @@
   <path fill="#d3ac73" d="M7 5h18v4h3v18H4V9h3z"/>
   <path fill="#edcc91" d="M5 9h22v15H5z"/>
   <path fill="#aa814e" d="M14 5h4v23H14z"/>
-  <path fill="#f1dbab" d="M15 6h2v16H15z"/>
-  <path fill="#7b6048" d="M7 21h5v3H7z"/>
+  <path fill="#edcc91" d="M15 6h2v16H15z"/>
+  <path fill="#252633" d="M7 21h5v3H7z"/>
   <path fill="#bd6b65" d="M20 15h6v4h4v8h-4v3h-7v-3h-4v-8h5z"/>
   <path fill="#f2f1e8" d="M18 22h10v2H18z"/>
+  <path fill="#bd6b65" d="M18 27h1v1H18z"/>
 </svg>

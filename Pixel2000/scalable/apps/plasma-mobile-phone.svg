@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>plasma-mobile-phone</title>
-  <path fill="#252633" d="M5 3h22v27H5z"/>
-  <path fill="#46535e" d="M6 4h20v25H6z"/>
-  <path fill="#aebcc8" d="M11 8h10v3h3v11h-3v4H11v-4H8V11h3z"/>
-  <path fill="#293b4a" d="M12 11h8v2h2v8h-2v3h-8v-3h-2v-8h2z"/>
-  <path fill="#779ba5" d="M13 14h6v7H13z"/>
+  <path fill="#252633" d="M8 2h16v28H8z"/>
+  <path fill="#b6cbd3" d="M9 3h14v26H9z"/>
+  <path fill="#3c788f" d="M11 7h10v16H11z"/>
+  <path fill="#75b7c7" d="M12 8h4v11H12z"/>
+  <path fill="#252633" d="M13 4h6v2H13z"/>
+  <path fill="#252633" d="M14 25h4v2H14z"/>
 </svg>

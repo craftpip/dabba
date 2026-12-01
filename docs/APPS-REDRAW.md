@@ -4,7 +4,7 @@ Owner requested all Apps drawings in the chunky style of Claude, Chrome, MĒDU a
 
 Use broad stair steps, quiet one-cell outlines, purposeful two-cell inner marks, compact shading and recognizable app-specific silhouettes. Larger steps do not mean globally thickening all shapes.
 
-Preserve existing names and aliases. Preserve approved references, Ubuntu Start and the NeoChat panel indicator. Leave the installed theme unchanged until installation is requested. The owner handles visual testing; do not run visual or automated tests for this rollout.
+Preserve existing names and aliases. Preserve approved references, Ubuntu Start and the NeoChat panel indicator. Leave the installed theme unchanged until installation is requested. The owner subsequently authorized a full visual and structural review of Apps only; run the normal icon checks for those fixes.
 
 Original drawings are stored in `tools/app_art.py`; `python3 tools/redraw-apps.py` writes them. Before drawings and the complete scope are retained under `_preview/apps-redo-before/` and `_preview/apps-redo-scope.json`.
 

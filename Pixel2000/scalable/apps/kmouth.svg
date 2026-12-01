@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kmouth</title>
-  <path fill="#252633" d="M5 3h22v27H5z"/>
-  <path fill="#46535e" d="M6 4h20v25H6z"/>
-  <path fill="#aebcc8" d="M11 8h10v3h3v11h-3v4H11v-4H8V11h3z"/>
-  <path fill="#293b4a" d="M12 11h8v2h2v8h-2v3h-8v-3h-2v-8h2z"/>
-  <path fill="#7cac70" d="M13 14h6v7H13z"/>
+  <path fill="#252633" d="M3 5h26v20H14v4H8v-4H3z"/>
+  <path fill="#77aa72" d="M4 6h24v18H4z"/>
+  <path fill="#f2f1e8" d="M8 13h4v-3h3V8h3v14h-3v-2h-3v-3H8zM22 10h2v3h2v5h-2v3h-2v-4h2v-3h-2z"/>
 </svg>

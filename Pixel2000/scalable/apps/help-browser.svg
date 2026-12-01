@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>Help Center</title>
-  <path fill="#252633" d="M15 4h2v2h10v12h-2v4h-3v3h-3v3h-6v-3h-3v-3H7v-4H5V6h10z"/>
-  <path fill="#d38b7d" d="M15 6h2v2h8v9h-2v4h-3v3h-3v3h-2v-3h-3v-3H9v-4H7V8h8z"/>
-  <path fill="#b6d4da" d="M15 8h2v15h-2v-3h-3v-3h-2v-7h5z"/>
+  <path fill="#252633" d="M10 2h12v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H10v-2H6v-2H4v-4H2V10h2V6h2V4h4z"/>
+  <path fill="#d8ddd8" d="M11 3h10v1H11zM10 4h12v1H10zM7 5h18v1H7zM6 6h20v1H6zM5 7h22v3H5zM4 10h24v1H4zM3 11h26v10H3zM4 21h24v1H4zM5 22h22v3H5zM6 25h20v1H6zM7 26h18v1H7zM10 27h12v1H10zM11 28h10v1H11z"/>
+  <path fill="#acb6ba" d="M27 18h2v3h-1v1h-1v3h-1v1h-1v1h-3v1h-1v1H11v-1h-1v-1h11v-2h3v-3h3z"/>
+  <path fill="#c86e66" d="M10 4h12v5H10zM23 11h5v11h-5zM10 23h12v5H10zM4 11h5v10H4z"/>
+  <path fill="#252633" d="M12 10h8v3h3v7h-3v3h-8v-3H9v-7h3z"/>
+  <path fill="#dce4e1" d="M13 12h6v2h2v5h-2v2h-6v-2h-2v-5h2z"/>
 </svg>

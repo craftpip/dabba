@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>octave</title>
-  <path fill="#252633" d="M3 3h26v26H3z"/>
-  <path fill="#e7e7de" d="M4 4h24v24H4z"/>
-  <path fill="#a4b3bb" d="M5 21h22v1H5z"/>
-  <path fill="#a4b3bb" d="M10 5h1v22H10z"/>
-  <path fill="#57a4c2" d="M5 20h4v-4h4v-6h4V7h4v6h3v5h3v3h-5v-5h-3v-5h-2v3h-3v5h-4v4H5z"/>
+  <path fill="#252633" d="M11 3h12v3h4v5h2v11h-4v5H13v-4H7v-5H3V9h4V5h4z"/>
+  <path fill="#61a7c9" d="M12 4h10v3h4v5h2v9h-4v5H14v-4H8v-5H4v-7h4V6h4z"/>
+  <path fill="#d78957" d="M4 13h7v8H4zM22 20h6v6h-6z"/>
+  <path fill="#e3e7df" d="M13 8h8v3h3v8h-3v3h-8v-3h-3v-8h3z"/>
 </svg>

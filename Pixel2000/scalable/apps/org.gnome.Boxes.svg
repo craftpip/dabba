@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>org.gnome.Boxes</title>
-  <path fill="#252633" d="M14 3h4v2h4v2h4v2h3v14h-3v2h-4v2h-4v2h-4v-2h-4v-2H6v-2H3V9h3V7h4V5h4z"/>
-  <path fill="#6ba5bd" d="M14 4h4v2h4v2h4v2h2v12h-4v3h-6v3h-4v-3H8v-3H4V10h2V8h4V6h4z"/>
-  <path fill="#aed4dd" d="M14 5h4v2h4v2h4v2H16v4h-2v-4H6V9h4V7h4z"/>
-  <path fill="#3e6783" d="M15 15h2v12H15z"/>
+  <path fill="#252633" d="M4 6h10v3h4V3h10v23H18v3H4z"/>
+  <path fill="#9cc7d3" d="M5 7h8v21H5z"/>
+  <path fill="#4c7f9e" d="M14 10h4v15H14z"/>
+  <path fill="#b8d5dc" d="M19 4h8v21H19z"/>
+  <path fill="#d5e5e4" d="M7 9h4v10H7z"/>
+  <path fill="#72a7b8" d="M20 6h5v12H20z"/>
 </svg>

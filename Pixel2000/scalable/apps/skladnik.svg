@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>skladnik</title>
-  <path fill="#252633" d="M9 3h14v3h4v4h3v7h-3v4h-4v4h-4v5h-6v-5H9v-4H5v-4H2v-7h3V6h4z"/>
-  <path fill="#c6798c" d="M10 4h12v3h4v4h3v5h-3v4h-4v4h-4v5h-4v-5h-4v-4H6v-4H3v-5h3V7h4z"/>
-  <path fill="#dce3d5" d="M10 6h9v3h-7v5H7v-4h3z"/>
+  <path fill="#252633" d="M9 3h14v3h4v4h3v5h-3v4h-4v4h-4v5h-6v-5H9v-4H5v-4H2v-5h3V6h4z"/>
+  <path fill="#c6798c" d="M10 4h12v3h4v4h3v3h-3v4h-4v4h-4v5h-4v-5h-4v-4H6v-4H3v-3h3V7h4z"/>
+  <path fill="#e5c8d4" d="M10 5h10v3h-7v4H5v-2h2V8h3z"/>
+  <path fill="#87576e" d="M17 13h10v2h-3v4h-4v4h-3z"/>
 </svg>

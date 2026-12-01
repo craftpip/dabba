@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Apply the original app drawings in app_art, preserving approved references.
 
-This writes artwork only. Visual testing is reserved for the owner.
+This writes artwork only. The owner has authorized a readability review of Apps.
 """
 from pathlib import Path
 import json
@@ -29,7 +29,7 @@ def main():
  lines=['# Apps redraw','',
   'Owner requested all Apps drawings in the chunky style of Claude, Chrome, MĒDU and CS2. Obsidian is an additional established reference.',
   '', 'Use broad stair steps, quiet one-cell outlines, purposeful two-cell inner marks, compact shading and recognizable app-specific silhouettes. Larger steps do not mean globally thickening all shapes.',
-  '', 'Preserve existing names and aliases. Preserve approved references, Ubuntu Start and the NeoChat panel indicator. Leave the installed theme unchanged until installation is requested. The owner handles visual testing; do not run visual or automated tests for this rollout.',
+  '', 'Preserve existing names and aliases. Preserve approved references, Ubuntu Start and the NeoChat panel indicator. Leave the installed theme unchanged until installation is requested. The owner subsequently authorized a full visual and structural review of Apps only; run the normal icon checks for those fixes.',
   '', 'Original drawings are stored in `tools/app_art.py`; `python3 tools/redraw-apps.py` writes them. Before drawings and the complete scope are retained under `_preview/apps-redo-before/` and `_preview/apps-redo-scope.json`.',
   '', f'{sum(r["status"]=="redrawn" for r in report)} redrawn; {sum(r["status"]=="pending" for r in report)} remaining; {len(REFERENCES)} preserved.','', '| Icon | Status |','| --- | --- |']
  lines += [f'| `{r["key"]}` | {r["status"]} |' for r in report]

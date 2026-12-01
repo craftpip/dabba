@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>cervisia</title>
-  <path fill="#252633" d="M3 3h26v26H3z"/>
-  <path fill="#d56859" d="M4 4h11v10H4z"/>
-  <path fill="#b84a45" d="M17 4h11v10H17z"/>
-  <path fill="#c15a4f" d="M4 16h7v12H4z"/>
-  <path fill="#e08a6b" d="M13 16h15v12H13z"/>
+  <path fill="#252633" d="M3 3h12v12H3z"/>
+  <path fill="#252633" d="M17 3h12v12H17z"/>
+  <path fill="#252633" d="M3 17h9v12H3z"/>
+  <path fill="#252633" d="M14 17h15v12H14z"/>
+  <path fill="#d56859" d="M4 4h10v10H4z"/>
+  <path fill="#b84a45" d="M18 4h10v10H18z"/>
+  <path fill="#b84a45" d="M4 18h7v10H4z"/>
+  <path fill="#d56859" d="M15 18h13v10H15z"/>
 </svg>

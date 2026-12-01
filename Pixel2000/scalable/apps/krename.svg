@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>krename</title>
-  <path fill="#252633" d="M23 4h4v4h-2v3h-3v3h-3v3h-3v3h-3v3h-3v3H5v-5h3v-3h3v-3h3v-3h3V9h3V6h3z"/>
-  <path fill="#e6bd54" d="M22 6h3v2h-3v3h-3v3h-3v3h-3v3h-3v3H7v-2h3v-3h3v-3h3v-3h3V9h3z"/>
-  <path fill="#d98f86" d="M23 5h3v3H23z"/>
+  <path fill="#252633" d="M23 3h4v2h2v4h-2v3h-3v3h-3v3h-3v3h-3v3h-3v3H4v-7h3v-3h3v-3h3v-3h3V8h3V5h4z"/>
+  <path fill="#e6bd54" d="M22 6h4v3h-3v3h-3v3h-3v3h-3v3h-3v3H7v-3h3v-3h3v-3h3v-3h3V9h3z"/>
+  <path fill="#d98f86" d="M24 4h3v3H24z"/>
 </svg>

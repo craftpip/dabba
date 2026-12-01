@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kig</title>
-  <path fill="#252633" d="M3 3h26v26H3z"/>
-  <path fill="#e7e7de" d="M4 4h24v24H4z"/>
-  <path fill="#a4b3bb" d="M5 21h22v1H5z"/>
-  <path fill="#a4b3bb" d="M10 5h1v22H10z"/>
-  <path fill="#c39c58" d="M5 20h4v-4h4v-6h4V7h4v6h3v5h3v3h-5v-5h-3v-5h-2v3h-3v5h-4v4H5z"/>
+  <path fill="#a8b8c0" d="M7 5h1v21H7z"/>
+  <path fill="#a8b8c0" d="M7 23h22v1H7z"/>
+  <path fill="#252633" d="M5 3h2v25H5z"/>
+  <path fill="#252633" d="M5 26h24v2H5z"/>
+  <path fill="#c39c58" d="M8 21h4v-4h4v-7h4V6h3v8h3v7h3v3h-5v-7h-3v-5h-2v8h-4v4H8z"/>
   <path fill="#5c8ba2" d="M10 7h3v13h10v3H10z"/>
   <path fill="#c67965" d="M20 6h4v4H20z"/>
 </svg>

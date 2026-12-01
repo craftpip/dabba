@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>LibreOffice Math</title>
-  <path fill="#252633" d="M3 3h26v26H3z"/>
-  <path fill="#e7e7de" d="M4 4h24v24H4z"/>
-  <path fill="#a4b3bb" d="M5 21h22v1H5z"/>
-  <path fill="#a4b3bb" d="M10 5h1v22H10z"/>
-  <path fill="#be618b" d="M5 20h4v-4h4v-6h4V7h4v6h3v5h3v3h-5v-5h-3v-5h-2v3h-3v5h-4v4H5z"/>
+  <path fill="#252633" d="M7 2h14v2h2v2h2v2h2v22H5V4h2z"/>
+  <path fill="#f2f1e8" d="M7 3h13v6h6v20H6V5h1z"/>
+  <path fill="#ba648b" d="M20 3h1v2h2v2h2v2h-5z"/>
+  <path fill="#ba648b" d="M8 25h15v2H8z"/>
+  <path fill="#ba648b" d="M9 16h3v3h2v-8h2V9h8v3h-6v11h-6v-3H9z"/>
 </svg>
