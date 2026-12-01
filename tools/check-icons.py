@@ -39,6 +39,21 @@ LEGACY_OUTLINES = {
     # The existing Dolphin drawing follows the older 12-colors-plus-outline budget.
     "org.kde.dolphin.svg": "#272431",
 }
+# Letter paths in these two badge families must stay inside their label face.
+# A missing translation of absolute H coordinates once smeared the lettering
+# back to x=0 while still passing the generic whole-icon bounds check.
+BRAND_LABEL_START = {
+    **{name: 3 for name in '''AdobeAfterEffect AdobeAnimate AdobeAudition
+        AdobeBridge AdobeCharacterAnimator AdobeDreamweaver AdobeFlash
+        AdobeIllustrator AdobeIncopy AdobeIndesign AdobeLightroom
+        AdobeLightroomClassic AdobeMediaEncoder AdobePhotoshop AdobePremierePro
+        AdobePremiereRush AdobeXD'''.split()},
+    **{name: 4 for name in '''jetbrains-aqua jetbrains-clion jetbrains-datagrip
+        jetbrains-dataspell jetbrains-fleet jetbrains-gateway jetbrains-goland
+        jetbrains-idea jetbrains-mps jetbrains-phpstorm jetbrains-pycharm
+        jetbrains-rider jetbrains-rubymine jetbrains-rustrover
+        jetbrains-webstorm jetbrains-writerside'''.split()},
+}
 # Contexts KIconLoader understands. A directory with any other Context is
 # skipped by KDE, so its icons never load (Breeze files preferences/ under
 # Applications for this reason).
@@ -96,12 +111,14 @@ def check(path):
             raise ValueError(f"{dimension} must be an integer")
     points = []
     colors = set()
+    artwork_index = -1
     for element in root:
         tag = element.tag.removeprefix(SVG)
         if element.tag != SVG + tag or len(element):
             raise ValueError("expected a plain SVG title, path or rectangle")
         if tag == "title" and not element.attrib:
             continue
+        artwork_index += 1
         fill = element.get("fill", "").lower()
         if not FILL.fullmatch(fill):
             raise ValueError(f"{tag} requires a flat hex fill")
@@ -111,7 +128,13 @@ def check(path):
                 raise ValueError("unsupported fill-rule")
             data = element.get("d", "")
             if PATH_DATA.fullmatch(data):
-                points.extend(path_points(data))
+                part_points = list(path_points(data))
+                label_start = BRAND_LABEL_START.get(path.stem)
+                if label_start is not None and artwork_index >= label_start:
+                    if any(not (7 <= x <= 25 and 8 <= y <= 26)
+                           for x, y in part_points):
+                        raise ValueError("brand lettering escapes its label face; translate all absolute coordinates")
+                points.extend(part_points)
                 continue
             raise ValueError("path requires integer coordinates and M/h/v/H/V/z commands")
         if tag == "rect" and set(element.attrib) <= {"fill", "x", "y", "width", "height"}:

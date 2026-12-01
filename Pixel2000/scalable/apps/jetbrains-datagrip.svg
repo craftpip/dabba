@@ -4,7 +4,7 @@
   <path fill="#4fb7af" d="M4 4h24v9H17v7H4z"/>
   <path fill="#343545" d="M17 13h11v15H4v-8h13z"/>
   <path fill="#171923" d="M6 6h20v20H6z"/>
-  <path fill="#f2f1e8" d="M9 10h2v10H0zM11 10h2v2H2zM11 18h2v2H2zM13 12h2v6H4z"/>
-  <path fill="#f2f1e8" d="M16 12h2v6H0zM18 10h4v2H2zM18 18h4v2H2zM20 14h2v4H4zM18 14h2v2H2z"/>
+  <path fill="#f2f1e8" d="M9 10h2v10H9zM11 10h2v2H11zM11 18h2v2H11zM13 12h2v6H13z"/>
+  <path fill="#f2f1e8" d="M16 12h2v6H16zM18 10h4v2H18zM18 18h4v2H18zM20 14h2v4H20zM18 14h2v2H18z"/>
   <path fill="#f2f1e8" d="M9 23h8v2H9z"/>
 </svg>

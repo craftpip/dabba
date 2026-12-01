@@ -63,8 +63,15 @@ def lettering(text,color=PAPER,x=None,y=10):
  if x is None:x=(32-(len(text)*7-1))//2
  out=[]
  for i,ch in enumerate(text.upper()):
-  def move(m):return 'M'+str(int(m[1])+x+i*7)+' '+str(int(m[2])+y)
-  out.append(p(color,re.sub(r'M(-?\d+) (-?\d+)',move,FONT[ch])))
+  offset_x=x+i*7
+  def move(m):
+   if m[1] is not None:
+    return 'M'+str(int(m[1])+offset_x)+' '+str(int(m[2])+y)
+   axis=m[3]
+   return axis+str(int(m[4])+(offset_x if axis=='H' else y))
+  # Move every absolute coordinate, including the closing horizontal runs.
+  # Relative h/v commands already follow the moved origin.
+  out.append(p(color,re.sub(r'M(-?\d+) (-?\d+)|([HV])(-?\d+)',move,FONT[ch])))
  return out
 
 def mark(kind,color=PAPER):
