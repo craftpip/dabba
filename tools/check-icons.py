@@ -243,6 +243,10 @@ TILE_LOGOS = {
     # These rectangles are the functional game board, chalkboard or editor.
     "bovo", "fifteenpuzzle", "kfourinline", "ksudoku", "klines", "kblocks",
     "cantor", "kbruch", "kmenuedit",
+    # These apps edit an actual rectangular embroidery grid or symbol canvas.
+    "kxstitch", "symboleditor",
+    # A QR code card's light square is the code's meaningful quiet-zone field.
+    "org.kde.qrca",
     # Adobe's app logos are coloured squares with a two-letter mark.
     "AdobeAfterEffect", "AdobeAnimate", "AdobeAudition", "AdobeBridge",
     "AdobeCharacterAnimator", "AdobeDreamweaver", "AdobeFlash", "AdobeIllustrator",
@@ -314,6 +318,16 @@ def colour_cells(text):
 MAX_APP_COLOURS = 6
 # Different app purposes must not regress to exactly the same generic drawing.
 DISTINCT_APP_PURPOSES = (
+    ("filelight", "juk"),                 # disk usage chart versus audio disc
+    ("plasmavault", "kwalletmanager"),    # encrypted folder versus credential wallet
+    ("org.kde.qrca", "kamoso"),           # QR code scanner versus camera
+    ("kmines", "granatier"),              # spiked mine versus fused bomb
+    ("bomber", "granatier"),              # aircraft versus bomb
+    ("tools-report-bug", "driver-manager"), # insect report symbol versus processor
+    ("accessories-character-map", "keyboard-input-method"), # character table versus keyboard
+    ("kfontview", "accessories-text-editor"), # type inspection versus writing
+    ("korg-todo", "klipper"),             # task checklist versus clipboard history
+    ("kipi-panorama", "image-viewer"),    # wide panorama versus a single image
     ("preferences-desktop", "preferences-system"), # Display monitor versus system gear
     ("ktip", "activity-log-manager"),       # tip lightbulb versus history clock
     ("help-browser", "security-low"),      # lifebuoy versus security shield

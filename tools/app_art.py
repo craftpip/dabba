@@ -1079,3 +1079,212 @@ add('preferences-desktop',[
  p('#76b5d2','M6 6h12v2h-4v2h-4v3H6z'),
  p('#80a276','M6 17h4v-3h4v-3h4v4h4v2h4v3H6z'),
  r('#c4c9c9',13,24,6,3),r('#82949f',8,28,16,1)], 'Replace the generic gear with a clear CRT monitor, blue desktop screen and sturdy stand')
+# Semantic audit: app subjects must explain their actual purpose and identity.
+add('accessories-character-map',paper('#5f869d')+lettering('A',INK,x=8,y=10)+[
+ r('#5f869d',18,10,5,2),r('#5f869d',18,15,5,2),r('#5f869d',18,20,5,2)], 'Replace the keyboard with a character sheet and a prominent grid-drawn A')
+add('applications-education-language',[
+ p(INK,'M2 4h19v14h-7v4H8v-4H2zM14 13h16v15h-6v3h-4v-3h-6z'),
+ r('#6f9b91',3,5,17,12),r('#d9c18c',15,14,14,13)]+lettering('A',PAPER,x=8,y=6)+[
+ p(INK,'M18 17h9v2h-3v4h3v2h-4v-2h-3v2h-3v-2h3v-4h-2z')], 'Use two language speech panels instead of an address book')
+add('balena-etcher',[
+ p(INK,'M13 2h6v3h6v3h4v16h-5v3h-6v3h-5v-3H7v-3H2V8h5V5h6z'),
+ p('#91bb69','M14 3h4v3h6v3h4v14h-5v3h-6v3h-3v-3H8v-3H3V9h5V6h6z'),
+ p('#b7d38d','M14 4h4v3h6v3H17v3h-3v-3H4V9h5V7h5z'),
+ p('#4c8050','M17 14h5v-3h5v12h-5v3h-5z'),
+ p(PAPER,'M14 8h5v6h4v3h-5v7h-4v-7h-4v-3h4z')], 'Restore Etcher’s green cube and prominent flashing cue instead of a generic hard disk')
+add('usb-creator-kde',[
+ p(INK,'M11 2h12v9h4v18H7V11h4z'),r('#cbd3d5',12,3,10,10),r('#7c96a6',13,5,3,4),r('#7c96a6',18,5,3,4),
+ r('#6d99ad',8,12,18,16),r('#a4c7d0',10,14,6,12),
+ p('#7aad76','M21 16h6v3h3v8h-3v3h-7v-3h-3v-8h4z'),p(PAPER,'M23 19h2v3h3v2h-3v3h-2v-3h-3v-2h3z')], 'Use a USB stick with a create badge, matching the USB installer’s purpose')
+add('bomber',[
+ p(INK,'M4 9h8V4h7v5h4v3h6v3h2v5h-8v3h-4v6h-7v-6H8v-3H2v-7h2z'),
+ p('#bac8cd','M5 10h8V5h5v5h4v3h6v3h2v3h-8v3h-4v6h-5v-6H9v-3H3v-5h2z'),
+ p('#7a96a5','M14 6h3v8h6v3h-6v9h-3v-9H7v-3h7z'),
+ p('#ce795d','M2 12h4v7H2z')], 'Restore Bomber’s aircraft silhouette; leave the bomb metaphor to the bomb games')
+add('kmines',[
+ p(INK,'M11 6h10v3h3v3h3v9h-3v3h-3v3H11v-3H8v-3H5v-9h3V9h3zM14 2h4v4h-4zM14 27h4v3h-4zM1 14h4v4H1zM27 14h4v4h-4zM4 4h4v4H4zM24 4h4v4h-4zM4 24h4v4H4zM24 24h4v4h-4z'),
+ p('#798e96','M12 7h8v3h3v3h3v7h-3v3h-3v3h-8v-3H9v-3H6v-7h3v-3h3z'),
+ r('#b8d0d4',11,11,5,4),r('#425d68',16,16,5,5)], 'Use a spiked naval mine, not a fused cartoon bomb')
+add('kblackbox',[
+ p(INK,'M12 3h8v3h6v3h3v16h-6v3h-6v2h-7v-3H4V9h4V6h4z'),
+ p('#526c70','M13 4h6v3h6v3h3v14h-6v3h-6v2h-5v-3H5V10h4V7h4z'),
+ p('#8ea5a5','M13 5h6v3h6v3h-9v4h-3v-4H6V10h4V8h3z'),
+ p('#283f47','M17 16h4v-3h6v11h-6v3h-4z'),
+ p(PAPER,'M7 13h7v2h2v4h-3v3h-3v-4h3v-3H9v2H7zM10 24h3v3h-3z')], 'Restore the dark puzzle box and readable question mark')
+add('kfontview',[
+ p('#bacbd3','M4 2h22v7h-8v17h-7V9H4z'),p(INK,'M5 3h20v5h-8v17h-5V8H5z'),
+ p(INK,'M20 13h6v3h3v8h-4v3h-8v-3h-3v-7h3v-4h3z'),
+ p('#a6cbd7','M20 14h5v3h3v6h-4v3h-6v-3h-3v-5h3v-4h2z'),
+ p('#7796a5','M25 25h3v3h3v3h-4v-3h-2z')], 'Use a prominent type glyph and magnifying glass instead of an ordinary text document')
+add('preferences-desktop-font-installer',object_art('package')+lettering('A',INK,x=13,y=12), 'Put a large typeface A on the font package rather than drawing a generic page')
+add('plasmavault',[
+ p(INK,'M3 6h10v2h15v4h2v16H2V8h1z'),p('#91a2aa','M4 7h8v2h15v4H5v13H3V9h1z'),r('#637785',5,13,24,14),
+ p(PAPER,'M13 10h8v3h2v6h3v8H10v-8h2v-6h1zM15 13v6h5v-6z'),r(INK,17,21,2,4)], 'Use an encrypted folder with a padlock; retain the wallet only for Wallet Manager')
+add('knetattach smb4k',[
+ p(INK,'M3 4h10v2h15v4h2v13H2V6h1z'),p('#649ac1','M4 5h8v2h15v4H5v11H3V7h1z'),r('#8fb7cf',5,11,24,11),
+ r(INK,14,22,3,4),r(INK,6,26,20,2),r(INK,6,25,3,5),r(INK,23,25,3,5)], 'Use a network folder and connection bar rather than an abstract network tree')
+add('krdc',screen('#4e7c91')+[
+ p('#b4d7d8','M8 10h15v2H10v2H7v-2h1zM11 14h9v2h-9zM14 18h3v3h-3z')], 'Restore the remote desktop monitor and wireless connection cue')
+add('org.remmina.Remmina',disc('#7aa8bc','#527e98')+[
+ p(PAPER,'M10 5h12v3h4v4h2v10h-4v4H10v-3H6V11h4zM11 9v3H9v8h4v3h8v-3h3v-8h-3V9z'),
+ p('#4d9f80','M12 10h3v3h4v3h-4v3h-3v-3H9v-3h3z'),
+ p('#4e8cba','M20 17h3v3h3v3h-3v3h-3v-3h-4v-3h4z')], 'Restore Remmina’s blue and green opposing connection arrows inside its pale ring')
+add('filelight org.kde.filelight',disc('#59ad9b','#397d79')+[
+ p('#556674','M11 3h5v8h-5V8H7V6h4zM23 17h6v5h-3v4h-4v3h-6v-7h7z'),
+ p('#bcd5c1','M12 10h8v3h3v7h-3v3h-8v-3H9v-7h3z')], 'Restore the segmented disk-usage ring; remove the misleading shiny CD and hub')
+add('org.kde.kclock',disc('#519ac4','#34749f')+[
+ p(PAPER,'M15 7h2v8h6v2h-8z'),r('#df8c73',14,17,2,8)], 'Use the clock app’s blue clock face and hands rather than a stopwatch')
+add('org.kde.kongress',[
+ p(INK,'M12 2h8v3h3v6h-3v3h-8v-3H9V5h3zM8 15h16v4h4v5h-5v6H9v-6H4v-5h4z'),
+ p('#bad5df','M13 3h6v3h3v4h-3v3h-6v-3h-3V6h3z'),r('#bad5df',9,16,14,6),
+ r('#d7b373',5,20,22,4),r('#b88d50',10,24,12,5),r(INK,7,14,2,6),r(INK,8,13,5,2)], 'Use a conference speaker behind a lectern instead of an address book')
+add('org.kde.qrca',[
+ r(INK,3,3,9,9),r(PAPER,4,4,7,7),r(INK,6,6,3,3),
+ r(INK,20,3,9,9),r(PAPER,21,4,7,7),r(INK,23,6,3,3),
+ r(INK,3,20,9,9),r(PAPER,4,21,7,7),r(INK,6,23,3,3),
+ r(INK,15,4,2,5),r(INK,14,13,5,3),r(INK,4,15,6,2),r(INK,15,20,3,8),
+ r(INK,21,15,7,3),r(INK,22,22,6,6),r('#5ba6bc',19,18,3,3),r('#5ba6bc',25,19,3,2)], 'Make the QR scanner recognizable through three finder squares and clear code modules')
+add('org.pgadmin.pgadmin4',[
+ p(INK,'M9 2h15v3h5v17h-6v-6h-2v11h-3v4h-7v-5h4V16h-3v7H5V9H2V5h7z'),
+ p('#9fc0d0','M10 3h13v3h5v15h-4v-7h-4v12h-3v4h-5v-3h4V14h-5v8H6V8H3V6h7z'),
+ p('#4e83a6','M11 5h11v3h4v11h-2v-7h-6v13h-2V12H9v8H7V8h4z'),
+ r(PAPER,11,8,3,3),r(PAPER,20,8,3,3)], 'Restore pgAdmin’s blue elephant with broad ears and a distinct curled trunk')
+add('org.ppsspp.PPSSPP',[
+ p(INK,'M11 2h10v3h2v5h-3v3h-8v-3H9V5h2zM22 11h5v3h3v7h-3v2h-5v-3h-3v-7h3zM12 20h8v3h3v5h-3v3h-8v-3H9v-5h3zM4 11h6v3h3v7h-3v2H4v-3H1v-6h3z'),
+ p('#9ec5d5','M12 3h8v3h2v3h-3v3h-6V9h-3V6h2zM23 12h3v3h3v5h-3v2h-3v-3h-3v-5h3zM13 21h6v3h3v3h-3v3h-6v-3h-3v-3h3zM5 12h4v3h3v5H9v2H5v-3H2v-4h3z')], 'Use PPSSPP’s four distinct controller petals rather than six generic cross arms')
+add('plank',[
+ p(INK,'M12 2h8v8h-2v4h8v4h-8v6h5v-3h6v5h-4v3h-6v2h-6v-2H7v-3H3v-5h6v3h5v-6H6v-4h8v-4h-2zM15 5v3h2V5z'),
+ p('#9dbfd2','M13 3h6v6h-2v6h8v2h-8v8h7v-3h4v3h-4v3h-6v2h-4v-2H8v-3H4v-3h4v3h7v-8H7v-2h8V9h-2zM14 4v5h4V4z')], 'Restore Plank’s anchor identity; remove the invented sailing boat')
+add('plasma-media-center',screen('#3e83aa')+[
+ p(PAPER,'M13 10h3v2h3v2h3v3h-3v2h-3v2h-3z'),r('#d7b46b',6,23,18,1)], 'Use a playback screen for the media centre instead of a film-editor strip')
+add('preferences-desktop-screensaver',screen('#263c58',GOLD)+[
+ p(PAPER,'M13 8h5v3h-4v5h4v3h-6v-3H9v-5h4z'),r('#e3c477',22,10,3,3),r('#e3c477',6,17,3,3)], 'Use a monitor with a night-sky screensaver rather than a generic photo frame')
+add('preferences-desktop-tablet',[
+ r(INK,2,9,28,19),r('#8799a5',3,10,26,17),r('#354d60',6,12,18,12),r(PAPER,26,13,2,3),r(PAPER,26,20,2,3),
+ p(INK,'M23 2h5v5h-3v4h-3v4h-3v4h-5v-5h3v-4h3V6h3z'),
+ p('#dab064','M24 3h3v3h-3v4h-3v4h-3v4h-3v-3h3v-4h3V7h3z')], 'Restore a drawing tablet with a prominent stylus instead of a painting on a framed picture')
+add('kphotoalbum',[
+ r(INK,3,3,22,22),r('#9bb5c2',4,4,20,20),r(INK,7,7,22,22),r('#e8dbc0',8,8,20,20),r('#6eadd0',10,10,16,15),
+ r('#e2bf65',21,11,3,3),p('#76a679','M10 22h3v-4h4v-3h4v5h5v5H10z')], 'Use stacked photographs to distinguish the photo album from a single image viewer')
+add('photolayoutseditor',[
+ r(INK,2,4,28,25),r(PAPER,3,5,26,23),r('#6d9dbd',5,7,13,18),r('#8db5c8',20,7,7,8),r('#78a283',20,17,7,8),
+ p('#78a283','M5 21h3v-4h4v-3h3v6h3v5H5z')], 'Show an actual multi-photo layout instead of an ordinary photograph')
+add('kimagemapeditor',[
+ r(INK,2,4,28,25),r('#6eadd0',3,5,26,23),p('#75a779','M4 23h4v-5h5v-4h5v6h6v4h4v3H4z'),
+ p('#e7c56d','M9 9h14v2H11v9h12v-9h2v11H9z'),r(PAPER,7,7,5,5),r(PAPER,21,7,5,5),r(PAPER,21,19,5,5),r(PAPER,7,19,5,5)], 'Use a picture with a connected editable hotspot polygon instead of a paintbrush')
+add('kipi-dngconverter',[
+ r(INK,2,3,16,23),r('#e8e5d7',3,4,14,21),r('#639fc0',5,7,10,12),r(INK,17,8,13,22),r('#c47b70',18,9,11,20),
+ p('#e3bb65','M11 22h9v-4h3v3h3v4h-3v3h-3v-3h-9z')], 'Show a source image, converted output and direction arrow instead of an ordinary image viewer')
+add('kipi-expoblending',[
+ r(INK,2,5,16,21),r('#54748a',3,6,14,19),r(INK,8,3,16,23),r('#89a8b2',9,4,14,21),
+ r(INK,15,7,15,23),r('#d5cdad',16,8,13,21),
+ p('#8d9e77','M17 23h3v-5h3v3h5v7H17z')], 'Show three overlapping exposures with distinct flat brightness levels instead of a paintbrush')
+add('kipi-panorama',[
+ r(INK,1,8,30,19),r('#6b9fc0',2,9,28,17),r('#c7d7d8',10,9,2,17),r('#c7d7d8',20,9,2,17),
+ p('#c7ad6c','M2 23h4v-4h4v3h4v-4h5v3h4v-4h4v3h3v6H2z'),r('#e4cc8c',24,11,3,3)], 'Use a wide three-panel panoramic landscape instead of a standard photo frame')
+add('krename',[
+ r(INK,2,5,13,23),r(PAPER,3,6,11,21),r(INK,18,2,13,23),r(PAPER,19,3,11,21)]+lettering('A','#5f8fac',x=5,y=9)+lettering('B','#9b7960',x=22,y=6)+[
+ p('#d2aa5e','M10 24h13v-4h3v3h3v4h-3v3h-3v-4H10z')], 'Use A-to-B document naming to explain batch renaming instead of a pencil alone')
+add('partitionmanager',[
+ p(INK,'M7 2h18v4h3v20h2v4H2v-4h2V6h3z'),r('#b5c0ca',5,7,22,19),r('#dee3e3',3,26,26,3),
+ p(INK,'M11 5h10v3h4v12h-4v3H11v-3H7V8h4z'),r('#d1b367',9,8,7,12),r('#75a778',16,8,7,6),r('#6c9fbf',16,14,7,6)], 'Use a disk divided into coloured partitions instead of an undifferentiated hard drive')
+add('skanpage',[
+ p(INK,'M3 16h26v14H3zM8 2h15v4h3v17H6V4h2z'),r('#cad5d6',4,17,24,12),
+ p(PAPER,'M8 3h14v5h3v14H7V5h1z'),r('#6095b1',10,9,10,2),r('#6095b1',10,14,12,2),r('#6095b1',10,19,8,2),
+ r('#91a7b4',4,24,24,4),r('#78ac80',23,25,3,2)], 'Show a page entering a scanner rather than a text document alone')
+add('dragonplayer',[
+ p(INK,'M18 2h7v4h3v5h-3v5h-5v4h-7v3H5v-5h6v-3h4v-4h4V8h-4V5h3z'),
+ p('#468fc0','M19 3h5v4h3v3h-3v5h-5v4h-7v3H6v-3h6v-3h4v-4h4V7h-4V6h3z'),
+ p('#87bad3','M12 9h9v3h-7v3H8v-3h4z'),r(INK,2,25,28,5),r('#468fc0',3,26,26,3),
+ r('#c4d6dc',5,26,4,3),r('#c4d6dc',13,26,4,3),r('#c4d6dc',21,26,4,3)], 'Restore Dragon Player’s blue dragon and film base rather than a generic film strip')
+add('kaffeine',[
+ p(INK,'M3 6h22v3h6v12h-6v5H6v-4H3z'),r(PAPER,4,7,20,14),r('#c5c7bd',7,22,17,3),
+ p('#bfa584','M6 8h16v3h-3v3H9v-3H6z'),r('#8a603c',8,10,12,8),
+ p(PAPER,'M25 11h4v7h-4v-2h2v-3h-2z'),p(PAPER,'M12 11h3v2h3v3h-3v2h-3z'),r(INK,2,28,28,2)], 'Restore Kaffeine’s coffee cup with a clear play symbol')
+add('kmplayer',[
+ r(INK,4,3,24,27),r('#3a4b5c',5,4,22,25),
+ r('#cad6d9',6,6,3,4),r('#cad6d9',6,14,3,4),r('#cad6d9',6,22,3,4),r('#cad6d9',23,6,3,4),r('#cad6d9',23,14,3,4),r('#cad6d9',23,22,3,4),
+ p('#d1a35d','M14 8h4v5h5v3h-4v4h2v5h-3v-3h-4v3h-3v-5h2v-4H9v-3h5z')], 'Restore KMPlayer’s prominent star within its perforated film frame')
+add('kmymoney',disc('#c8cbd1','#9aa7ad')+[
+ p('#d5ac58','M11 5h10v3h4v4h2v8h-3v4h-4v3h-8v-3H8v-4H5v-8h3V8h3z')]+lettering('K',PAPER,x=13), 'Restore KMyMoney’s gold K coin rather than reusing a wallet')
+add('fr.free.Homebank',[
+ p(INK,'M13 2h6v4h5v4h5v5h-3v15H6V15H3v-5h5V6h5z'),
+ p('#c8aa6b','M14 3h4v4h5v4h5v3h-3v15H7V14H4v-3h5V7h5z'),
+ p('#e3d8b5','M10 14h12v12H10z'),r('#709d8c',14,15,4,11),r(INK,7,27,18,2)], 'Use a recognizable home-bank building rather than the shared wallet silhouette')
+add('org.gnucash.GnuCash',[
+ p(INK,'M2 4h21v5h7v21H7v-4H2z'),r('#a5b9c0',3,5,19,20),r('#e8e5d7',8,10,21,19),
+ r('#668e9c',10,13,13,2),r('#668e9c',10,18,8,2),r('#668e9c',10,24,16,2),
+ p('#d6b46b','M23 15h5v3h3v8h-3v3h-5v-3h-3v-8h3z'),r('#8b7446',24,19,3,6)], 'Use the accounting application’s check register and coin instead of a spreadsheet grid')
+add('kontact',object_art('calendar','#c2925f')+[
+ r(INK,9,17,21,13),r(PAPER,10,18,19,11),p('#5c97b7','M11 19h17v3h-4v3h-8v-3h-5z')], 'Show calendar and mail together to explain the Kontact personal-information suite')
+for key,c in [('korg-todo','#6c9f7b'),('zanshin','#6b9ba8')]:
+ add(key,object_art('clipboard',c)+[
+ p(c,'M10 12h2v3h3v-3h3V9h3v5h-3v3h-3v3h-3v-2h-2z'),r(c,10,23,12,2)], 'Make the task checklist explicit with a large check instead of ordinary text lines')
+add('korgac',object_art('calendar','#c2925f')+[
+ p('#d8b764','M20 14h5v3h3v6h2v3H16v-3h2v-6h2z'),r(INK,21,28,4,2)], 'Use an appointment calendar with a reminder bell instead of a plain clipboard')
+add('kstars',[
+ p(INK,'M7 2h8v3h4v3h4v3h5v8h-5v3h-7v-3h-4v-3H8v-3H3V6h4z'),
+ p('#aebfc9','M8 3h6v3h4v3h4v3h5v6h-5v3h-5v-3h-4v-3H9v-3H4V7h4z'),
+ p('#526e87','M12 8h5v3h4v3h5v4h-5v2h-3v-3h-4v-3h-3z'),r('#d1e3e3',5,7,5,4),
+ p(INK,'M16 19h3v4h4v7h-3v-6h-4v6h-3v-6h-3v6H7v-7h6v-3h3z')], 'Restore the astronomy telescope rather than a generic star on a screen')
+add('ktimetracker',disc('#c8d4d8','#879fae')+[
+ p('#6caf7b','M16 4h6v3h4v5h2v5H16z'),p(INK,'M15 8h2v8h7v2h-9z')], 'Use an elapsed-time sector and clock hands to distinguish time tracking from a generic clock')
+add('kwave',[
+ p(INK,'M3 14h5v-4h4v9h3V6h4v18h3V12h4v5h4v5h-7v6h-7V14h-1v10H8v-7H3z'),
+ p('#78af83','M4 15h5v-4h2v9h5V7h2v18h5V13h2v5h4v3h-7v6h-5V13h-3v10H9v-7H4z')], 'Use the audio editor’s green sound wave instead of a loudspeaker cabinet')
+add('kxstitch',[
+ r(INK,3,3,26,26),r('#ddd9cc',4,4,24,24),r('#acb6b4',11,4,2,24),r('#acb6b4',20,4,2,24),r('#acb6b4',4,11,24,2),r('#acb6b4',4,20,24,2),
+ p('#b76965','M8 7h3v3h3v3h-3v3H8v-3H5v-3h3zM20 18h3v3h3v3h-3v3h-3v-3h-3v-3h3z'),
+ p(INK,'M23 2h3v8h-3v5h-3v5h-3v-5h3v-5h3z')], 'Use stitched crosses on fabric and a needle rather than a painted landscape')
+add('symboleditor',[
+ r(INK,3,3,26,26),r('#4b5b62',4,4,24,24),r(PAPER,7,7,7,7),r('#4b5b62',9,9,3,3),
+ p(PAPER,'M20 6h2v3h3v2h-3v3h-2v-3h-3V9h3z'),r(PAPER,7,20,7,2),r(PAPER,10,17,2,8),
+ p(PAPER,'M19 18h5v2h2v4h-2v2h-5v-2h-2v-4h2zM20 20v4h3v-4z')], 'Restore the embroidery-symbol editor’s four clear symbols instead of a paintbrush picture')
+add('net.pcsx2.PCSX2',tile('#536d9d','#374b75')+lettering('PS2',PAPER), 'Use the recognizable PS2 identity rather than the ambiguous P2 abbreviation')
+add('sweeper',[
+ p(INK,'M12 2h9v4h4v4h4v7H17v-5h3V9h-5v4H8V7h4zM25 18h5v7h-5v5H14V18h5v5h5v-5zM2 12h11v5H8v6h5v7H5v-5H2z'),
+ p('#bd6d63','M13 3h7v4h4v4h4v5H18v-3h3V8h-7v4H9V8h4zM26 19h3v5h-5v5h-9V19h3v5h7v-5zM3 13h9v3H7v8h5v5H6v-5H3z')], 'Restore three separated recycling arrows rather than a generic cross-like block')
+# The report-bug symbol is an actual insect, not a processor chip.
+def bug_art(c):
+ return [p(INK,'M11 3h10v4h3v5h5v3h-5v5h5v3h-5v5h-4v3h-8v-3H8v-5H3v-3h5v-5H3v-3h5V7h3z'),
+ p(c,'M12 4h8v4h3v18h-4v4h-6v-4H9V8h3z'),r(INK,15,12,2,16),r(PAPER,12,7,2,3),r(PAPER,18,7,2,3)]
+add('tools-report-bug',bug_art('#b86b62'), 'Use an unmistakable bug with legs, head and wing split instead of a chip')
+add('crash-report',paper('#ad6b65')+[
+ p('#ad6b65','M17 7h3v5h-3v4h4v3h-4v7h-3v-9h-3v-4h4V9h2z')], 'Use a visibly fractured report page to convey a crash instead of a generic chip')
+add('utilities-energy-monitor',disc('#579c83','#37735f')+[
+ p('#97bd7b','M4 18h7v-3h5v4h4v3h8v3h-8v-3h-5v-3h-4v3H4z'),
+ p(PAPER,'M17 5h5v7h4v3h-5v8h-4v-8h-4v-3h4z')], 'Restore the energy monitor’s power bolt and usage wave rather than a generic plot')
+add('utilities-log-viewer',[
+ r(INK,2,3,28,27),r('#738b99',3,4,26,25),r('#304551',5,8,22,19),r('#c0d1d3',4,5,23,2),
+ r('#b96c66',7,10,4,4),r('#72a6bf',7,17,4,4),r('#86ae7b',7,24,4,2),
+ r('#c0d1d3',14,11,10,2),r('#c0d1d3',14,18,8,2),r('#c0d1d3',14,24,11,2)], 'Restore a log window with distinct severity entries instead of a clipboard')
+add('org.kde.dolphin',[
+ p(INK,'M3 5h10v3h15v4h2v16H2V7h1z'),p('#3d83b7','M4 6h8v3h15v4H5v13H3V8h1z'),
+ r('#6fa8d0',5,13,24,14),r('#c5dce3',6,11,22,2),
+ p('#a7ccdf','M11 20h3v-3h9v2h4v3h-6v2h-4v2h-5v-3H8v-3h3z')], 'Restore Dolphin’s blue folder and dolphin motif; leave the generic file-manager folder manila')
+# Keep the revised symbols readable and directional at small sizes.
+replace_colours('usb-creator-kde',{'#a4c7d0':'#cbd3d5'})
+replace_colours('utilities-log-viewer',{'#738b99':'#c0d1d3'})
+ART['kimagemapeditor'] += [r('#6eadd0',8,18,1,1)]
+for key,c in [('korg-todo','#6c9f7b'),('zanshin','#6b9ba8')]:
+ add(key,object_art('clipboard',c)[:5]+[
+ p(c,'M9 15h3v3h3v-3h3v-3h3V9h3v5h-3v3h-3v3h-3v3h-3v-3H9z')], 'Put an unambiguous stepped check on a clear checklist canvas')
+for key in ['knetattach','smb4k']:
+ ART[key] += [r(INK,3,24,8,7),r(INK,22,24,8,7),r('#8fb7cf',4,25,6,5),r('#8fb7cf',23,25,6,5)]
+add('org.remmina.Remmina',disc('#7aa8bc','#527e98')+[
+ p(PAPER,'M11 5h10v3h4v4h2v9h-4v4H11v-3H7V11h4z'),
+ p('#4d9f80','M10 9h5V6h3v3h3v3h3v3h-9v-3h-5z'),
+ p('#4e8cba','M22 18h-5v-3h-3v3h-3v3H8v3h9v-3h5z')], 'Restore clear blue and green arrows pointing in opposite directions on a pale connection field')
+for key in ['balena-etcher','utilities-energy-monitor']:
+ ART[key]=[part for part in ART[key] if not part.startswith('<path fill="'+PAPER+'"')]
+ ART[key] += [p(PAPER,'M17 7h5v4h-3v4h4v3h-4v4h-3v4h-3v-7h-3v-3h3v-4h4z')]
+add('plank',[
+ p(INK,'M12 2h8v8h-2v4h6v4h-6v8h4v-3h2v-5h5v8h-4v3h-7v2h-4v-2H7v-3H3v-8h5v5h2v3h4v-8H8v-4h6v-4h-2z'),
+ p('#9dbfd2','M13 3h6v6h-2v6h6v2h-6v11h5v-3h3v-6h3v6h-4v3h-7v2h-2v-2H8v-3H4v-6h3v6h3v3h5V17H9v-2h6V9h-2z'),r(INK,15,5,2,2)], 'Restore Plank’s anchor with a visible ring, crossbar and two upturned flukes')
+# QR modules need the code's light quiet-zone field to stay readable on black.
+ART['org.kde.qrca']=[r(INK,1,1,30,30),r(PAPER,2,2,28,28)]+ART['org.kde.qrca']
+WHY['org.kde.qrca']='Draw a QR code card with three clear finder squares and its meaningful light quiet-zone field, not a camera'
+# Keep the insect's three pairs of legs visible against dark backgrounds.
+ART['tools-report-bug'] += [r('#b86b62',4,11,7,2),r('#b86b62',4,18,7,2),r('#b86b62',4,25,7,2),r('#b86b62',21,11,7,2),r('#b86b62',21,18,7,2),r('#b86b62',21,25,7,2)]
+WHY['usb-creator-kde']='Replace the generic hard disk with a USB stick and a clear create badge'
+WHY['utilities-log-viewer']='Replace the clipboard with a log window containing distinct severity entries'

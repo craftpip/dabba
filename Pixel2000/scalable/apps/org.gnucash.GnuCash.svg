@@ -1,12 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>org.gnucash.GnuCash</title>
-  <path fill="#252633" d="M7 2h14v2h2v2h2v2h2v22H5V4h2z"/>
-  <path fill="#f2f1e8" d="M7 3h13v6h6v20H6V5h1z"/>
-  <path fill="#9ca67a" d="M20 3h1v2h2v2h2v2h-5z"/>
-  <path fill="#9ca67a" d="M8 25h15v2H8z"/>
-  <path fill="#9ca67a" d="M9 10h14v13H9z"/>
-  <path fill="#cfe1c5" d="M11 12h4v3H11z"/>
-  <path fill="#cfe1c5" d="M17 12h4v3H17z"/>
-  <path fill="#cfe1c5" d="M11 17h4v4H11z"/>
-  <path fill="#cfe1c5" d="M17 17h4v4H17z"/>
+  <path fill="#252633" d="M2 4h21v5h7v21H7v-4H2z"/>
+  <path fill="#a5b9c0" d="M3 5h19v20H3z"/>
+  <path fill="#e8e5d7" d="M8 10h21v19H8z"/>
+  <path fill="#668e9c" d="M10 13h13v2H10z"/>
+  <path fill="#668e9c" d="M10 18h8v2H10z"/>
+  <path fill="#668e9c" d="M10 24h16v2H10z"/>
+  <path fill="#d6b46b" d="M23 15h5v3h3v8h-3v3h-5v-3h-3v-8h3z"/>
+  <path fill="#8b7446" d="M24 19h3v6H24z"/>
 </svg>

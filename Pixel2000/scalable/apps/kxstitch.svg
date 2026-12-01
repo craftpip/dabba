@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kxstitch</title>
-  <path fill="#252633" d="M2 4h28v25H2z"/>
-  <path fill="#d8caa7" d="M3 5h26v23H3z"/>
-  <path fill="#8bc6dd" d="M5 7h22v18H5z"/>
-  <path fill="#ebca61" d="M20 9h4v4H20z"/>
-  <path fill="#b96f70" d="M5 21h3v-4h4v-4h4v5h4v3h7v4H5z"/>
-  <path fill="#d8caa7" d="M3 26h26v2H3z"/>
-  <path fill="#b36555" d="M22 15h4v3h-3v3h-3v3h-3v3h-4v-4h3v-3h3v-3h3z"/>
+  <path fill="#252633" d="M3 3h26v26H3z"/>
+  <path fill="#ddd9cc" d="M4 4h24v24H4z"/>
+  <path fill="#acb6b4" d="M11 4h2v24H11z"/>
+  <path fill="#acb6b4" d="M20 4h2v24H20z"/>
+  <path fill="#acb6b4" d="M4 11h24v2H4z"/>
+  <path fill="#acb6b4" d="M4 20h24v2H4z"/>
+  <path fill="#b76965" d="M8 7h3v3h3v3h-3v3H8v-3H5v-3h3zM20 18h3v3h3v3h-3v3h-3v-3h-3v-3h3z"/>
+  <path fill="#252633" d="M23 2h3v8h-3v5h-3v5h-3v-5h3v-5h3z"/>
 </svg>

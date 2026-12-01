@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kipi-dngconverter</title>
-  <path fill="#252633" d="M2 4h28v25H2z"/>
-  <path fill="#d8caa7" d="M3 5h26v23H3z"/>
-  <path fill="#8bc6dd" d="M5 7h22v18H5z"/>
-  <path fill="#ebca61" d="M20 9h4v4H20z"/>
-  <path fill="#b36977" d="M5 21h3v-4h4v-4h4v5h4v3h7v4H5z"/>
-  <path fill="#a78755" d="M3 26h26v2H3z"/>
+  <path fill="#252633" d="M2 3h16v23H2z"/>
+  <path fill="#e8e5d7" d="M3 4h14v21H3z"/>
+  <path fill="#639fc0" d="M5 7h10v12H5z"/>
+  <path fill="#252633" d="M17 8h13v22H17z"/>
+  <path fill="#c47b70" d="M18 9h11v20H18z"/>
+  <path fill="#e3bb65" d="M11 22h9v-4h3v3h3v4h-3v3h-3v-3h-9z"/>
 </svg>

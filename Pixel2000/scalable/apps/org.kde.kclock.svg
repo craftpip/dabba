@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>Clock</title>
-  <path fill="#252633" d="M12 1h8v4H12z"/>
-  <path fill="#252633" d="M15 5h2v3H15z"/>
-  <path fill="#252633" d="M10 7h12v3h4v4h2v10h-3v4h-5v3h-8v-3H7v-4H4V14h2v-4h4z"/>
-  <path fill="#a9bdc6" d="M11 8h10v3h4v4h2v8h-3v4h-5v3h-6v-3H8v-4H5v-8h2v-4h4z"/>
-  <path fill="#304c5e" d="M10 13h12v12H10z"/>
-  <path fill="#4c9cab" d="M15 14h2v7H15z"/>
-  <path fill="#4c9cab" d="M17 19h4v2H17z"/>
+  <path fill="#252633" d="M10 2h12v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H10v-2H6v-2H4v-4H2V10h2V6h2V4h4z"/>
+  <path fill="#519ac4" d="M11 3h10v1H11zM10 4h12v1H10zM7 5h18v1H7zM6 6h20v1H6zM5 7h22v3H5zM4 10h24v1H4zM3 11h26v10H3zM4 21h24v1H4zM5 22h22v3H5zM6 25h20v1H6zM7 26h18v1H7zM10 27h12v1H10zM11 28h10v1H11z"/>
+  <path fill="#34749f" d="M27 18h2v3h-1v1h-1v3h-1v1h-1v1h-3v1h-1v1H11v-1h-1v-1h11v-2h3v-3h3z"/>
+  <path fill="#f2f1e8" d="M15 7h2v8h6v2h-8z"/>
+  <path fill="#df8c73" d="M14 17h2v8H14z"/>
 </svg>

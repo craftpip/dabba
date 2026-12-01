@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kwave</title>
-  <path fill="#252633" d="M5 3h22v27H5z"/>
-  <path fill="#46535e" d="M6 4h20v25H6z"/>
-  <path fill="#aebcc8" d="M11 8h10v3h3v11h-3v4H11v-4H8V11h3z"/>
-  <path fill="#293b4a" d="M12 11h8v2h2v8h-2v3h-8v-3h-2v-8h2z"/>
-  <path fill="#62a993" d="M13 14h6v7H13z"/>
+  <path fill="#252633" d="M3 14h5v-4h4v9h3V6h4v18h3V12h4v5h4v5h-7v6h-7V14h-1v10H8v-7H3z"/>
+  <path fill="#78af83" d="M4 15h5v-4h2v9h5V7h2v18h5V13h2v5h4v3h-7v6h-5V13h-3v10H9v-7H4z"/>
 </svg>

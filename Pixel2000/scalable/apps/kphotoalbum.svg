@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kphotoalbum</title>
-  <path fill="#252633" d="M2 4h28v25H2z"/>
-  <path fill="#d8caa7" d="M3 5h26v23H3z"/>
-  <path fill="#8bc6dd" d="M5 7h22v18H5z"/>
-  <path fill="#ebca61" d="M20 9h4v4H20z"/>
-  <path fill="#d2ab67" d="M5 21h3v-4h4v-4h4v5h4v3h7v4H5z"/>
-  <path fill="#a78755" d="M3 26h26v2H3z"/>
+  <path fill="#252633" d="M3 3h22v22H3z"/>
+  <path fill="#9bb5c2" d="M4 4h20v20H4z"/>
+  <path fill="#252633" d="M7 7h22v22H7z"/>
+  <path fill="#e8dbc0" d="M8 8h20v20H8z"/>
+  <path fill="#6eadd0" d="M10 10h16v15H10z"/>
+  <path fill="#e2bf65" d="M21 11h3v3H21z"/>
+  <path fill="#76a679" d="M10 22h3v-4h4v-3h4v5h5v5H10z"/>
 </svg>

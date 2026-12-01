@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>filelight</title>
   <path fill="#252633" d="M10 2h12v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H10v-2H6v-2H4v-4H2V10h2V6h2V4h4z"/>
-  <path fill="#c7cdd5" d="M11 3h10v1H11zM10 4h12v1H10zM7 5h18v1H7zM6 6h20v1H6zM5 7h22v3H5zM4 10h24v1H4zM3 11h26v10H3zM4 21h24v1H4zM5 22h22v3H5zM6 25h20v1H6zM7 26h18v1H7zM10 27h12v1H10zM11 28h10v1H11z"/>
-  <path fill="#94a6b5" d="M27 18h2v3h-1v1h-1v3h-1v1h-1v1h-3v1h-1v1H11v-1h-1v-1h11v-2h3v-3h3z"/>
-  <path fill="#e8e9df" d="M10 5h7v8H8v-3h2z"/>
-  <path fill="#a7bfd3" d="M20 17h7v5h-3v3h-4z"/>
-  <path fill="#252633" d="M12 12h8v8H12z"/>
-  <path fill="#eef0eb" d="M14 14h4v4H14z"/>
+  <path fill="#59ad9b" d="M11 3h10v1H11zM10 4h12v1H10zM7 5h18v1H7zM6 6h20v1H6zM5 7h22v3H5zM4 10h24v1H4zM3 11h26v10H3zM4 21h24v1H4zM5 22h22v3H5zM6 25h20v1H6zM7 26h18v1H7zM10 27h12v1H10zM11 28h10v1H11z"/>
+  <path fill="#397d79" d="M27 18h2v3h-1v1h-1v3h-1v1h-1v1h-3v1h-1v1H11v-1h-1v-1h11v-2h3v-3h3z"/>
+  <path fill="#556674" d="M11 3h5v8h-5V8H7V6h4zM23 17h6v5h-3v4h-4v3h-6v-7h7z"/>
+  <path fill="#bcd5c1" d="M12 10h8v3h3v7h-3v3h-8v-3H9v-7h3z"/>
 </svg>

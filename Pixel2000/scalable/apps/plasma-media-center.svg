@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>plasma-media-center</title>
-  <path fill="#252633" d="M5 5h22v22H5zM7 8v3h3V8zM7 14v3h3v-3zM7 20v3h3v-3zM22 8v3h3V8zM22 14v3h3v-3zM22 20v3h3v-3zM12 8v15h8V8z"/>
-  <path fill="#566e82" d="M11 7h10v18H11z"/>
-  <path fill="#5598ba" d="M13 10h3v3h3v4h-3v3h-3z"/>
-  <path fill="#c2cdd3" d="M7 8h2v3H7z"/>
-  <path fill="#c2cdd3" d="M7 15h2v3H7z"/>
-  <path fill="#c2cdd3" d="M23 8h2v3H23z"/>
-  <path fill="#c2cdd3" d="M23 15h2v3H23z"/>
+  <path fill="#252633" d="M2 5h28v20H2z"/>
+  <path fill="#bbc4ce" d="M3 6h26v18H3z"/>
+  <path fill="#3e83aa" d="M5 8h22v14H5z"/>
+  <path fill="#252633" d="M12 25h8v3H12z"/>
+  <path fill="#252633" d="M8 28h16v2H8z"/>
+  <path fill="#378fd0" d="M25 23h2v1H25z"/>
+  <path fill="#f2f1e8" d="M13 10h3v2h3v2h3v3h-3v2h-3v2h-3z"/>
+  <path fill="#d7b46b" d="M6 23h18v1H6z"/>
 </svg>

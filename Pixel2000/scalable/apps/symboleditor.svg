@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>symboleditor</title>
-  <path fill="#252633" d="M2 4h28v25H2z"/>
-  <path fill="#d8caa7" d="M3 5h26v23H3z"/>
-  <path fill="#8bc6dd" d="M5 7h22v18H5z"/>
-  <path fill="#ebca61" d="M20 9h4v4H20z"/>
-  <path fill="#89aa9a" d="M5 21h3v-4h4v-4h4v5h4v3h7v4H5z"/>
-  <path fill="#d8caa7" d="M3 26h26v2H3z"/>
-  <path fill="#b36555" d="M22 15h4v3h-3v3h-3v3h-3v3h-4v-4h3v-3h3v-3h3z"/>
+  <path fill="#252633" d="M3 3h26v26H3z"/>
+  <path fill="#4b5b62" d="M4 4h24v24H4z"/>
+  <path fill="#f2f1e8" d="M7 7h7v7H7z"/>
+  <path fill="#4b5b62" d="M9 9h3v3H9z"/>
+  <path fill="#f2f1e8" d="M20 6h2v3h3v2h-3v3h-2v-3h-3V9h3z"/>
+  <path fill="#f2f1e8" d="M7 20h7v2H7z"/>
+  <path fill="#f2f1e8" d="M10 17h2v8H10z"/>
+  <path fill="#f2f1e8" d="M19 18h5v2h2v4h-2v2h-5v-2h-2v-4h2zM20 20v4h3v-4z"/>
 </svg>

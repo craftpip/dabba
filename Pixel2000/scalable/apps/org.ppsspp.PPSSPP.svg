@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>PPSSPP</title>
-  <path fill="#252633" d="M13 2h6v7h4V5h6v9h-6v4h6v9h-6v-4h-4v7h-6v-7H9v4H3v-9h6v-4H3V5h6v4h4z"/>
-  <path fill="#8cbdd0" d="M14 3h4v9h-4zM4 7h4v3h4v4H4zM20 10h4V7h4v7h-8zM4 19h8v4H8v3H4zM20 19h8v7h-4v-3h-4zM14 20h4v9h-4z"/>
+  <path fill="#252633" d="M11 2h10v3h2v5h-3v3h-8v-3H9V5h2zM22 11h5v3h3v7h-3v2h-5v-3h-3v-7h3zM12 20h8v3h3v5h-3v3h-8v-3H9v-5h3zM4 11h6v3h3v7h-3v2H4v-3H1v-6h3z"/>
+  <path fill="#9ec5d5" d="M12 3h8v3h2v3h-3v3h-6V9h-3V6h2zM23 12h3v3h3v5h-3v2h-3v-3h-3v-5h3zM13 21h6v3h3v3h-3v3h-6v-3h-3v-3h3zM5 12h4v3h3v5H9v2H5v-3H2v-4h3z"/>
 </svg>

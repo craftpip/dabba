@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>Dolphin</title>
-  <path fill="#252633" d="M3 6h10v2h15v3h2v16H2V8h1z"/>
-  <path fill="#6ba0ca" d="M4 7h8v2h15v3H5v13H3V9h1z"/>
-  <path fill="#f2d68a" d="M6 12h23v14H4V14h2z"/>
-  <path fill="#bd8c42" d="M4 24h25v2H4z"/>
+  <path fill="#252633" d="M3 5h10v3h15v4h2v16H2V7h1z"/>
+  <path fill="#3d83b7" d="M4 6h8v3h15v4H5v13H3V8h1z"/>
+  <path fill="#6fa8d0" d="M5 13h24v14H5z"/>
+  <path fill="#c5dce3" d="M6 11h22v2H6z"/>
+  <path fill="#a7ccdf" d="M11 20h3v-3h9v2h4v3h-6v2h-4v2h-5v-3H8v-3h3z"/>
 </svg>

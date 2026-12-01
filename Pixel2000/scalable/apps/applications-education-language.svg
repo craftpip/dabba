@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>applications-education-language</title>
-  <path fill="#252633" d="M5 2h23v28H5z"/>
-  <path fill="#caa165" d="M6 3h21v26H6z"/>
-  <path fill="#e8d5b3" d="M9 5h15v22H9z"/>
-  <path fill="#806847" d="M7 3h2v26H7z"/>
-  <path fill="#d1a765" d="M25 7h3v4H25z"/>
-  <path fill="#d1a765" d="M25 16h3v4H25z"/>
-  <path fill="#d1a765" d="M13 8h7v6H13z"/>
-  <path fill="#d1a765" d="M12 17h9v3h2v4H10v-4h2z"/>
+  <path fill="#252633" d="M2 4h19v14h-7v4H8v-4H2zM14 13h16v15h-6v3h-4v-3h-6z"/>
+  <path fill="#6f9b91" d="M3 5h17v12H3z"/>
+  <path fill="#d9c18c" d="M15 14h14v13H15z"/>
+  <path fill="#f2f1e8" d="M8 8h2v8H8zM10 6h2v2H10zM12 8h2v8H12zM10 10h2v2H10z"/>
+  <path fill="#252633" d="M18 17h9v2h-3v4h3v2h-4v-2h-3v2h-3v-2h3v-4h-2z"/>
 </svg>

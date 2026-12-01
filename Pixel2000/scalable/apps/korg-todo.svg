@@ -5,7 +5,5 @@
   <path fill="#f2f1e8" d="M7 9h18v18H7z"/>
   <path fill="#7b6a54" d="M9 3h14v6H9z"/>
   <path fill="#d5d3c7" d="M13 3h6v3H13z"/>
-  <path fill="#6c9f7b" d="M10 13h12v2H10z"/>
-  <path fill="#6c9f7b" d="M10 18h9v2H10z"/>
-  <path fill="#6c9f7b" d="M10 23h11v2H10z"/>
+  <path fill="#6c9f7b" d="M9 15h3v3h3v-3h3v-3h3V9h3v5h-3v3h-3v3h-3v3h-3v-3H9z"/>
 </svg>

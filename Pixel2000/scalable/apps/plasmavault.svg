@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>plasmavault</title>
-  <path fill="#252633" d="M5 5h20v4h4v19H3V8h2z"/>
-  <path fill="#b6854f" d="M5 6h19v4H5z"/>
-  <path fill="#c9975e" d="M4 10h24v17H4z"/>
-  <path fill="#986b40" d="M5 24h22v2H5z"/>
-  <path fill="#252633" d="M19 14h10v9H19z"/>
-  <path fill="#d9b471" d="M20 15h8v7H20z"/>
-  <path fill="#e5d9a2" d="M22 17h3v3H22z"/>
+  <path fill="#252633" d="M3 6h10v2h15v4h2v16H2V8h1z"/>
+  <path fill="#91a2aa" d="M4 7h8v2h15v4H5v13H3V9h1z"/>
+  <path fill="#637785" d="M5 13h24v14H5z"/>
+  <path fill="#f2f1e8" d="M13 10h8v3h2v6h3v8H10v-8h2v-6h1zM15 13v6h5v-6z"/>
+  <path fill="#252633" d="M17 21h2v4H17z"/>
 </svg>

@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>KDE Partition Manager</title>
-  <path fill="#252633" d="M7 4h18v5h3v5h2v15H2V14h2V9h3z"/>
-  <path fill="#b5c0ca" d="M8 5h16v5h3v5h2v13H3V15h2v-5h3z"/>
-  <path fill="#dee3e3" d="M5 17h22v8H5z"/>
-  <path fill="#657785" d="M5 25h22v2H5z"/>
-  <path fill="#83a97a" d="M7 20h3v3H7z"/>
-  <path fill="#455361" d="M23 20h3v3H23z"/>
+  <path fill="#252633" d="M7 2h18v4h3v20h2v4H2v-4h2V6h3z"/>
+  <path fill="#b5c0ca" d="M5 7h22v19H5z"/>
+  <path fill="#dee3e3" d="M3 26h26v3H3z"/>
+  <path fill="#252633" d="M11 5h10v3h4v12h-4v3H11v-3H7V8h4z"/>
+  <path fill="#d1b367" d="M9 8h7v12H9z"/>
+  <path fill="#75a778" d="M16 8h7v6H16z"/>
+  <path fill="#6c9fbf" d="M16 14h7v6H16z"/>
 </svg>

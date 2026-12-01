@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>KSystemLog</title>
-  <path fill="#252633" d="M8 3h5V1h6v2h5v3h4v24H4V6h4z"/>
-  <path fill="#b69766" d="M5 7h22v22H5z"/>
-  <path fill="#f2f1e8" d="M7 9h18v18H7z"/>
-  <path fill="#7b6a54" d="M9 3h14v6H9z"/>
-  <path fill="#d5d3c7" d="M13 3h6v3H13z"/>
-  <path fill="#667f91" d="M10 13h12v2H10z"/>
-  <path fill="#667f91" d="M10 18h9v2H10z"/>
-  <path fill="#667f91" d="M10 23h11v2H10z"/>
+  <path fill="#252633" d="M2 3h28v27H2z"/>
+  <path fill="#c0d1d3" d="M3 4h26v25H3z"/>
+  <path fill="#304551" d="M5 8h22v19H5z"/>
+  <path fill="#c0d1d3" d="M4 5h23v2H4z"/>
+  <path fill="#b96c66" d="M7 10h4v4H7z"/>
+  <path fill="#72a6bf" d="M7 17h4v4H7z"/>
+  <path fill="#86ae7b" d="M7 24h4v2H7z"/>
+  <path fill="#c0d1d3" d="M14 11h10v2H14z"/>
+  <path fill="#c0d1d3" d="M14 18h8v2H14z"/>
+  <path fill="#c0d1d3" d="M14 24h11v2H14z"/>
 </svg>

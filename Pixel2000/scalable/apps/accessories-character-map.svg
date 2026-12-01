@@ -1,16 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>KCharSelect</title>
-  <path fill="#252633" d="M2 9h28v18H2z"/>
-  <path fill="#bfc4c8" d="M3 10h26v16H3z"/>
-  <path fill="#56616b" d="M5 12h3v3H5z"/>
-  <path fill="#56616b" d="M10 12h3v3H10z"/>
-  <path fill="#56616b" d="M15 12h3v3H15z"/>
-  <path fill="#56616b" d="M20 12h3v3H20z"/>
-  <path fill="#56616b" d="M25 12h3v3H25z"/>
-  <path fill="#56616b" d="M5 17h3v3H5z"/>
-  <path fill="#56616b" d="M10 17h3v3H10z"/>
-  <path fill="#56616b" d="M15 17h3v3H15z"/>
-  <path fill="#56616b" d="M20 17h3v3H20z"/>
-  <path fill="#56616b" d="M25 17h3v3H25z"/>
-  <path fill="#888b9d" d="M9 22h14v2H9z"/>
+  <path fill="#252633" d="M7 2h14v2h2v2h2v2h2v22H5V4h2z"/>
+  <path fill="#f2f1e8" d="M7 3h13v6h6v20H6V5h1z"/>
+  <path fill="#5f869d" d="M20 3h1v2h2v2h2v2h-5z"/>
+  <path fill="#5f869d" d="M8 25h15v2H8z"/>
+  <path fill="#252633" d="M8 12h2v8H8zM10 10h2v2H10zM12 12h2v8H12zM10 14h2v2H10z"/>
+  <path fill="#5f869d" d="M18 10h5v2H18z"/>
+  <path fill="#5f869d" d="M18 15h5v2H18z"/>
+  <path fill="#5f869d" d="M18 20h5v2H18z"/>
 </svg>

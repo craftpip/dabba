@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>Light Locker Settings</title>
-  <path fill="#252633" d="M2 4h28v25H2z"/>
-  <path fill="#d8caa7" d="M3 5h26v23H3z"/>
-  <path fill="#8bc6dd" d="M5 7h22v18H5z"/>
-  <path fill="#ebca61" d="M20 9h4v4H20z"/>
-  <path fill="#8c85ba" d="M5 21h3v-4h4v-4h4v5h4v3h7v4H5z"/>
-  <path fill="#a78755" d="M3 26h26v2H3z"/>
+  <path fill="#252633" d="M2 5h28v20H2z"/>
+  <path fill="#bbc4ce" d="M3 6h26v18H3z"/>
+  <path fill="#263c58" d="M5 8h22v14H5z"/>
+  <path fill="#252633" d="M12 25h8v3H12z"/>
+  <path fill="#252633" d="M8 28h16v2H8z"/>
+  <path fill="#e8b44d" d="M25 23h2v1H25z"/>
+  <path fill="#f2f1e8" d="M13 8h5v3h-4v5h4v3h-6v-3H9v-5h4z"/>
+  <path fill="#e3c477" d="M22 10h3v3H22z"/>
+  <path fill="#e3c477" d="M6 17h3v3H6z"/>
 </svg>

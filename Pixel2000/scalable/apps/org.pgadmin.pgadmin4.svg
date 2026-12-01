@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>pgAdmin 4</title>
-  <path fill="#252633" d="M7 3h18v2h4v22h-4v3H7v-3H3V5h4z"/>
-  <path fill="#699abb" d="M4 6h24v20H4z"/>
-  <path fill="#cfdbdf" d="M8 4h16v4H8z"/>
-  <path fill="#a4c0c8" d="M5 6h22v4H5z"/>
-  <path fill="#284d66" d="M4 12h4v2h16v-2h4v4h-4v2H8v-2H4zM4 22h4v2h16v-2h4v4h-4v3H8v-3H4z"/>
+  <path fill="#252633" d="M9 2h15v3h5v17h-6v-6h-2v11h-3v4h-7v-5h4V16h-3v7H5V9H2V5h7z"/>
+  <path fill="#9fc0d0" d="M10 3h13v3h5v15h-4v-7h-4v12h-3v4h-5v-3h4V14h-5v8H6V8H3V6h7z"/>
+  <path fill="#4e83a6" d="M11 5h11v3h4v11h-2v-7h-6v13h-2V12H9v8H7V8h4z"/>
+  <path fill="#f2f1e8" d="M11 8h3v3H11z"/>
+  <path fill="#f2f1e8" d="M20 8h3v3H20z"/>
 </svg>

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kipi-expoblending</title>
-  <path fill="#252633" d="M2 4h28v25H2z"/>
-  <path fill="#d8caa7" d="M3 5h26v23H3z"/>
-  <path fill="#8bc6dd" d="M5 7h22v18H5z"/>
-  <path fill="#ebca61" d="M20 9h4v4H20z"/>
-  <path fill="#a3a363" d="M5 21h3v-4h4v-4h4v5h4v3h7v4H5z"/>
-  <path fill="#d8caa7" d="M3 26h26v2H3z"/>
-  <path fill="#b36555" d="M22 15h4v3h-3v3h-3v3h-3v3h-4v-4h3v-3h3v-3h3z"/>
+  <path fill="#252633" d="M2 5h16v21H2z"/>
+  <path fill="#54748a" d="M3 6h14v19H3z"/>
+  <path fill="#252633" d="M8 3h16v23H8z"/>
+  <path fill="#89a8b2" d="M9 4h14v21H9z"/>
+  <path fill="#252633" d="M15 7h15v23H15z"/>
+  <path fill="#d5cdad" d="M16 8h13v21H16z"/>
+  <path fill="#8d9e77" d="M17 23h3v-5h3v3h5v7H17z"/>
 </svg>

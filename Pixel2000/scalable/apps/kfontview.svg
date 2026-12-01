@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kfontview</title>
-  <path fill="#252633" d="M7 2h14v2h2v2h2v2h2v22H5V4h2z"/>
-  <path fill="#f2f1e8" d="M7 3h13v6h6v20H6V5h1z"/>
-  <path fill="#859295" d="M20 3h1v2h2v2h2v2h-5z"/>
-  <path fill="#859295" d="M8 25h15v2H8z"/>
-  <path fill="#859295" d="M9 10h12v2H9z"/>
-  <path fill="#859295" d="M9 15h14v2H9z"/>
-  <path fill="#859295" d="M9 20h9v2H9z"/>
+  <path fill="#bacbd3" d="M4 2h22v7h-8v17h-7V9H4z"/>
+  <path fill="#252633" d="M5 3h20v5h-8v17h-5V8H5z"/>
+  <path fill="#252633" d="M20 13h6v3h3v8h-4v3h-8v-3h-3v-7h3v-4h3z"/>
+  <path fill="#a6cbd7" d="M20 14h5v3h3v6h-4v3h-6v-3h-3v-5h3v-4h2z"/>
+  <path fill="#7796a5" d="M25 25h3v3h3v3h-4v-3h-2z"/>
 </svg>

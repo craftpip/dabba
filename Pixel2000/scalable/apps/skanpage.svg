@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>Skanpage</title>
-  <path fill="#252633" d="M7 2h14v2h2v2h2v2h2v22H5V4h2z"/>
-  <path fill="#f2f1e8" d="M7 3h13v6h6v20H6V5h1z"/>
-  <path fill="#5f9b9e" d="M20 3h1v2h2v2h2v2h-5z"/>
-  <path fill="#5f9b9e" d="M8 25h15v2H8z"/>
-  <path fill="#5f9b9e" d="M9 10h12v2H9z"/>
-  <path fill="#5f9b9e" d="M9 15h14v2H9z"/>
-  <path fill="#5f9b9e" d="M9 20h9v2H9z"/>
+  <path fill="#252633" d="M3 16h26v14H3zM8 2h15v4h3v17H6V4h2z"/>
+  <path fill="#cad5d6" d="M4 17h24v12H4z"/>
+  <path fill="#f2f1e8" d="M8 3h14v5h3v14H7V5h1z"/>
+  <path fill="#6095b1" d="M10 9h10v2H10z"/>
+  <path fill="#6095b1" d="M10 14h12v2H10z"/>
+  <path fill="#6095b1" d="M10 19h8v2H10z"/>
+  <path fill="#91a7b4" d="M4 24h24v4H4z"/>
+  <path fill="#78ac80" d="M23 25h3v2H23z"/>
 </svg>

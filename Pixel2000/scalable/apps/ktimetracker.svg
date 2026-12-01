@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>ktimetracker</title>
   <path fill="#252633" d="M10 2h12v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H10v-2H6v-2H4v-4H2V10h2V6h2V4h4z"/>
-  <path fill="#e8e8df" d="M11 3h10v1H11zM10 4h12v1H10zM7 5h18v1H7zM6 6h20v1H6zM5 7h22v3H5zM4 10h24v1H4zM3 11h26v10H3zM4 21h24v1H4zM5 22h22v3H5zM6 25h20v1H6zM7 26h18v1H7zM10 27h12v1H10zM11 28h10v1H11z"/>
-  <path fill="#bdc2bf" d="M27 18h2v3h-1v1h-1v3h-1v1h-1v1h-3v1h-1v1H11v-1h-1v-1h11v-2h3v-3h3z"/>
-  <path fill="#252633" d="M15 7h2v9h7v2h-9z"/>
-  <path fill="#6ea28a" d="M15 4h2v2H15z"/>
-  <path fill="#6ea28a" d="M5 15h2v2H5z"/>
-  <path fill="#6ea28a" d="M25 15h2v2H25z"/>
-  <path fill="#6ea28a" d="M15 25h2v2H15z"/>
+  <path fill="#c8d4d8" d="M11 3h10v1H11zM10 4h12v1H10zM7 5h18v1H7zM6 6h20v1H6zM5 7h22v3H5zM4 10h24v1H4zM3 11h26v10H3zM4 21h24v1H4zM5 22h22v3H5zM6 25h20v1H6zM7 26h18v1H7zM10 27h12v1H10zM11 28h10v1H11z"/>
+  <path fill="#879fae" d="M27 18h2v3h-1v1h-1v3h-1v1h-1v1h-3v1h-1v1H11v-1h-1v-1h11v-2h3v-3h3z"/>
+  <path fill="#6caf7b" d="M16 4h6v3h4v5h2v5H16z"/>
+  <path fill="#252633" d="M15 8h2v8h7v2h-9z"/>
 </svg>

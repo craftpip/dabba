@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>org.kde.kongress</title>
-  <path fill="#252633" d="M5 2h23v28H5z"/>
-  <path fill="#caa165" d="M6 3h21v26H6z"/>
-  <path fill="#e8d5b3" d="M9 5h15v22H9z"/>
-  <path fill="#806847" d="M7 3h2v26H7z"/>
-  <path fill="#d5ae5b" d="M25 7h3v4H25z"/>
-  <path fill="#d5ae5b" d="M25 16h3v4H25z"/>
-  <path fill="#d5ae5b" d="M13 8h7v6H13z"/>
-  <path fill="#d5ae5b" d="M12 17h9v3h2v4H10v-4h2z"/>
+  <path fill="#252633" d="M12 2h8v3h3v6h-3v3h-8v-3H9V5h3zM8 15h16v4h4v5h-5v6H9v-6H4v-5h4z"/>
+  <path fill="#bad5df" d="M13 3h6v3h3v4h-3v3h-6v-3h-3V6h3z"/>
+  <path fill="#bad5df" d="M9 16h14v6H9z"/>
+  <path fill="#d7b373" d="M5 20h22v4H5z"/>
+  <path fill="#b88d50" d="M10 24h12v5H10z"/>
+  <path fill="#252633" d="M7 14h2v6H7z"/>
+  <path fill="#252633" d="M8 13h5v2H8z"/>
 </svg>

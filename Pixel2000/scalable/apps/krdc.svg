@@ -1,13 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>krdc</title>
-  <path fill="#252633" d="M11 2h10v10H11z"/>
-  <path fill="#8fb3c3" d="M12 3h8v8H12z"/>
-  <path fill="#252633" d="M15 12h2v7H15z"/>
-  <path fill="#252633" d="M7 17h18v2H7z"/>
-  <path fill="#252633" d="M7 18h2v5H7z"/>
-  <path fill="#252633" d="M23 18h2v5H23z"/>
-  <path fill="#252633" d="M2 22h13v8H2z"/>
-  <path fill="#252633" d="M18 22h12v8H18z"/>
-  <path fill="#689faf" d="M3 23h11v6H3z"/>
-  <path fill="#689faf" d="M19 23h10v6H19z"/>
+  <path fill="#252633" d="M2 5h28v20H2z"/>
+  <path fill="#bbc4ce" d="M3 6h26v18H3z"/>
+  <path fill="#4e7c91" d="M5 8h22v14H5z"/>
+  <path fill="#252633" d="M12 25h8v3H12z"/>
+  <path fill="#252633" d="M8 28h16v2H8z"/>
+  <path fill="#378fd0" d="M25 23h2v1H25z"/>
+  <path fill="#b4d7d8" d="M8 10h15v2H10v2H7v-2h1zM11 14h9v2h-9zM14 18h3v3h-3z"/>
 </svg>

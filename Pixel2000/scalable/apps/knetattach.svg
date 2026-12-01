@@ -1,13 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>knetattach</title>
-  <path fill="#252633" d="M11 2h10v10H11z"/>
-  <path fill="#8fb3c3" d="M12 3h8v8H12z"/>
-  <path fill="#252633" d="M15 12h2v7H15z"/>
-  <path fill="#252633" d="M7 17h18v2H7z"/>
-  <path fill="#252633" d="M7 18h2v5H7z"/>
-  <path fill="#252633" d="M23 18h2v5H23z"/>
-  <path fill="#252633" d="M2 22h13v8H2z"/>
-  <path fill="#252633" d="M18 22h12v8H18z"/>
-  <path fill="#649cc6" d="M3 23h11v6H3z"/>
-  <path fill="#649cc6" d="M19 23h10v6H19z"/>
+  <path fill="#252633" d="M3 4h10v2h15v4h2v13H2V6h1z"/>
+  <path fill="#649ac1" d="M4 5h8v2h15v4H5v11H3V7h1z"/>
+  <path fill="#8fb7cf" d="M5 11h24v11H5z"/>
+  <path fill="#252633" d="M14 22h3v4H14z"/>
+  <path fill="#252633" d="M6 26h20v2H6z"/>
+  <path fill="#252633" d="M6 25h3v5H6z"/>
+  <path fill="#252633" d="M23 25h3v5H23z"/>
+  <path fill="#252633" d="M3 24h8v7H3z"/>
+  <path fill="#252633" d="M22 24h8v7H22z"/>
+  <path fill="#8fb7cf" d="M4 25h6v5H4z"/>
+  <path fill="#8fb7cf" d="M23 25h6v5H23z"/>
+  <path fill="#252633" d="M3 24h8v7H3z"/>
+  <path fill="#252633" d="M22 24h8v7H22z"/>
+  <path fill="#8fb7cf" d="M4 25h6v5H4z"/>
+  <path fill="#8fb7cf" d="M23 25h6v5H23z"/>
 </svg>

@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>sweeper</title>
-  <path fill="#252633" d="M11 2h10v5h5v7h4v8h-5v7H14v-4H4v-8H1V9h7V5h3z"/>
-  <path fill="#b16d62" d="M12 3h8v5h5v5h4v8h-5v7h-9v-5h6v-4h-9v5H5v-8H2v-6h7V6h3z"/>
-  <path fill="#c0d2b4" d="M12 11h8v8H12z"/>
+  <path fill="#252633" d="M12 2h9v4h4v4h4v7H17v-5h3V9h-5v4H8V7h4zM25 18h5v7h-5v5H14V18h5v5h5v-5zM2 12h11v5H8v6h5v7H5v-5H2z"/>
+  <path fill="#bd6d63" d="M13 3h7v4h4v4h4v5H18v-3h3V8h-7v4H9V8h4zM26 19h3v5h-5v5h-9V19h3v5h7v-5zM3 13h9v3H7v8h5v5H6v-5H3z"/>
 </svg>

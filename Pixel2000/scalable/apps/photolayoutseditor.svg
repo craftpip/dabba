@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>photolayoutseditor</title>
   <path fill="#252633" d="M2 4h28v25H2z"/>
-  <path fill="#d8caa7" d="M3 5h26v23H3z"/>
-  <path fill="#8bc6dd" d="M5 7h22v18H5z"/>
-  <path fill="#ebca61" d="M20 9h4v4H20z"/>
-  <path fill="#a87aa8" d="M5 21h3v-4h4v-4h4v5h4v3h7v4H5z"/>
-  <path fill="#a78755" d="M3 26h26v2H3z"/>
+  <path fill="#f2f1e8" d="M3 5h26v23H3z"/>
+  <path fill="#6d9dbd" d="M5 7h13v18H5z"/>
+  <path fill="#8db5c8" d="M20 7h7v8H20z"/>
+  <path fill="#78a283" d="M20 17h7v8H20z"/>
+  <path fill="#78a283" d="M5 21h3v-4h4v-3h3v6h3v5H5z"/>
 </svg>

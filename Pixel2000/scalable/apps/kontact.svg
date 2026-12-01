@@ -2,7 +2,7 @@
   <title>Kontact</title>
   <path fill="#252633" d="M3 5h26v25H3z"/>
   <path fill="#ecece2" d="M4 6h24v23H4z"/>
-  <path fill="#5998a9" d="M4 6h24v7H4z"/>
+  <path fill="#c2925f" d="M4 6h24v7H4z"/>
   <path fill="#252633" d="M9 2h2v7H9z"/>
   <path fill="#252633" d="M21 2h2v7H21z"/>
   <path fill="#7e929a" d="M7 16h4v4H7z"/>
@@ -10,5 +10,8 @@
   <path fill="#7e929a" d="M21 16h4v4H21z"/>
   <path fill="#7e929a" d="M7 23h4v4H7z"/>
   <path fill="#7e929a" d="M14 23h4v4H14z"/>
-  <path fill="#5998a9" d="M21 23h4v4H21z"/>
+  <path fill="#c2925f" d="M21 23h4v4H21z"/>
+  <path fill="#252633" d="M9 17h21v13H9z"/>
+  <path fill="#f2f1e8" d="M10 18h19v11H10z"/>
+  <path fill="#5c97b7" d="M11 19h17v3h-4v3h-8v-3h-5z"/>
 </svg>

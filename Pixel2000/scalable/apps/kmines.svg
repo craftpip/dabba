@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>KMines</title>
-  <path fill="#252633" d="M19 2h6v4h-3v4h4v4h3v11h-4v4H9v-4H5V14h3v-4h9V6h2z"/>
-  <path fill="#52666c" d="M10 11h12v4h5v9h-3v4H10v-4H6v-9h4z"/>
-  <path fill="#c0d3d4" d="M10 13h4v3H10z"/>
-  <path fill="#df9c4d" d="M20 3h4v2h-3v4h-3V6h2z"/>
+  <path fill="#252633" d="M11 6h10v3h3v3h3v9h-3v3h-3v3H11v-3H8v-3H5v-9h3V9h3zM14 2h4v4h-4zM14 27h4v3h-4zM1 14h4v4H1zM27 14h4v4h-4zM4 4h4v4H4zM24 4h4v4h-4zM4 24h4v4H4zM24 24h4v4h-4z"/>
+  <path fill="#798e96" d="M12 7h8v3h3v3h3v7h-3v3h-3v3h-8v-3H9v-3H6v-7h3v-3h3z"/>
+  <path fill="#b8d0d4" d="M11 11h5v4H11z"/>
+  <path fill="#425d68" d="M16 16h5v5H16z"/>
 </svg>

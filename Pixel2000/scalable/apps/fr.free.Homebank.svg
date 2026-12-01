@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>fr.free.Homebank</title>
-  <path fill="#252633" d="M5 5h20v4h4v19H3V8h2z"/>
-  <path fill="#b6854f" d="M5 6h19v4H5z"/>
-  <path fill="#c9975e" d="M4 10h24v17H4z"/>
-  <path fill="#986b40" d="M5 24h22v2H5z"/>
-  <path fill="#252633" d="M19 14h10v9H19z"/>
-  <path fill="#d9b471" d="M20 15h8v7H20z"/>
-  <path fill="#e5d9a2" d="M22 17h3v3H22z"/>
+  <path fill="#252633" d="M13 2h6v4h5v4h5v5h-3v15H6V15H3v-5h5V6h5z"/>
+  <path fill="#c8aa6b" d="M14 3h4v4h5v4h5v3h-3v15H7V14H4v-3h5V7h5z"/>
+  <path fill="#e3d8b5" d="M10 14h12v12H10z"/>
+  <path fill="#709d8c" d="M14 15h4v11H14z"/>
+  <path fill="#252633" d="M7 27h18v2H7z"/>
 </svg>

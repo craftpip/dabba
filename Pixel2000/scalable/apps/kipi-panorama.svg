@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>kipi-panorama</title>
-  <path fill="#252633" d="M2 4h28v25H2z"/>
-  <path fill="#d8caa7" d="M3 5h26v23H3z"/>
-  <path fill="#8bc6dd" d="M5 7h22v18H5z"/>
-  <path fill="#ebca61" d="M20 9h4v4H20z"/>
-  <path fill="#5f9dbd" d="M5 21h3v-4h4v-4h4v5h4v3h7v4H5z"/>
-  <path fill="#a78755" d="M3 26h26v2H3z"/>
+  <path fill="#252633" d="M1 8h30v19H1z"/>
+  <path fill="#6b9fc0" d="M2 9h28v17H2z"/>
+  <path fill="#c7d7d8" d="M10 9h2v17H10z"/>
+  <path fill="#c7d7d8" d="M20 9h2v17H20z"/>
+  <path fill="#c7ad6c" d="M2 23h4v-4h4v3h4v-4h5v3h4v-4h4v3h3v6H2z"/>
+  <path fill="#e4cc8c" d="M24 11h3v3H24z"/>
 </svg>
