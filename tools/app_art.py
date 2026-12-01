@@ -1070,3 +1070,12 @@ ART['software-updater']=[part.replace('M22 18h2v3h3v3h-3v3h-2v-3h-3v-3h3z','M22 
 for key in ['juk','k3b']:
  replace_colours(key,{'#e8e9df':'#eef0eb','#a7bfd3':'#94a6b5'})
 replace_colours('virt-manager',{'#6e96af':'#7fa8bd','#378fd0':'#c0d8dc'})
+# The demo's Display shortcut uses this public desktop-preferences key.
+# A monitor explains Display; the generic system gear belongs to preferences-system.
+add('preferences-desktop',[
+ p(INK,'M3 3h26v21h-9v3h5v3H7v-3h5v-3H3z'),
+ r('#c4c9c9',4,4,24,19),r('#82949f',4,21,24,2),
+ r(INK,5,5,22,16),r('#3a6ea5',6,6,20,14),
+ p('#76b5d2','M6 6h12v2h-4v2h-4v3H6z'),
+ p('#80a276','M6 17h4v-3h4v-3h4v4h4v2h4v3H6z'),
+ r('#c4c9c9',13,24,6,3),r('#82949f',8,28,16,1)], 'Replace the generic gear with a clear CRT monitor, blue desktop screen and sturdy stand')

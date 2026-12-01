@@ -314,6 +314,7 @@ def colour_cells(text):
 MAX_APP_COLOURS = 6
 # Different app purposes must not regress to exactly the same generic drawing.
 DISTINCT_APP_PURPOSES = (
+    ("preferences-desktop", "preferences-system"), # Display monitor versus system gear
     ("ktip", "activity-log-manager"),       # tip lightbulb versus history clock
     ("help-browser", "security-low"),      # lifebuoy versus security shield
     ("kmouth", "multimedia-volume-control"), # speech tool versus volume control

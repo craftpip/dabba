@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>Settings menu</title>
-  <path fill="#252633" d="M11 5h10v3h3v3h3v10h-3v3h-3v3H11v-3H8v-3H5V11h3V8h3zM12 2h8v3h-8zM12 27h8v3h-8zM2 12h3v8H2zM27 12h3v8h-3zM5 5h5v5H5zM22 5h5v5h-5zM5 22h5v5H5zM22 22h5v5h-5z"/>
-  <path fill="#a7b4bd" d="M12 6h8v3h3v3h3v8h-3v3h-3v3h-8v-3H9v-3H6v-8h3V9h3zM13 3h6v3h-6zM13 26h6v3h-6zM3 13h3v6H3zM26 13h3v6h-3zM6 6h3v3H6zM23 6h3v3h-3zM6 23h3v3H6zM23 23h3v3h-3z"/>
-  <path fill="#252633" d="M11 11h10v10H11z"/>
-  <path fill="#749bb3" d="M13 13h6v6H13z"/>
+  <title>Display settings</title>
+  <path fill="#252633" d="M3 3h26v21h-9v3h5v3H7v-3h5v-3H3z"/>
+  <path fill="#c4c9c9" d="M4 4h24v19H4z"/>
+  <path fill="#82949f" d="M4 21h24v2H4z"/>
+  <path fill="#252633" d="M5 5h22v16H5z"/>
+  <path fill="#3a6ea5" d="M6 6h20v14H6z"/>
+  <path fill="#76b5d2" d="M6 6h12v2h-4v2h-4v3H6z"/>
+  <path fill="#80a276" d="M6 17h4v-3h4v-3h4v4h4v2h4v3H6z"/>
+  <path fill="#c4c9c9" d="M13 24h6v3H13z"/>
+  <path fill="#82949f" d="M8 28h16v1H8z"/>
 </svg>
