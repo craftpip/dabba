@@ -4,6 +4,6 @@
   <path fill="#e6e5dc" d="M3 5h16v18H3z"/>
   <path fill="#252633" d="M13 11h17v19H13z"/>
   <path fill="#d5e0dd" d="M14 12h15v17H14z"/>
-  <path fill="#6f95ae" d="M7 10h2v8H0zM9 8h2v2H2zM11 10h2v8H4zM9 12h2v2H2z"/>
+  <path fill="#6f95ae" d="M7 10h2v8H7zM9 8h2v2H9zM11 10h2v8H11zM9 12h2v2H9z"/>
   <path fill="#6f95ae" d="M17 16h10v2h-4v4h3v3h-3v-2h-3v3h-3v-3h3v-5h-3z"/>
 </svg>

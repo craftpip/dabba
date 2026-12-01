@@ -3,5 +3,5 @@
   <path fill="#252633" d="M10 2h12v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H10v-2H6v-2H4v-4H2V10h2V6h2V4h4z"/>
   <path fill="#36a5d4" d="M10 3h12v2h4v2h1v3h2v12h-2v3h-1v2h-4v2H10v-2H6v-2H5v-3H3V10h2V7h1V5h4z"/>
   <path fill="#26789f" d="M27 18h2v4h-2v3h-1v2h-4v2H10v-2h11v-2h3v-3h3z"/>
-  <path fill="#f2f1e8" d="M15 10h4v2H2zM13 12h2v2H0zM15 14h2v2H2zM17 16h2v2H4zM13 18h4v2H0z"/>
+  <path fill="#f2f1e8" d="M15 10h4v2H15zM13 12h2v2H13zM15 14h2v2H15zM17 16h2v2H17zM13 18h4v2H13z"/>
 </svg>

@@ -3,6 +3,6 @@
   <path fill="#252633" d="M7 3h18v2h3v3h2v16h-2v3h-3v2H7v-2H4v-3H2V8h2V5h3z"/>
   <path fill="#469bc9" d="M7 4h18v2h2v3h2v15h-2v2h-2v2H7v-2H5v-3H3V9h2V6h2z"/>
   <path fill="#2f6e9d" d="M27 18h2v6h-2v2h-2v2H7v-2h17v-2h3z"/>
-  <path fill="#f2f1e8" d="M13 10h2v10H0zM17 10h2v2H4zM15 12h2v2H2zM15 14h2v2H2zM17 16h2v4H4z"/>
+  <path fill="#f2f1e8" d="M13 10h2v10H13zM17 10h2v2H17zM15 12h2v2H15zM15 14h2v2H15zM17 16h2v4H17z"/>
   <path fill="#f2f1e8" d="M7 9h3v4H7zM5 15h4v3H5zM7 21h3v3H7z"/>
 </svg>
