@@ -1,13 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>Bongo Cat</title>
-  <path fill="#54393f" d="M5 4h5v2h3v2h6V6h3V4h5v3h2v11h1v6h-3v4h-4v2H9v-2H5v-4H2v-6h1V7h2z"/>
-  <path fill="#e8cebd" d="M6 5h3v2h3v2h8V7h3V5h3v3h2v10h1v5h-4v-3H7v3H3v-5h1V8h2z"/>
-  <path fill="#fff4de" d="M5 11h4V9h3v1h8V9h3v2h4v6h-4v3H9v-3H5z"/>
-  <path fill="#e49d9e" d="M6 7h2v2H6z M24 7h2v2h-2z M6 14h4v2H6z M22 14h4v2h-4z"/>
-  <path fill="#54393f" d="M10 12h2v3h-2z M20 12h2v3h-2z M15 15h2v2h-2z M13 17h6v1h-6z"/>
-  <path fill="#834838" d="M6 21h20v5h-4v3H10v-3H6z"/>
-  <path fill="#d89265" d="M7 22h18v3h-4v3H11v-3H7z"/>
-  <path fill="#834838" d="M15 23h2v6h-2z M10 26h5v2h-5z M17 26h5v2h-5z"/>
-  <path fill="#54393f" d="M6 18h7v2h6v-2h7v2h2v3h-7v1H11v-1H4v-3h2z"/>
-  <path fill="#fff4de" d="M6 19h6v3H5v-2h1z M20 19h6v1h1v2h-7z"/>
+  <path fill="#252633" d="M7 3h18v2h3v3h2v16h-2v3h-3v2H7v-2H4v-3H2V8h2V5h3z"/>
+  <path fill="#c88d95" d="M7 4h18v2h2v3h2v15h-2v2h-2v2H7v-2H5v-3H3V9h2V6h2z"/>
+  <path fill="#a16875" d="M27 18h2v6h-2v2h-2v2H7v-2h17v-2h3z"/>
+  <path fill="#252633" d="M7 6h5v5h8V6h5v8h3v11H4V14h3z"/>
+  <path fill="#f2e9d8" d="M8 7h3v5h10V7h3v8h3v9H5v-9h3z"/>
+  <path fill="#252633" d="M10 15h2v3H10z"/>
+  <path fill="#252633" d="M20 15h2v3H20z"/>
+  <path fill="#c5968e" d="M14 19h4v2H14z"/>
+  <path fill="#e4ccb2" d="M5 24h8v3H5zM19 24h8v3h-8z"/>
 </svg>

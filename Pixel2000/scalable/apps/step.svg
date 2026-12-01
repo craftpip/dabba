@@ -1,7 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>step</title>
-  <path fill="#202633" d="M4 3h24v1H4zM3 4h1v1H3zM28 4h1v1H28zM4 5h12v1H4zM17 5h11v1H17zM15 6h1v1H15zM17 6h1v1H17zM15 7h1v1H15zM17 7h1v1H17zM16 8h1v1H16zM18 8h1v1H18zM16 9h1v1H16zM18 9h1v1H18zM16 10h1v1H16zM18 10h1v1H18zM17 11h1v1H17zM19 11h1v1H19zM17 12h1v1H17zM19 12h1v1H19zM17 13h1v1H17zM20 13h1v1H20zM18 14h1v1H18zM20 14h1v1H20zM18 15h1v1H18zM20 15h1v1H20zM19 16h1v1H19zM21 16h1v1H21zM19 17h5v1H19zM19 18h1v1H19zM24 18h2v1H24zM18 19h1v1H18zM26 19h1v1H26zM17 20h1v1H17zM26 20h1v1H26zM17 21h1v1H17zM26 21h1v1H26zM17 22h1v1H17zM27 22h1v1H27zM17 23h1v1H17zM26 23h1v1H26zM18 24h1v1H18zM26 24h1v1H26zM18 25h1v1H18zM25 25h1v1H25zM19 26h3v1H19zM23 26h2v1H23zM22 27h1v1H22z"/>
-  <path fill="#2d3a4c" d="M4 4h24v1H4z"/>
-  <path fill="#697582" d="M16 5h1v1H16zM16 6h1v1H16zM16 7h1v1H16zM17 8h1v1H17zM17 9h1v1H17zM17 10h1v1H17zM18 11h1v1H18zM18 12h1v1H18zM18 13h2v1H18zM19 14h1v1H19zM19 15h1v1H19zM20 16h1v1H20z"/>
-  <path fill="#d8443e" d="M20 18h4v1H20zM19 19h7v1H19zM18 20h8v1H18zM18 21h8v1H18zM18 22h9v1H18zM18 23h8v1H18zM19 24h7v1H19zM19 25h6v1H19zM22 26h1v1H22z"/>
+  <path fill="#252633" d="M4 3h24v3H4z"/>
+  <path fill="#839dab" d="M5 6h2v20H5z"/>
+  <path fill="#839dab" d="M25 6h2v20H25z"/>
+  <path fill="#b4c4c9" d="M10 6h1v14H10z"/>
+  <path fill="#b4c4c9" d="M17 6h1v14H17z"/>
+  <path fill="#b4c4c9" d="M23 6h1v14H23z"/>
+  <path fill="#789bad" d="M8 20h5v5H8z"/>
+  <path fill="#789bad" d="M15 20h5v5H15z"/>
+  <path fill="#789bad" d="M21 20h5v5H21z"/>
+  <path fill="#bca06b" d="M3 27h26v3H3z"/>
 </svg>

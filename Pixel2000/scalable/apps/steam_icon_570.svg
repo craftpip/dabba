@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>Dota 2</title>
-  <path fill="#422122" d="M6 3h20v2h3v22h-2v2H6v-2H3V6h3z"/>
-  <path fill="#9c3330" d="M6 4h20v3h2v19h-2v2H6v-2H4V7h2z"/>
-  <path fill="#d3533a" d="M7 5h18v4h2v13h-3v4H7v-2H5V8h2z"/>
-  <path fill="#f78453" d="M7 5h18v2H9v3H5V8h2z M23 23h3v3h-3z"/>
-  <path fill="#602725" d="M5 9h4v3h4v3h4v3h4v3h4v3h-5v-2h-4v-3h-4v-3H8v-3H5z"/>
-  <path fill="#9c3330" d="M9 9h4v3h4v3h4v3h4v3h-4v-3h-4v-3h-4v-3H9z"/>
-  <path fill="#602725" d="M19 8h5v5h-5z M8 20h5v5H8z"/>
-  <path fill="#f78453" d="M20 9h3v3h-3z M9 21h3v3H9z"/>
+  <path fill="#252633" d="M7 3h18v2h3v3h2v16h-2v3h-3v2H7v-2H4v-3H2V8h2V5h3z"/>
+  <path fill="#b55a4e" d="M7 4h18v2h2v3h2v15h-2v2h-2v2H7v-2H5v-3H3V9h2V6h2z"/>
+  <path fill="#803d37" d="M27 18h2v6h-2v2h-2v2H7v-2h17v-2h3z"/>
+  <path fill="#e0b393" d="M8 7h4v4h4v4h4v4h5v6h-4v-4h-4v-4h-4v-4H8z"/>
+  <path fill="#e0b393" d="M19 7h6v7h-3v-3h-3zM7 19h3v3h3v3H7z"/>
 </svg>

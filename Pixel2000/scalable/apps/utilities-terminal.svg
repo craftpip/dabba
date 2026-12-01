@@ -1,12 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <!-- pixel2000 -->
   <title>Konsole</title>
-  <path fill="#26262a" d="M2 5h28v20h-3v2H5v-2H2z"/>
-  <path fill="#adb0ad" d="M3 6h26v18h-3v2H6v-2H3z"/>
-  <path fill="#ededeb" d="M4 7h24v2H4z M4 9h1v14H4z"/>
-  <path fill="#283d93" d="M5 9h22v3H5z"/>
-  <path fill="#ebe9dc" d="M21 10h1v1h-1z M23 10h1v1h-1z M25 10h1v1h-1z"/>
-  <path fill="#151826" d="M5 12h22v11H5z"/>
-  <path fill="#72f4ab" d="M8 14h2v1h2v1h2v2h-2v1h-2v1H8v-2h2v-1h2v-1h-2v-1H8z M16 19h7v1h-7z"/>
-  <path fill="#76797b" d="M6 24h20v1H6z"/>
+  <path fill="#252633" d="M2 5h28v20H2z"/>
+  <path fill="#bbc4ce" d="M3 6h26v18H3z"/>
+  <path fill="#28363e" d="M5 8h22v14H5z"/>
+  <path fill="#252633" d="M12 25h8v3H12z"/>
+  <path fill="#252633" d="M8 28h16v2H8z"/>
+  <path fill="#809ea7" d="M25 23h2v1H25z"/>
+  <path fill="#f2f1e8" d="M7 9h3v3h3v3h3v2h-3v3h-3v3H7v-4h3v-3H7zM17 21h9v2h-9z"/>
 </svg>

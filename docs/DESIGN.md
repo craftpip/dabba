@@ -10,6 +10,28 @@ The desktop should look like a coherent set of old-school icons, with bold silho
 
 **Folders share one identity.** The plain folder uses the pale-yellow palette and stepped tab. Documents, Downloads, Music, Videos, Pictures, Templates, Public, Home, Desktop and the Dolphin Places use the same open stepped folder with a distinct motif for each destination.
 
+## Approved Apps redraw: chunky steps, balanced stroke weights
+
+The owner requested the entire Apps tab in the style of the existing Claude,
+Chrome, MĒDU and CS2 drawings, with Obsidian as an additional reference.
+Preserve those five drawings, the approved Ubuntu Start button and the
+NeoChat panel indicator. Existing aliases retain their targets.
+
+Use broad two-to-four-cell stair steps and large connected colour regions,
+with a quiet one-cell silhouette rim. Main structural marks generally use
+two-cell strokes, as in Claude. Do not thicken the whole drawing to make it
+look more pixelated, and do not reduce important inner marks to hairlines.
+Keep each app's familiar subject, brand palette and distinguishing details;
+related applications may share a purposeful visual family. Draw the geometry
+from scratch on the 32-cell grid. No bitmap conversion or geometric scaling.
+
+`tools/app_art.py` contains the original paths and explicit per-key assignments;
+`tools/redraw-apps.py` applies them and preserves the reference set.
+`docs/APPS-REDRAW.md` records the full scope. The owner handles visual testing
+and specifically requested no tests. Review sheets are generated as artifacts
+by `tools/app-review-sheets.py`, not used as an automated test. Review in the
+existing explorer at http://127.0.0.1:8765/. Install only when requested.
+
 ## Application launcher: Ubuntu
 
 The owner replaced Tux with Ubuntu's Circle of Friends as the default Start

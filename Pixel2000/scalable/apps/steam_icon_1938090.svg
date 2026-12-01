@@ -1,10 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
   <title>Call of Duty</title>
-  <path fill="#202629" d="M5 5h22v2h3v18h-3v2H5v-2H2V7h3z"/>
-  <path fill="#52595b" d="M5 6h22v2h2v16h-2v2H5v-2H3V8h2z"/>
-  <path fill="#3d4445" d="M5 10h22v13H5z"/>
-  <path fill="#262e2e" d="M5 20h22v4H5z"/>
-  <path fill="#89908a" d="M5 7h22v2H5z M5 23h22v2H5z"/>
-  <path fill="#f2f2de" fill-rule="evenodd" d="M6 11h5v2H7v6h4v2H6v-1H5v-8h1z M14 11h4v1h1v8h-1v1h-4v-1h-1v-8h1z M15 13h2v6h-2z M21 11h4v1h2v8h-2v1h-4z M23 13h2v6h-2z"/>
-  <path fill="#202629" d="M6 7h2v2H6z M24 7h2v2h-2z M6 23h2v2H6z M24 23h2v2h-2z"/>
+  <path fill="#252633" d="M7 3h18v2h3v3h2v16h-2v3h-3v2H7v-2H4v-3H2V8h2V5h3z"/>
+  <path fill="#535a56" d="M7 4h18v2h2v3h2v15h-2v2h-2v2H7v-2H5v-3H3V9h2V6h2z"/>
+  <path fill="#353d3a" d="M27 18h2v6h-2v2h-2v2H7v-2h17v-2h3z"/>
+  <path fill="#8b9a88" d="M10 5h13v3h4v11h-4v8H10v-8H6V9h4z"/>
+  <path fill="#2e3733" d="M9 12h16v5H9z"/>
+  <path fill="#c4c7ad" d="M12 18h10v6h-3v3h-4v-3h-3z"/>
+  <path fill="#2e3733" d="M13 18h3v3H13z"/>
+  <path fill="#2e3733" d="M19 18h3v3H19z"/>
+  <path fill="#2e3733" d="M15 24h4v2H15z"/>
 </svg>

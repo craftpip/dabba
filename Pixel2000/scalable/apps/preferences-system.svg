@@ -1,13 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <!-- pixel2000 -->
   <title>System Settings</title>
-  <path fill="#202327" d="M3 5h23v2h3v21H3z"/>
-  <path fill="#777d83" d="M4 6h22v2h2v19H4z"/>
-  <path fill="#e8eaeb" d="M5 7h21v1h1v18H5z"/>
-  <path fill="#2c4797" d="M6 9h19v3H6z"/>
-  <path fill="#fafafa" d="M20 10h1v1h-1z M22 10h1v1h-1z"/>
-  <path fill="#555a60" d="M7 15h15v2H7z M7 19h15v2H7z M7 23h15v2H7z"/>
-  <path fill="#264982" d="M10 14h4v4h-4z M17 18h4v4h-4z M11 22h4v4h-4z"/>
-  <path fill="#71a7ea" d="M11 14h2v3h-2z M18 18h2v3h-2z M12 22h2v3h-2z"/>
-  <path fill="#424950" d="M25 14h1v11h-1z"/>
+  <path fill="#252633" d="M12 4h8v4h4v4h4v8h-4v4h-4v4h-8v-4H8v-4H4v-8h4V8h4zM12 12v8h8v-8z"/>
+  <path fill="#a7b4bd" d="M13 5h6v4h4v4h4v6h-4v4h-4v4h-6v-4H9v-4H5v-6h4V9h4zM11 11v10h10V11z"/>
+  <path fill="#749bb3" d="M13 13h6v6H13z"/>
 </svg>
