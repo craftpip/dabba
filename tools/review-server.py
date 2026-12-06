@@ -100,7 +100,12 @@ class Handler(SimpleHTTPRequestHandler):
 
     def end_headers(self):
         if self.live:
-            self.send_header('Cache-Control', 'no-cache')
+            # Icon URLs carry ?v=<saved time>, so a redrawn icon gets a new
+            # URL: those can be cached for good, which keeps the explorer fast.
+            # Everything else is checked again on each load.
+            path, _, query = self.path.partition('?')
+            versioned = path.startswith('/Pixel2000/') and query.startswith('v=')
+            self.send_header('Cache-Control', 'public, max-age=31536000, immutable' if versioned else 'no-cache')
         super().end_headers()
 
     def end_json(self, code, body):

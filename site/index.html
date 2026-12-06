@@ -3,86 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pixel2000 · Pixel-Art Icons for Every Desktop</title>
-<meta name="description" content="Pixel2000: a hand-drawn pixel-art icon theme for every desktop, made first for KDE Plasma 6 and built on the freedesktop.org icon standard.">
+<title>Pixel2000 · A pixel-art suite for KDE Plasma</title>
+<meta name="description" content="Pixel2000: a hand-drawn pixel-art suite for KDE Plasma 6, with icons, a Plasma style, a window decoration and colour schemes. Free to download.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pixel2000 · A pixel-art suite for KDE Plasma">
+<meta property="og:description" content="Icons, Plasma style, window decoration and colour schemes, all drawn pixel by pixel. Free to download.">
+<meta name="theme-color" content="#000080">
 <link rel="icon" href="Pixel2000/scalable/apps/start-here-kde.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>
+  /* Apply the saved scheme before first paint: system (default), light or dark. */
+  (() => {
+    let pref = 'system';
+    try { pref = localStorage.getItem('p2k.scheme') || 'system'; } catch { /* no storage */ }
+    const dark = pref === 'dark' || (pref !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+    if (dark) document.documentElement.dataset.scheme = 'dark';
+  })();
+</script>
 </head>
 <body>
 
+<!-- The page is a Plasma desktop wearing the Pixel2000 suite: the panel and
+     the launcher are the Plasma style, every window frame is the window
+     decoration, and window contents use the colour schemes. -->
 <main class="desktop" id="desk">
 
   <!-- Desktop shortcuts: one click (or Enter) opens. -->
   <nav class="shortcuts" id="shortcuts" aria-label="Desktop">
-    <button class="desk-icon shortcut" data-open="browser"><img src="Pixel2000/scalable/places/folder.svg" alt=""><span>All icons</span></button>
-    <button class="desk-icon shortcut" data-open="install"><img src="Pixel2000/scalable/devices/drive-harddisk.svg" alt=""><span>Install</span></button>
-    <a class="desk-icon shortcut" id="gh-link" href="https://github.com/craftpip/pixel2000" target="_blank" rel="noopener"><img src="Pixel2000/scalable/places/folder-network.svg" alt=""><span>Source</span></a>
-    <button class="desk-icon shortcut" data-open="welcome"><img src="Pixel2000/scalable/apps/start-here-kde.svg" alt=""><span>Welcome</span></button>
-    <button class="desk-icon shortcut" data-open="about"><img src="Pixel2000/scalable/mimetypes/text-x-nfo.svg" alt=""><span>Read me</span></button>
-    <button class="desk-icon shortcut" data-open="display"><img src="Pixel2000/scalable/apps/preferences-desktop.svg" alt=""><span>Display</span></button>
+    <button class="desk-icon shortcut" data-open="welcome"><img src="Pixel2000/scalable/preferences/preferences-desktop-theme-global.svg" alt="" width="48" height="48"><span>Pixel2000</span></button>
+    <button class="desk-icon shortcut" data-open="browser"><img src="Pixel2000/scalable/preferences/preferences-desktop-icons.svg" alt="" width="48" height="48"><span>Icons</span></button>
+    <button class="desk-icon shortcut" data-open="plasma"><img src="Pixel2000/scalable/preferences/preferences-desktop-plasma-theme.svg" alt="" width="48" height="48"><span>Plasma style</span></button>
+    <button class="desk-icon shortcut" data-open="decoration"><img src="Pixel2000/scalable/preferences/preferences-desktop-theme-windowdecorations.svg" alt="" width="48" height="48"><span>Window decoration</span></button>
+    <button class="desk-icon shortcut" data-open="display"><img src="Pixel2000/scalable/preferences/preferences-desktop-color.svg" alt="" width="48" height="48"><span>Colours</span></button>
+    <button class="desk-icon shortcut" data-open="install"><img src="Pixel2000/scalable/devices/drive-harddisk.svg" alt="" width="48" height="48"><span>Install</span></button>
+    <a class="desk-icon shortcut" id="gh-link" href="https://github.com/craftpip/pixel2000" target="_blank" rel="noopener"><img src="Pixel2000/scalable/places/folder-network.svg" alt="" width="48" height="48"><span>Source</span></a>
+    <button class="desk-icon shortcut" data-open="about"><img src="Pixel2000/scalable/mimetypes/text-x-nfo.svg" alt="" width="48" height="48"><span>Read me</span></button>
   </nav>
 
-
-  <!-- Welcome window -->
-  <section class="window hero" id="welcome" data-short="Welcome" aria-labelledby="hero-title" hidden>
+  <!-- Welcome: the suite at a glance -->
+  <section class="window hero" id="welcome" data-short="Pixel2000" aria-labelledby="hero-title" hidden>
     <header class="titlebar">
-      <img src="Pixel2000/scalable/apps/start-here-kde.svg" alt="">
-      <h1 id="hero-title">Welcome to Pixel2000</h1>
+      <img src="Pixel2000/scalable/preferences/preferences-desktop-theme-global.svg" alt="">
+      <h1 id="hero-title">Pixel2000 — Global Theme</h1>
     </header>
     <div class="window-body hero-body">
-      <div class="hero-art" aria-hidden="true">
-        <img src="Pixel2000/scalable/places/folder-music.svg" alt="">
-        <img src="Pixel2000/scalable/apps/win2k-handy.svg" alt="">
-        <img src="Pixel2000/scalable/mimetypes/x-content-audio-player.svg" alt="">
-        <img src="Pixel2000/scalable/mimetypes/application-zip.svg" alt="">
-        <img src="Pixel2000/scalable/apps/obsidian.svg" alt="">
-        <img src="Pixel2000/scalable/places/user-trash-full.svg" alt="">
-      </div>
       <div class="hero-text">
-        <p class="kicker">Pixel2000 icon theme</p>
-        <p class="headline">Hand-drawn pixel icons for every desktop.</p>
-        <p class="lede">Apps, folders, file types and tray indicators, all drawn by hand on a 32&nbsp;×&nbsp;32 grid in the spirit of the classic 2000-era desktop. Solid colours, stepped edges and real pixel lettering, with no blur and nothing auto-converted.</p>
-        <ul class="platforms" aria-label="Where it runs">
-          <li><b>KDE Plasma 6</b> first-class</li>
-          <li>GNOME · XFCE · Cinnamon · MATE · LXQt</li>
-          <li>Any freedesktop.org icon desktop</li>
-          <li class="soon">More systems on the way</li>
-        </ul>
-        <section class="coverage" id="coverage" aria-label="Theme coverage" hidden>
-          <p id="coverage-summary"></p>
-          <progress id="coverage-meter" aria-label="Theme coverage"></progress>
-          <details>
-            <summary>Coverage by context</summary>
-            <dl id="coverage-contexts"></dl>
-          </details>
-        </section>
-        <p class="stats" id="stats">Loading icons…</p>
-        <div class="button-row">
-          <a class="button default" href="#browser">Browse icons</a>
-          <a class="button" href="#install">Install…</a>
-        </div>
+        <p class="kicker">A pixel-art suite for KDE Plasma 6</p>
+        <p class="headline">One look for the whole desktop, drawn pixel by pixel.</p>
+        <p class="lede">Pixel2000 brings back the chunky 2000-era desktop on modern Plasma. Every piece is drawn by hand on the pixel grid: solid colours, stepped corners and real pixel lettering. Nothing is blurred and nothing is auto-converted.</p>
+        <p class="lede note">This page is built from the suite. The panel below is the Plasma style, every window frame is the window decoration, and the window contents use the colour schemes.</p>
+      </div>
+
+      <ul class="pack" aria-label="What's in the suite">
+        <li>
+          <a class="pack-card" href="#browser">
+            <span class="pack-art icons-art" aria-hidden="true">
+              <img src="Pixel2000/scalable/places/folder-music.svg" alt="" width="32" height="32">
+              <img src="Pixel2000/scalable/mimetypes/application-zip.svg" alt="" width="32" height="32">
+              <img src="Pixel2000/scalable/apps/obsidian.svg" alt="" width="32" height="32">
+              <img src="Pixel2000/scalable/places/user-trash-full.svg" alt="" width="32" height="32">
+            </span>
+            <b>Icons</b>
+            <small id="pack-icons">Apps, folders, file types, tray glyphs</small>
+          </a>
+        </li>
+        <li>
+          <a class="pack-card" href="#plasma">
+            <span class="pack-art plasma-art" aria-hidden="true">
+              <span class="mini-panel"><img src="Pixel2000/scalable/apps/start-here-kde.svg" alt="" width="16" height="16"><i class="t on"></i><i class="t"></i><i class="t"></i><span class="clock-mini">12:00</span></span>
+            </span>
+            <b>Plasma style</b>
+            <small>Panel, launcher, popups, controls</small>
+          </a>
+        </li>
+        <li>
+          <a class="pack-card" href="#decoration">
+            <span class="pack-art deco-art" aria-hidden="true">
+              <span class="mini-win"><span class="mini-bar"><i></i><i></i><i></i></span></span>
+            </span>
+            <b>Window decoration</b>
+            <small>Aurorae frame and title buttons</small>
+          </a>
+        </li>
+        <li>
+          <a class="pack-card" href="#display">
+            <span class="pack-art colour-art" aria-hidden="true">
+              <i style="background:#d4d0c8"></i><i style="background:#2e3237"></i><i style="background:#0c3a8f"></i><i style="background:#1084d0"></i>
+            </span>
+            <b>Colour schemes</b>
+            <small>Pixel2000 dark and Pixel2000 Light</small>
+          </a>
+        </li>
+      </ul>
+
+      <section class="coverage" id="coverage" aria-label="Icon coverage" hidden>
+        <p id="coverage-summary"></p>
+        <progress id="coverage-meter" aria-label="Icon coverage"></progress>
+        <details>
+          <summary>Coverage by context</summary>
+          <dl id="coverage-contexts"></dl>
+        </details>
+      </section>
+      <p class="stats" id="stats">Loading icons…</p>
+      <div class="button-row">
+        <a class="button default" href="https://github.com/craftpip/pixel2000/releases/latest/download/pixel2000-suite.tar.gz">Download Pixel2000</a>
+        <a class="button" href="#install">How to install</a>
+        <a class="button" href="#browser">Browse icons</a>
       </div>
     </div>
   </section>
 
-  <!-- Icon Explorer: one copy per open window (All icons opens a new one). -->
+  <!-- Icon Explorer: one copy per open window (Icons opens a new one). -->
   <template id="explorer-tpl">
   <section class="window browser">
     <header class="titlebar">
-      <img src="Pixel2000/scalable/places/folder-pictures.svg" alt="">
-      <h2 class="x-title">All – Icon Explorer</h2>
+      <img src="Pixel2000/scalable/preferences/preferences-desktop-icons.svg" alt="">
+      <h2 class="x-title">Icons — Pixel2000</h2>
     </header>
 
     <div class="toolbar">
       <label class="field search">
-        <span>Find:</span>
-        <input class="x-search" type="search" placeholder="icon or app name…" autocomplete="off" spellcheck="false">
+        <input class="x-search" type="search" placeholder="Search icons or apps…" autocomplete="off" spellcheck="false" aria-label="Search icons">
       </label>
       <div class="toolbar-group" role="group" aria-label="Icon size">
-        <span class="label">Size:</span>
+        <span class="label">Size</span>
         <button class="tool" data-size="16">16</button>
         <button class="tool" data-size="24">24</button>
         <button class="tool" data-size="32">32</button>
@@ -90,11 +134,11 @@
         <button class="tool" data-size="96">96</button>
       </div>
       <div class="toolbar-group" role="group" aria-label="View">
-        <button class="tool icon-tool" data-view="icons" title="Icons"><img src="Pixel2000/scalable/actions/view-list-icons.svg" alt="Icons view"></button>
-        <button class="tool icon-tool" data-view="details" title="Details"><img src="Pixel2000/scalable/actions/view-list-details.svg" alt="Details view"></button>
+        <button class="tool icon-tool" data-view="icons" title="Icons"><img src="Pixel2000/scalable/actions/view-list-icons.svg" alt="Icons view" width="16" height="16"></button>
+        <button class="tool icon-tool" data-view="details" title="Details"><img src="Pixel2000/scalable/actions/view-list-details.svg" alt="Details view" width="16" height="16"></button>
       </div>
       <label class="field sort">
-        <span>Sort:</span>
+        <span class="label">Sort</span>
         <span class="select-wrap"><select class="x-sort">
           <option value="updated">Recently updated</option>
           <option value="added">Recently added</option>
@@ -102,7 +146,7 @@
           <option value="oldest">Oldest first</option>
         </select></span>
       </label>
-      <button class="tool x-groups" aria-pressed="true" title="Show in Groups: arrange icons under headings by kind">Show in Groups</button>
+      <button class="tool x-groups" aria-pressed="true" title="Show in Groups: arrange icons under headings by kind">Groups</button>
       <!-- Review test bench: shown only when the dev server answers api/review. -->
       <div class="toolbar-group review-bar" role="group" aria-label="Review" hidden>
         <button class="tool x-review-mode" aria-pressed="false" title="While on, clicking an icon marks it for redo (click again to unmark)">Review: off</button>
@@ -112,44 +156,204 @@
 
     <div class="tabs x-tabs" role="tablist"></div>
 
-    <div class="pane sunken">
+    <div class="pane">
       <div class="grid x-grid" role="list"></div>
       <p class="empty x-empty" hidden>No icons match “<span class="x-empty-q"></span>”.</p>
     </div>
 
     <footer class="statusbar">
-      <span class="status-cell grow x-count">0 object(s)</span>
+      <span class="status-cell grow x-count">0 items</span>
       <span class="status-cell x-sel">Click an icon for its properties</span>
     </footer>
   </section>
   </template>
 
+  <!-- Plasma style: the panel, popups and controls -->
+  <section class="window plasma" id="plasma" data-short="Plasma style" aria-labelledby="plasma-title" hidden>
+    <header class="titlebar">
+      <img src="Pixel2000/scalable/preferences/preferences-desktop-plasma-theme.svg" alt="">
+      <h2 id="plasma-title">Plasma Style — Pixel2000</h2>
+    </header>
+    <div class="window-body">
+      <p>The Plasma style draws the panel, the launcher, tray popups, tooltips and the controls inside them. It uses 4&nbsp;px art pixels, a black outline and stepped corners, and stays dark under either colour scheme.</p>
+
+      <h3 class="sect">Panel</h3>
+      <div class="stage">
+        <div class="pp-panel" aria-hidden="true">
+          <span class="pp-launch"><img src="Pixel2000/scalable/apps/start-here-kde.svg" alt="" width="28" height="28"></span>
+          <span class="pp-task"><img src="Pixel2000/scalable/apps/org.kde.dolphin.svg" alt="" width="28" height="28"></span>
+          <span class="pp-task focus"><img src="Pixel2000/scalable/apps/firefox.svg" alt="" width="28" height="28"></span>
+          <span class="pp-task hover"><img src="Pixel2000/scalable/apps/utilities-terminal.svg" alt="" width="28" height="28"></span>
+          <span class="pp-task attention"><img src="Pixel2000/scalable/apps/org.kde.neochat.svg" alt="" width="28" height="28"></span>
+          <span class="pp-gap"></span>
+          <span class="mono" style="--src:url('Pixel2000/scalable/status/network-wireless-100.svg')"></span>
+          <span class="mono" style="--src:url('Pixel2000/scalable/status/audio-volume-high.svg')"></span>
+          <span class="mono" style="--src:url('Pixel2000/scalable/status/battery-080-charging.svg')"></span>
+          <span class="pp-clock">12:00</span>
+        </div>
+        <ul class="legend">
+          <li><b>Pill ends</b> stepped on the 4&nbsp;px grid, 44&nbsp;px tall, floating.</li>
+          <li><b>Task states:</b> normal, <span class="key focus">focused</span>, <span class="key hover">hover</span>, <span class="key attention">needs attention</span>.</li>
+          <li><b>Tray glyphs</b> are flat white and follow the panel's text colour.</li>
+        </ul>
+      </div>
+
+      <h3 class="sect">Popups and tooltips</h3>
+      <div class="stage popups">
+        <div class="pp-popup" aria-hidden="true">
+          <p class="pp-head">Volume</p>
+          <div class="pp-row"><span class="mono" style="--src:url('Pixel2000/scalable/status/audio-volume-high.svg')"></span><span>Speakers</span><span class="pp-slider"><i style="width:70%"></i></span><span>70%</span></div>
+          <div class="pp-row"><span class="mono" style="--src:url('Pixel2000/scalable/status/microphone-sensitivity-medium.svg')"></span><span>Microphone</span><span class="pp-slider"><i style="width:45%"></i></span><span>45%</span></div>
+          <div class="pp-item">Speakers <small>Default output</small></div>
+          <div class="pp-item sel">Headphones <small>Plugged in</small></div>
+        </div>
+        <div class="pp-tooltip" aria-hidden="true"><b>Firefox</b><br>3 windows</div>
+      </div>
+
+      <h3 class="sect">Controls</h3>
+      <div class="stage controls" aria-hidden="true">
+        <span class="pp-btn">Button</span>
+        <span class="pp-btn hover">Hover</span>
+        <span class="pp-btn pressed">Pressed</span>
+        <span class="pp-field">Search…</span>
+        <span class="pp-check on"></span><span class="pp-check"></span>
+        <span class="pp-radio on"></span><span class="pp-radio"></span>
+        <span class="pp-switch on"><i></i></span><span class="pp-switch"><i></i></span>
+        <span class="pp-progress"><i style="width:60%"></i></span>
+      </div>
+      <p class="fine">Plasma style id <code>pixel2000</code>. Apply it with <code>plasma-apply-desktoptheme pixel2000</code>.</p>
+    </div>
+  </section>
+
+  <!-- Window decoration: Aurorae frame and title buttons -->
+  <section class="window decoration" id="decoration" data-short="Window decoration" aria-labelledby="deco-title" hidden>
+    <header class="titlebar">
+      <img src="Pixel2000/scalable/preferences/preferences-desktop-theme-windowdecorations.svg" alt="">
+      <h2 id="deco-title">Window Decoration — Pixel 2000</h2>
+    </header>
+    <div class="window-body">
+      <p>An Aurorae decoration for KWin: a black pixel outline with cut corners, a navy-to-blue title bar and flat title buttons that show a key face only under the pointer. Every window on this page wears it.</p>
+      <div class="stage deco-demo" aria-hidden="true">
+        <div class="demo-win off">
+          <div class="titlebar"><img src="Pixel2000/scalable/apps/kate.svg" alt=""><h2>Inactive window</h2><span class="title-buttons" data-demo-buttons></span></div>
+          <div class="demo-body"></div>
+        </div>
+        <div class="demo-win">
+          <div class="titlebar"><img src="Pixel2000/scalable/apps/org.kde.dolphin.svg" alt=""><h2>Active window</h2><span class="title-buttons" data-demo-buttons></span></div>
+          <div class="demo-body"></div>
+        </div>
+      </div>
+      <h3 class="sect">Title buttons</h3>
+      <div class="deco-table" id="deco-table"></div>
+      <h3 class="sect">Measurements</h3>
+      <dl class="specs">
+        <dt>Art pixel</dt><dd>4 px (6 px at 150% scale)</dd>
+        <dt>Title bar</dt><dd>28 px, #000080 → #1084d0; inactive #808080 → #b4b4b4</dd>
+        <dt>Border</dt><dd>4 px black outline, one cell cut from each corner</dd>
+        <dt>Buttons</dt><dd>20 × 20 px, 3 × 3 cell glyphs, 4 px apart</dd>
+        <dt>Shadow</dt><dd>four 4 px steps, no blur</dd>
+      </dl>
+      <p class="fine">Theme <code>__aurorae__svg__Pixel2000</code>. Pick it in System Settings → Colours &amp; Themes → Window Decorations.</p>
+    </div>
+  </section>
+
   <!-- Install -->
   <section class="window install" id="install" data-short="Install" aria-labelledby="install-title" hidden>
     <header class="titlebar">
-      <img src="Pixel2000/scalable/apps/utilities-terminal.svg" alt="">
+      <img src="Pixel2000/scalable/devices/drive-harddisk.svg" alt="">
       <h2 id="install-title">Install Pixel2000</h2>
     </header>
-    <div class="window-body">
-      <p><a href="?q=steam_icon_#browser">Browse Steam launcher icons</a></p>
-      <ol class="steps">
+    <div class="window-body inst">
+      <div class="inst-hero">
+        <div class="inst-shot" aria-hidden="true">
+          <span class="mini-win"><span class="mini-bar"><i></i><i></i><i></i></span><span class="shot-icons"><img src="Pixel2000/scalable/places/folder.svg" alt="" width="16" height="16"><img src="Pixel2000/scalable/places/folder-music.svg" alt="" width="16" height="16"><img src="Pixel2000/scalable/mimetypes/application-zip.svg" alt="" width="16" height="16"><img src="Pixel2000/scalable/places/user-trash-full.svg" alt="" width="16" height="16"></span></span>
+          <span class="mini-panel"><img src="Pixel2000/scalable/apps/start-here-kde.svg" alt="" width="16" height="16"><i class="t on"></i><i class="t"></i><span class="clock-mini">12:00</span></span>
+        </div>
+        <div>
+          <p class="kicker">Free · KDE Plasma 6 · no root needed</p>
+          <p class="inst-title">Take the whole look, or just the parts you like.</p>
+          <div class="button-row">
+            <a class="button default big" href="https://github.com/craftpip/pixel2000/releases/latest/download/pixel2000-suite.tar.gz">Download the whole suite</a>
+            <a class="button big" href="https://github.com/craftpip/pixel2000" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sect">Pick what you want</h3>
+      <p class="inst-note">Each part installs on its own. Download it, then open the System Settings page shown and click <b>Install from File…</b>.</p>
+      <ul class="dl-grid">
+        <li class="dl-card">
+          <img src="Pixel2000/scalable/preferences/preferences-desktop-icons.svg" alt="" width="48" height="48">
+          <b>Icons</b><small>Apps, folders, file types and tray glyphs.</small>
+          <span class="dl-where">System Settings → Icons</span>
+          <a class="button" href="https://github.com/craftpip/pixel2000/releases/latest/download/pixel2000-icons.tar.gz" download>Download</a>
+        </li>
+        <li class="dl-card">
+          <img src="Pixel2000/scalable/preferences/preferences-desktop-plasma-theme.svg" alt="" width="48" height="48">
+          <b>Plasma style</b><small>Pill panel, launcher, popups and tooltips.</small>
+          <span class="dl-where">System Settings → Plasma Style</span>
+          <a class="button" href="https://github.com/craftpip/pixel2000/releases/latest/download/pixel2000-plasma-style.tar.gz" download>Download</a>
+        </li>
+        <li class="dl-card">
+          <img src="Pixel2000/scalable/preferences/preferences-desktop-theme-windowdecorations.svg" alt="" width="48" height="48">
+          <b>Window decoration</b><small>Pixel frame with cut corners and flat buttons.</small>
+          <span class="dl-where">System Settings → Window Decorations</span>
+          <a class="button" href="https://github.com/craftpip/pixel2000/releases/latest/download/pixel2000-window-decoration.tar.gz" download>Download</a>
+        </li>
+        <li class="dl-card">
+          <img src="Pixel2000/scalable/preferences/preferences-desktop-color.svg" alt="" width="48" height="48">
+          <b>Colour schemes</b><small>Pixel 2000 (dark) and Pixel 2000 Light.</small>
+          <span class="dl-where">System Settings → Colors</span>
+          <span class="dl-pair"><a class="button" href="https://github.com/craftpip/pixel2000/releases/latest/download/Pixel2000.colors" download>Dark</a><a class="button" href="https://github.com/craftpip/pixel2000/releases/latest/download/Pixel2000Light.colors" download>Light</a></span>
+        </li>
+      </ul>
+
+      <div class="dl-global">
+        <img src="Pixel2000/scalable/preferences/preferences-desktop-theme-global.svg" alt="" width="64" height="64">
+        <div>
+          <b>Want the whole feel? Add the Global Theme.</b>
+          <p>Install the four parts above, then the Global Theme. Picking it in <b>System Settings → Global Theme</b> switches icons, Plasma style, window decoration and colours together. Tick <i>Use desktop layout from theme</i> to get the floating pill panel too.</p>
+          <span class="dl-pair"><a class="button default" href="https://github.com/craftpip/pixel2000/releases/latest/download/pixel2000-global-theme.tar.gz" download>Global Theme (dark)</a><a class="button" href="https://github.com/craftpip/pixel2000/releases/latest/download/pixel2000-light-global-theme.tar.gz" download>Global Theme (light)</a></span>
+        </div>
+      </div>
+
+      <h3 class="sect">Or install everything with one command</h3>
+      <ol class="inst-steps">
         <li>
-          <p>Clone the repository and run the installer. It copies the theme into <code>~/.local/share/icons/Pixel2000</code>.</p>
-          <pre class="console sunken" id="install-cmd">git clone https://github.com/craftpip/pixel2000.git
-cd pixel2000
-./install.sh</pre>
-          <button class="button" data-copy="install-cmd">Copy</button>
+          <b>Download the whole suite and unpack it</b>
+          <p>Use the button at the top, then extract it. You get a folder called <code>pixel2000</code>.</p>
         </li>
         <li>
-          <p><b>KDE Plasma:</b> open <b>System Settings → Colors &amp; Themes → Icons</b> and choose <b>Pixel2000</b>, or apply it from a terminal:</p>
-          <pre class="console sunken" id="apply-cmd">plasma-apply-icontheme Pixel2000</pre>
-          <button class="button" data-copy="apply-cmd">Copy</button>
-          <p><b>GNOME:</b> GNOME Tweaks → Appearance → Icons. <b>XFCE:</b> Settings → Appearance → Icons. <b>Cinnamon / MATE:</b> Themes → Icons.</p>
+          <b>Open a terminal in that folder</b>
+          <p>In Dolphin, right-click inside the folder and choose <i>Open Terminal Here</i>.</p>
         </li>
         <li>
-          <p>Icons the set doesn't have yet fall back to <code>hicolor</code>. To fill the gaps with another theme, add it to the <code>Inherits=</code> line in <code>Pixel2000/index.theme</code>.</p>
+          <b>Run the installer</b>
+          <p>This installs every part and switches Plasma to it. Your old setup stays installed, so you can switch back in System Settings at any time.</p>
+          <div class="cmd"><pre class="console" id="apply-cmd">./install.sh --apply</pre><button class="button" data-copy="apply-cmd">Copy</button></div>
+          <p class="fine">Like it brighter? Use <code>./install.sh --apply --light</code> for the Pixel 2000 Light colours.</p>
         </li>
       </ol>
+
+      <details class="inst-more">
+        <summary>Pick the parts yourself</summary>
+        <p>Run <code>./install.sh</code> without <code>--apply</code>, then open <b>System Settings → Colours &amp; Themes</b> and choose <b>Pixel2000</b> under Icons and Plasma Style, <b>Pixel 2000</b> under Window Decorations, and <b>Pixel 2000</b> or <b>Pixel 2000 Light</b> under Colours.</p>
+      </details>
+      <details class="inst-more">
+        <summary>Install with git</summary>
+        <div class="cmd"><pre class="console" id="clone-cmd">git clone https://github.com/craftpip/pixel2000.git
+cd pixel2000 &amp;&amp; ./install.sh --apply</pre><button class="button" data-copy="clone-cmd">Copy</button></div>
+        <p class="fine">Pull later and run the installer again to update.</p>
+      </details>
+      <details class="inst-more">
+        <summary>GNOME, XFCE, Cinnamon, MATE or LXQt</summary>
+        <p>The icons work there too. Run <code>./install.sh</code>, then pick <b>Pixel2000</b> as the icon theme in your desktop's appearance settings. The Plasma style, window decoration and colour schemes are for KDE Plasma only.</p>
+      </details>
+      <details class="inst-more">
+        <summary>Uninstall</summary>
+        <p>Switch to other themes in System Settings first, then run:</p>
+        <div class="cmd"><pre class="console" id="uninstall-cmd">./install.sh --uninstall</pre><button class="button" data-copy="uninstall-cmd">Copy</button></div>
+      </details>
     </div>
   </section>
 
@@ -157,15 +361,16 @@ cd pixel2000
   <section class="window about" id="about" data-short="Read me" aria-labelledby="about-title" hidden>
     <header class="titlebar">
       <img src="Pixel2000/scalable/mimetypes/text-x-nfo.svg" alt="">
-      <h2 id="about-title">README.NFO – Notepad</h2>
+      <h2 id="about-title">README.NFO — KWrite</h2>
     </header>
-    <div class="window-body notepad sunken">
+    <div class="window-body notepad">
       <h3>The rules</h3>
       <ul>
-        <li><b>Pixelated but sharp.</b> Whole grid cells, flat colors, deliberate stair steps. No blur, no embedded bitmaps, no smooth strokes.</li>
-        <li><b>Recognition first.</b> Manila folders with a stepped tab, silver drives with a lamp, a ribbed bin that fills up. Each app keeps its shape and signature colors.</li>
+        <li><b>Pixelated but sharp.</b> Whole grid cells, flat colours and deliberate stair steps. No blur, no embedded bitmaps, no smooth strokes.</li>
+        <li><b>One grid for everything.</b> Icons, the panel, popups and window frames share the same chunky pixel, so the desktop reads as one piece.</li>
+        <li><b>Recognition first.</b> Manila folders with a stepped tab, silver drives with a lamp, a ribbed bin that fills up. Each app keeps its shape and signature colours.</li>
         <li><b>Labels drawn by hand.</b> ZIP, XLSX and DOCX are drawn on the grid, never shrunk from a logo, and checked at 24 and 32&nbsp;px.</li>
-        <li><b>White only in the tray.</b> System indicators on the right of the Plasma panel are flat white with no shadow. App and file icons keep their own colors.</li>
+        <li><b>White only in the tray.</b> System indicators on the right of the panel are flat white and follow the panel's text colour. App and file icons keep their own colours.</li>
       </ul>
       <h3>License</h3>
       <p>Artwork under CC BY-SA 4.0. App icons are pixel-art takes on the apps' own logos; those names and logos are trademarks of their owners.</p>
@@ -174,16 +379,15 @@ cd pixel2000
 
 </main>
 
-<!-- Panel: launcher, one button per open window, and the system tray.
-     Tray glyphs are the theme's flat white indicators, drawn for a black panel. -->
+<!-- Panel: the Plasma style's floating pill, with the launcher, an
+     icons-only task manager and the system tray. -->
 <footer class="taskbar" id="taskbar">
   <button class="launcher" id="launcher" aria-haspopup="true" aria-expanded="false" aria-controls="kickoff" title="Application Launcher">
-    <img src="Pixel2000/scalable/apps/start-here-kde.svg" alt="Application Launcher" width="32" height="32">
+    <img src="Pixel2000/scalable/apps/start-here-kde.svg" alt="Application Launcher" width="28" height="28">
   </button>
   <div class="tasks" id="tasks" role="toolbar" aria-label="Open windows"></div>
   <div class="tray" aria-label="System tray">
     <button class="tray-icon" data-tray="klipper-symbolic" title="Clipboard" aria-label="Clipboard"><span class="mono" style="--src:url('Pixel2000/scalable/status/klipper-symbolic.svg')"></span></button>
-    <button class="tray-icon" data-tray="kdeconnect-tray" title="KDE Connect" aria-label="KDE Connect"><span class="mono" style="--src:url('Pixel2000/scalable/status/kdeconnect-tray.svg')"></span></button>
     <button class="tray-icon" data-tray="device-notifier" title="Disks & Devices" aria-label="Disks & Devices"><span class="mono" style="--src:url('Pixel2000/scalable/status/device-notifier.svg')"></span></button>
     <button class="tray-icon" data-tray="notifications" title="Notifications" aria-label="Notifications"><span class="mono" style="--src:url('Pixel2000/scalable/status/notifications.svg')"></span></button>
     <button class="tray-icon" data-tray="preferences-system-bluetooth" title="Bluetooth" aria-label="Bluetooth"><span class="mono" style="--src:url('Pixel2000/scalable/status/preferences-system-bluetooth.svg')"></span></button>
@@ -192,11 +396,11 @@ cd pixel2000
     <button class="tray-icon" data-tray="battery-080-charging" title="Battery: 80%, charging" aria-label="Battery: 80%, charging"><span class="mono" style="--src:url('Pixel2000/scalable/status/battery-080-charging.svg')"></span></button>
     <button class="tray-icon" id="scheme-toggle" title="Switch to dark mode" aria-label="Switch between light and dark mode"><span class="mono" style="--src:url('Pixel2000/scalable/status/redshift-status-on.svg')"></span></button>
     <span class="clock" id="clock" aria-live="off"><span class="clock-time"></span><span class="clock-date"></span></span>
-    <button class="show-desktop" id="show-desktop" title="Show desktop" aria-label="Show desktop"></button>
   </div>
+  <button class="show-desktop" id="show-desktop" title="Peek at Desktop" aria-label="Peek at Desktop"></button>
 </footer>
 
-<!-- Application Launcher: a simple take on Plasma 6 Kickoff. -->
+<!-- Application Launcher: Kickoff in a Plasma style popup. -->
 <section class="kickoff" id="kickoff" aria-label="Application Launcher" hidden>
   <header class="ko-head">
     <img src="Pixel2000/scalable/apps/start-here-kde.svg" alt="" width="32" height="32">
@@ -205,7 +409,7 @@ cd pixel2000
   </header>
   <div class="ko-body">
     <nav class="ko-cats" id="ko-cats" aria-label="Categories"></nav>
-    <div class="ko-list sunken" id="ko-list" role="list"></div>
+    <div class="ko-list" id="ko-list" role="list"></div>
   </div>
   <footer class="ko-foot">
     <div class="ko-tabs" role="tablist">
@@ -225,33 +429,29 @@ cd pixel2000
   <header class="titlebar">
     <span class="p-icon-small"></span>
     <h2 class="p-title">Properties</h2>
-    <span class="title-buttons"><button class="close" data-close aria-label="Close">×</button></span>
   </header>
   <div class="window-body">
-    <div class="tabs static"><span class="tab active">General</span></div>
-    <div class="props-panel raised-panel">
-      <div class="props-head">
-        <span class="p-big"></span>
-        <input class="p-name field-input sunken" readonly aria-label="Icon name">
-      </div>
+    <div class="props-head">
+      <span class="p-big"></span>
+      <input class="p-name field-input" readonly aria-label="Icon name">
+    </div>
+    <hr>
+    <dl class="props-list">
+      <dt>Type:</dt><dd class="p-type"></dd>
+      <dt>Location:</dt><dd class="p-path"></dd>
+    </dl>
+    <hr>
+    <p class="label">Actual size:</p>
+    <div class="sizes p-sizes"></div>
+    <div class="p-review" hidden>
       <hr>
-      <dl class="props-list">
-        <dt>Type:</dt><dd class="p-type"></dd>
-        <dt>Location:</dt><dd class="p-path"></dd>
-      </dl>
+      <label class="review-check"><input type="checkbox" class="p-redo"> I don't like it, redo this icon</label>
+      <textarea class="p-note field-input" rows="2" placeholder="What's wrong? (optional)"></textarea>
+    </div>
+    <div class="p-family" hidden>
       <hr>
-      <p class="label">Actual size:</p>
-      <div class="sizes p-sizes"></div>
-      <div class="p-review" hidden>
-        <hr>
-        <label class="review-check"><input type="checkbox" class="p-redo"> I don't like it, redo this icon</label>
-        <textarea class="p-note field-input sunken" rows="2" placeholder="What's wrong? (optional)"></textarea>
-      </div>
-      <div class="p-family" hidden>
-        <hr>
-        <p class="label">App and its tray icons:</p>
-        <div class="family p-family-list"></div>
-      </div>
+      <p class="label">App and its tray icons:</p>
+      <div class="family p-family-list"></div>
     </div>
     <div class="button-row right">
       <button class="button p-copy">Copy name</button>
@@ -262,29 +462,34 @@ cd pixel2000
 </section>
 </template>
 
-<!-- Display Properties: colour scheme for the site -->
+<!-- Colours: the suite's two colour schemes -->
 <template id="display-tpl">
-<section class="window dialog display" id="display" data-short="Display" role="dialog" aria-labelledby="display-title">
+<section class="window dialog display" id="display" data-short="Colours" role="dialog" aria-labelledby="display-title">
   <header class="titlebar">
-    <img src="Pixel2000/scalable/apps/preferences-desktop.svg" alt="">
-    <h2 id="display-title">Display Properties</h2>
-    <span class="title-buttons"><button class="close" data-close aria-label="Close">×</button></span>
+    <img src="Pixel2000/scalable/preferences/preferences-desktop-color.svg" alt="">
+    <h2 id="display-title">Colours — System Settings</h2>
   </header>
   <div class="window-body">
-    <div class="tabs static"><span class="tab active">Appearance</span></div>
-    <div class="raised-panel schemes">
-      <div class="scheme-preview" aria-hidden="true">
-        <div class="mini off"><div class="bar">Inactive Window</div></div>
-        <div class="mini"><div class="bar">Active Window</div><p>Window text · <span class="sel">Selected</span> · <a href="#display" tabindex="-1">Link</a></p></div>
-      </div>
-      <label class="scheme-row">Scheme:
-        <span class="select-wrap"><select id="scheme">
-          <option value="system">Use system setting</option>
-          <option value="light">Light (Pixel2000 Classic)</option>
-          <option value="dark">Dark (Midnight)</option>
-        </select></span>
-      </label>
+    <p>Two colour schemes paint window contents: <b>Pixel2000</b> (dark) and <b>Pixel2000 Light</b>, the classic grey. Pick one to repaint this page.</p>
+    <div class="scheme-cards" role="radiogroup" aria-label="Colour scheme">
+      <button class="scheme-card" data-scheme-pick="light" role="radio">
+        <span class="sc-preview sc-light"><span class="sc-bar"></span><span class="sc-body"><i></i><i class="sel"></i><i></i></span></span>
+        <b>Pixel2000 Light</b>
+      </button>
+      <button class="scheme-card" data-scheme-pick="dark" role="radio">
+        <span class="sc-preview sc-dark"><span class="sc-bar"></span><span class="sc-body"><i></i><i class="sel"></i><i></i></span></span>
+        <b>Pixel2000</b>
+      </button>
     </div>
+    <label class="scheme-row">
+      <span>Use:</span>
+      <span class="select-wrap"><select id="scheme">
+        <option value="system">Follow the system setting</option>
+        <option value="light">Pixel2000 Light</option>
+        <option value="dark">Pixel2000 (dark)</option>
+      </select></span>
+    </label>
+    <div class="swatches" id="swatches"></div>
     <div class="button-row right">
       <button class="button default" data-close>OK</button>
     </div>
@@ -292,15 +497,6 @@ cd pixel2000
 </section>
 </template>
 
-<script>
-  /* Apply the saved scheme before first paint: system (default), light or dark. */
-  (() => {
-    let pref = 'system';
-    try { pref = localStorage.getItem('p2k.scheme') || 'system'; } catch { /* no storage */ }
-    const dark = pref === 'dark' || (pref !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
-    if (dark) document.documentElement.dataset.scheme = 'dark';
-  })();
-</script>
 <script src="app.js"></script>
 </body>
 </html>

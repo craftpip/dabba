@@ -25,9 +25,12 @@ const TYPE_NAMES = {
 };
 
 const $ = (id) => document.getElementById(id);
+// ?preview draws a fixed screen for the Global Theme's preview pictures
+// (tools/build-packages.py): plain desktop, no saved layout, nothing saved.
+const PREVIEW = new URLSearchParams(location.search).has('preview');
 const store = {
-  get(k, d) { try { return localStorage.getItem('p2k.' + k) ?? d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem('p2k.' + k, v); } catch { /* private mode */ } },
+  get(k, d) { if (PREVIEW) return k === 'scheme' ? new URLSearchParams(location.search).get('preview') || 'light' : d; try { return localStorage.getItem('p2k.' + k) ?? d; } catch { return d; } },
+  set(k, v) { if (PREVIEW) return; try { localStorage.setItem('p2k.' + k, v); } catch { /* private mode */ } },
 };
 
 const state = {
@@ -89,6 +92,7 @@ function visible(ex) {
 
 // ---------- Review test bench ----------
 async function loadReview() {
+  if (PREVIEW) return;
   try {
     const res = await fetch('api/review', { cache: 'no-store' });
     if (!res.ok || !(res.headers.get('content-type') || '').includes('json')) return;
@@ -133,7 +137,7 @@ function renderTabs(ex) {
     </button>`).join('');
   // The title names the tab, so minimized explorers can be told apart.
   const tab = tabs.find((t) => t.id === ex.cat)?.label || 'All';
-  ex.el.title.textContent = `${tab} – Icon Explorer`;
+  ex.el.title.textContent = tab === 'All' ? 'Icons — Pixel2000' : `${tab} — Icons`;
   ex.win.dataset.short = tab === 'All' ? 'All icons' : tab;
 }
 
@@ -190,14 +194,43 @@ function renderGrid(ex) {
   } else {
     rows = list.map(item);
   }
-  grid.innerHTML = (details && list.length
+  grid.innerHTML = details && list.length
     ? '<div class="head"><span></span><span>Name</span><span>Type</span><span class="path">Notes</span></div>'
-    : '') + rows.join('');
+    : '';
+  ex.rows = rows;
+  ex.shown = 0;
+  moreRows(ex);
   ex.el.empty.hidden = list.length > 0 || !state.icons.length;
   ex.el.emptyQ.textContent = ex.q;
-  ex.el.count.textContent = `${list.length} object(s)`;
+  ex.el.count.textContent = `${list.length} item${list.length === 1 ? '' : 's'}`;
   for (const b of ex.win.querySelectorAll('[data-size]')) b.setAttribute('aria-pressed', +b.dataset.size === ex.size);
   for (const b of ex.win.querySelectorAll('[data-view]')) b.setAttribute('aria-pressed', b.dataset.view === ex.view);
+}
+
+// The grid is drawn in batches: the first screenful at once, the rest as the
+// pane scrolls near its end. Thousands of icons never sit in the page at once
+// unless someone scrolls through them all.
+const BATCH = 180;
+function moreRows(ex, n = BATCH) {
+  const grid = ex.el.grid;
+  grid.querySelector('.load-more')?.remove();
+  const html = ex.rows.slice(ex.shown, ex.shown + n).join('');
+  ex.shown = Math.min(ex.rows.length, ex.shown + n);
+  grid.insertAdjacentHTML('beforeend', html);
+  if (ex.shown < ex.rows.length) {
+    const s = document.createElement('div');
+    s.className = 'load-more';
+    grid.append(s);
+    ex.io ||= new IntersectionObserver((seen) => {
+      if (seen.some((e) => e.isIntersecting)) moreRows(ex);
+    }, { root: ex.win.querySelector('.pane'), rootMargin: '0px 0px 900px 0px' });
+    ex.io.observe(s);
+  }
+}
+// Draw enough rows to scroll to `top` (a saved scroll position).
+function fillTo(ex, top) {
+  const pane = ex.win.querySelector('.pane');
+  while (ex.rows && ex.shown < ex.rows.length && pane.scrollHeight < top + pane.clientHeight + 400) moreRows(ex, BATCH * 3);
 }
 
 function render(ex) { renderTabs(ex); renderGrid(ex); }
@@ -239,7 +272,7 @@ function bindExplorer(ex) {
   let t;
   el.search.value = ex.q;
   el.search.addEventListener('input', (e) => {
-    clearTimeout(t); t = setTimeout(() => { ex.q = e.target.value; renderGrid(ex); keep(); }, 80);
+    clearTimeout(t); t = setTimeout(() => { ex.q = e.target.value; renderGrid(ex); ex.win.querySelector('.pane').scrollTop = 0; keep(); }, 150);
   });
   el.tabs.addEventListener('click', (e) => {
     const b = e.target.closest('[data-cat]'); if (!b) return;
@@ -296,8 +329,9 @@ function bindExplorer(ex) {
 // reload.
 const DESK = $('desk');
 const DEFAULTS = { // default width (and height) per window kind
-  welcome: { w: 800 }, browser: { w: 1100, h: 760 }, install: { w: 660 },
-  about: { w: 620 }, display: { w: 440 }, props: { w: 420 },
+  welcome: { w: 860 }, browser: { w: 1100, h: 760 }, install: { w: 760, h: 760 },
+  about: { w: 620 }, display: { w: 480 }, props: { w: 440 },
+  plasma: { w: 780, h: 720 }, decoration: { w: 720, h: 700 },
 };
 const wm = {
   z: 10, cascade: 0, restoring: false, saveTimer: 0,
@@ -317,28 +351,18 @@ const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 const deskSize = () => ({ w: DESK.clientWidth, h: DESK.clientHeight });
 const leftEdge = () => (wm.small.matches ? 8 : $('shortcuts').offsetWidth + 20);
 
-// Title-bar glyphs, drawn on a pixel grid as whole-cell rectangles.
-const glyph = (rects) => `<svg viewBox="0 0 10 9" width="10" height="9" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true">${
-  rects.map(([x, y, w, h]) => `<rect x="${x}" y="${y}" width="${w}" height="${h}"/>`).join('')}</svg>`;
-const GLYPH = {
-  min: glyph([[1, 7, 6, 2]]),
-  max: glyph([[0, 0, 9, 2], [0, 2, 1, 7], [8, 2, 1, 7], [0, 8, 9, 1]]),
-  restore: glyph([[2, 0, 7, 2], [2, 2, 1, 1], [8, 2, 1, 4], [7, 5, 1, 1],
-    [0, 3, 7, 2], [0, 5, 1, 4], [6, 5, 1, 4], [0, 8, 7, 1]]),
-  close: glyph([[1, 1, 2, 1], [7, 1, 2, 1], [2, 2, 2, 1], [6, 2, 2, 1], [3, 3, 4, 1], [4, 4, 2, 1],
-    [3, 5, 4, 1], [2, 6, 2, 1], [6, 6, 2, 1], [1, 7, 2, 1], [7, 7, 2, 1]]),
+// Title-bar glyphs: the Pixel2000 decoration's 3 x 3 cell patterns, drawn as
+// 4 px cells in a 20 px key ('#' = ink).
+const glyph = (rows) => `<svg viewBox="0 0 3 3" width="12" height="12" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true">${
+  rows.flatMap((r, y) => [...r].map((c, x) => (c === '#' ? `<rect x="${x}" y="${y}" width="1" height="1"/>` : ''))).join('')}</svg>`;
+const DECO = {
+  minimize: ['...', '...', '###'], maximize: ['###', '#.#', '###'], restore: ['.##', '##.', '#..'],
+  close: ['#.#', '.#.', '#.#'], keepabove: ['.#.', '###', '...'], keepbelow: ['...', '###', '.#.'],
+  alldesktops: ['#.#', '...', '#.#'], shade: ['###', '...', '...'], help: ['##.', '.#.', '...'],
 };
-// Resize grip: three stepped diagonals, highlight above shadow.
-const GRIP = (() => {
-  let r = '';
-  for (const k of [0, 4, 8]) {
-    for (let t = 0; t < 12 - k; t++) {
-      r += `<rect x="${11 - t}" y="${k + t}" width="1" height="1" fill="var(--shadow)"/>`;
-      if (t < 11 - k) r += `<rect x="${10 - t}" y="${k + t}" width="1" height="1" fill="var(--hi)"/>`;
-    }
-  }
-  return `<svg viewBox="0 0 12 12" width="12" height="12" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`;
-})();
+const GLYPH = { min: glyph(DECO.minimize), max: glyph(DECO.maximize), restore: glyph(DECO.restore), close: glyph(DECO.close) };
+// Resize from the bottom-right corner, as KWin does from the frame edge.
+const GRIP = '';
 
 function rect(win) {
   return { x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight };
@@ -510,12 +534,8 @@ function renderTasks() {
   $('tasks').innerHTML = wins.map((w) => {
     const title = w.querySelector('.titlebar h1, .titlebar h2').textContent;
     const state = w.classList.contains('min') ? ' min' : w.classList.contains('active') ? ' active' : '';
-    return `<button class="task${state}" data-task="${winId(w)}" title="${title.replaceAll('"', '&quot;')}"${state === ' active' ? ' aria-pressed="true"' : ''}>
-      ${winIcon(w, 16)}<span></span></button>`;
+    return `<button class="task${state}" data-task="${winId(w)}" title="${esc(title)}" aria-label="${esc(title)}"${state === ' active' ? ' aria-pressed="true"' : ''}>${winIcon(w, 28)}</button>`;
   }).join('');
-  [...$('tasks').children].forEach((b, k) => {
-    b.querySelector('span:last-child').textContent = wins[k].querySelector('.titlebar h1, .titlebar h2').textContent;
-  });
 }
 function queueTasks() {
   if (tasksQueued) return;
@@ -575,11 +595,13 @@ const FAVORITES = ['firefox', 'org.kde.dolphin', 'org.kde.konsole', 'systemsetti
   'org.videolan.VLC', 'gimp', 'org.gimp.GIMP', 'steam', 'thunderbird', 'org.kde.okular', 'obsidian',
   'code', 'com.discordapp.Discord', 'org.telegram.desktop', 'org.kde.spectacle'];
 const PLACES = [
-  { open: 'browser', name: 'All icons', sub: 'Browse every icon', icon: 'places/folder.svg' },
+  { open: 'welcome', name: 'Pixel2000', sub: 'The whole pack', icon: 'preferences/preferences-desktop-theme-global.svg' },
+  { open: 'browser', name: 'Icons', sub: 'Browse every icon', icon: 'preferences/preferences-desktop-icons.svg' },
+  { open: 'plasma', name: 'Plasma style', sub: 'Panel, popups, controls', icon: 'preferences/preferences-desktop-plasma-theme.svg' },
+  { open: 'decoration', name: 'Window decoration', sub: 'Frame and title buttons', icon: 'preferences/preferences-desktop-theme-windowdecorations.svg' },
+  { open: 'display', name: 'Colours', sub: 'Pixel2000 and Pixel2000 Light', icon: 'preferences/preferences-desktop-color.svg' },
   { open: 'install', name: 'Install', sub: 'Get Pixel2000', icon: 'devices/drive-harddisk.svg' },
-  { open: 'welcome', name: 'Welcome', sub: 'About this theme', icon: 'apps/start-here-kde.svg' },
   { open: 'about', name: 'Read me', sub: 'The drawing rules', icon: 'mimetypes/text-x-nfo.svg' },
-  { open: 'display', name: 'Display', sub: 'Light or dark scheme', icon: 'apps/preferences-desktop.svg' },
   { href: 'https://github.com/craftpip/pixel2000', name: 'Source', sub: 'GitHub repository', icon: 'places/folder-network.svg' },
 ];
 const ko = { tab: 'apps', cat: 'favorites' };
@@ -705,6 +727,7 @@ function closeWin(win) {
   win.classList.remove('active');
   if (win.classList.contains('dialog') || win.classList.contains('dynamic')) {
     if (win.classList.contains('props-win')) wm.props.delete(win.dataset.key);
+    explorers.get(winId(win))?.io?.disconnect();
     explorers.delete(winId(win));
     wm.scroll.delete(winId(win));
     win.remove();
@@ -768,10 +791,8 @@ function restoreDesk() {
   try { saved = JSON.parse(store.get('desk', 'null')); } catch { saved = null; }
   wm.restoring = true;
   if (!saved || saved.v !== 1 || !Array.isArray(saved.wins)) {
-    // First visit: the icon explorer, filling the free desktop.
-    const win = createExplorer(), d = deskSize(), left = leftEdge();
-    setRect(win, { x: left, y: 8, w: Math.min(1280, d.w - left - 12), h: d.h - 16 });
-    showWin(win);
+    // First visit: the pack at a glance.
+    showWin(findWin('welcome'));
   } else {
     const minimized = [];
     for (const s of saved.wins) {
@@ -802,6 +823,7 @@ function applyScroll(skip = []) {
   for (const [id, top] of [...wm.scroll]) {
     const win = findWin(id);
     if (!win || skip.includes(id) || win.hidden) continue;
+    if (explorers.has(id)) fillTo(explorers.get(id), top);
     scroller(win).scrollTop = top;
     wm.scroll.delete(id);
   }
@@ -870,7 +892,20 @@ function applyScheme() {
   }
   const sel = $('scheme');
   if (sel) sel.value = SCHEMES.includes(pref) ? pref : 'system';
+  for (const b of document.querySelectorAll('[data-scheme-pick]')) b.setAttribute('aria-checked', (b.dataset.schemePick === 'dark') === dark);
+  const sw = $('swatches');
+  if (sw) {
+    sw.innerHTML = SWATCHES[dark ? 'dark' : 'light'].map(([name, hex]) =>
+      `<span class="swatch"><i style="background:${hex}"></i><span>${name}<br><code>${hex}</code></span></span>`).join('');
+  }
 }
+// The colour schemes' main roles (Pixel2000.colors, Pixel2000Light.colors).
+const SWATCHES = {
+  light: [['Window', '#d4d0c8'], ['View', '#ffffff'], ['Button', '#dfdcd4'], ['Text', '#000000'],
+    ['Selection', '#b5d5f5'], ['Focus', '#1084d0'], ['Title bar', '#000080'], ['Title fade', '#1084d0']],
+  dark: [['Window', '#2e3237'], ['View', '#25282c'], ['Button', '#3a3f46'], ['Text', '#eff0f1'],
+    ['Selection', '#0c3a8f'], ['Focus', '#1084d0'], ['Hover', '#5ab4f0'], ['Panel', '#202326']],
+};
 function setScheme(name) {
   store.set('scheme', SCHEMES.includes(name) ? name : 'system');
   applyScheme();
@@ -887,6 +922,8 @@ function ensureDisplay() {
     const sel = win.querySelector('#scheme');
     sel.value = SCHEMES.includes(store.get('scheme', 'system')) ? store.get('scheme', 'system') : 'system';
     sel.addEventListener('change', () => setScheme(sel.value));
+    for (const b of win.querySelectorAll('[data-scheme-pick]')) b.addEventListener('click', () => setScheme(b.dataset.schemePick));
+    applyScheme();
   }
   return win;
 }
@@ -986,6 +1023,17 @@ async function copy(text, btn) {
   setTimeout(() => { btn.textContent = old; }, 1200);
 }
 
+// The Window decoration window: title buttons in every state.
+function renderDecoration() {
+  const key = (k, cls = '') => `<i class="${cls}">${glyph(DECO[k])}</i>`;
+  for (const tb of document.querySelectorAll('[data-demo-buttons]')) tb.innerHTML = key('minimize') + key('maximize') + key('close');
+  const names = { minimize: 'Minimize', maximize: 'Maximize', restore: 'Restore', close: 'Close', keepabove: 'Keep above',
+    keepbelow: 'Keep below', alldesktops: 'All desktops', shade: 'Shade', help: 'Help' };
+  const cell = (k, cls, off = false) => `<span class="bar-cell${off ? ' off' : ''}"><span class="title-buttons">${key(k, cls)}</span></span>`;
+  $('deco-table').innerHTML = '<span class="h n">Button</span><span class="h">Normal</span><span class="h">Hover</span><span class="h">Pressed</span><span class="h">Inactive</span>' +
+    Object.entries(names).map(([k, n]) => `<span class="n">${n}</span>${cell(k, '')}${cell(k, 'hover')}${cell(k, 'pressed')}${cell(k, '', true)}`).join('');
+}
+
 function bind() {
   // One set of handlers for every window, including Properties windows added later.
   document.addEventListener('click', (e) => {
@@ -1069,6 +1117,7 @@ async function refreshIcons() {
   for (const ex of explorers.values()) {
     const pane = ex.win.querySelector('.pane'), top = pane.scrollTop;
     render(ex);
+    fillTo(ex, top);
     pane.scrollTop = top;
   }
   for (const [key, win] of wm.props) {
@@ -1083,6 +1132,7 @@ async function refreshIcons() {
 
 function showStats() {
   const by = (c) => state.icons.filter((i) => i.c === c).length;
+  $('pack-icons').textContent = `${state.icons.length.toLocaleString()} icons: apps, folders, file types, tray`;
   $('stats').textContent =
     `${by('folders')} folders · ${by('files')} file types · ${by('apps')} apps · ${by('drives') + by('toolbar')} drives & tools · ${by('emblems')} emblems · ${by('settings')} settings · ${by('tray')} tray icons · ${by('widgets')} widgets · ${by('emoji')} emoji · ${by('symbolic')} symbolic · ${state.icons.length} in all`;
 }
@@ -1090,9 +1140,19 @@ function showStats() {
 async function main() {
   const query = new URLSearchParams(location.search).get('q');
   bind();
+  renderDecoration();
   bindDesk();
   bindPanel();
   restoreDesk();
+  // Each time the site is opened (a new tab or visit), the introduction comes
+  // first, on top of any saved windows. A reload in the same tab keeps the
+  // layout as it was, unless every window was closed: then the introduction
+  // comes back, so the page is never an empty desktop.
+  let opened = false;
+  try { opened = sessionStorage.getItem('p2k.opened') === '1'; sessionStorage.setItem('p2k.opened', '1'); } catch { /* no storage */ }
+  const empty = !DESK.querySelector('.win:not([hidden])') && !wm.pending.length;
+  if (PREVIEW) document.body.classList.add('preview');
+  else if ((!opened || empty) && query === null && !location.hash) showWin(findWin('welcome'));
   let data;
   try {
     data = await loadIcons();
@@ -1112,7 +1172,17 @@ async function main() {
   // A link such as ?q=steam_icon_#browser opens a new explorer with that
   // search. The address is then cleared, so a refresh brings back the saved
   // layout (a window closed after that stays closed).
-  if (query !== null) {
+  if (PREVIEW) {
+    for (const w of [...DESK.querySelectorAll('.win:not([hidden])')]) closeWin(w);
+    const d = deskSize(), left = leftEdge();
+    const ex = createExplorer({ cat: 'apps', size: 48, view: 'icons', groups: false, sort: 'updated' });
+    setRect(ex, { x: left, y: 24, w: Math.round(d.w * 0.52), h: d.h - 60 });
+    showWin(ex);
+    const pl = findWin('plasma');
+    setRect(pl, { x: Math.round(left + d.w * 0.52 - 40), y: 90, w: Math.min(760, d.w - left - d.w * 0.52 + 20), h: d.h - 140 });
+    showWin(pl);
+    document.documentElement.dataset.ready = '1';
+  } else if (query !== null) {
     const ex = explorers.get(winId(createExplorer({ q: query })));
     for (const icon of visible(ex)) state.collapsed.delete(`${icon.c}|${icon.g || 'Other'}`);
     renderGrid(ex);
