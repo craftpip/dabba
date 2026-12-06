@@ -2,7 +2,7 @@
 
 A subsequent [purpose and identity audit](APPS-CHOICES.md) corrects misleading subjects that passed the earlier readability review.
 
-Reviewed all 502 Apps drawings and their existing alias relationships. Corrected 182 drawings; retained 320. No icon artwork outside `Dabba/scalable/apps/` was changed.
+Reviewed all 502 Apps drawings and their existing alias relationships. Corrected 182 drawings; retained 320. No icon artwork outside `dabba/scalable/apps/` was changed.
 
 The owner explicitly requested this review after previously reserving visual testing. Inspected 24, 32 and 96 px on white, desktop blue `#3a6ea5` and black, using nearest-neighbour enlarged sheets. Also checked the corrected Adobe and JetBrains families in the existing live explorer at http://127.0.0.1:8765/.
 

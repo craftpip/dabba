@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
-THEME = Path(__file__).resolve().parents[1] / "Dabba"
+THEME = Path(__file__).resolve().parents[1] / "dabba"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 adaptive_mono = __import__("adaptive-mono")
 APPS = THEME / "scalable/apps"

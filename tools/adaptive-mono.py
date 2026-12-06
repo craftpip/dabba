@@ -20,7 +20,7 @@ import re
 import sys
 from pathlib import Path
 
-THEME = Path(__file__).resolve().parents[1] / 'Dabba'
+THEME = Path(__file__).resolve().parents[1] / 'dabba'
 FILL = re.compile(r'fill="(#[0-9a-fA-F]{3}(?:[0-9a-fA-F]{3})?)"')
 STYLE_ID = 'current-color-scheme'
 

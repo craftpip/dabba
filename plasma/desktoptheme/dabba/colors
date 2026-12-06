@@ -107,8 +107,8 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [General]
-ColorScheme=Dabba
-Name=Dabba
+ColorScheme=dabba
+Name=dabba
 shadeSortColumn=true
 
 [KDE]

@@ -7,11 +7,11 @@
       }
     ],
     "Category": "Plasma Look And Feel",
-    "Description": "The whole Dabba suite with the classic light grey colour scheme: pixel-art icons, Plasma style, window decoration and colours.",
+    "Description": "The whole dabba suite with the classic light grey colour scheme: pixel-art icons, Plasma style, window decoration and colours.",
     "EnabledByDefault": true,
     "Id": "org.dabba.light.desktop",
     "License": "CC-BY-SA-4.0",
-    "Name": "Dabba Light",
+    "Name": "dabba light",
     "Version": "1.0",
     "Website": "https://github.com/craftpip/dabba"
   }

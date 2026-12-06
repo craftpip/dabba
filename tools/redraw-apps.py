@@ -8,7 +8,7 @@ import json
 import xml.etree.ElementTree as ET
 import app_art
 ROOT=Path(__file__).resolve().parents[1]
-APPS=ROOT/'Dabba/scalable/apps'
+APPS=ROOT/'dabba/scalable/apps'
 REFERENCES={'claude-desktop','google-chrome','medu-waveform-outlined','cs2','obsidian','start-here-kde','org.kde.neochat.tray'}
 
 def main():

@@ -1,4 +1,4 @@
-"""Hand-authored Dabba application artwork, on the 32-cell grid.
+"""Hand-authored dabba application artwork, on the 32-cell grid.
 
 Coordinates describe original drawings, never conversions of source artwork.
 Large steps and quiet one-cell rims accompany two-cell structural symbols.

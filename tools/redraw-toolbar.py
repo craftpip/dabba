@@ -311,16 +311,16 @@ def svg(pixels,size,title,adaptive=False):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source-revision', help='Reapply edits to original Dabba artwork at this Git revision')
+    parser.add_argument('--source-revision', help='Reapply edits to original dabba artwork at this Git revision')
     args=parser.parse_args()
     source={}
     if args.source_revision:
         data=subprocess.check_output(['git','archive','--format=tar',args.source_revision,
-            'Dabba/scalable/actions','Dabba/16x16/actions','Dabba/22x22/actions'],cwd=ROOT)
+            'dabba/scalable/actions','dabba/16x16/actions','dabba/22x22/actions'],cwd=ROOT)
         with tarfile.open(fileobj=io.BytesIO(data)) as archive:
             source={p.name:archive.extractfile(p).read().decode() for p in archive
                     if p.isfile() and p.name.endswith('.svg')}
-    files=[p for p in sorted((ROOT/'Dabba').glob('*/actions/*.svg')) if not p.is_symlink()]
+    files=[p for p in sorted((ROOT/'dabba').glob('*/actions/*.svg')) if not p.is_symlink()]
     plan=[]
     for path in files:
         old=source.get(str(path.relative_to(ROOT)),path.read_text());root=ET.fromstring(old)

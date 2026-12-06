@@ -1,4 +1,4 @@
-// Dabba panel: one floating pill at the bottom of each screen, as on
+// dabba panel: one floating pill at the bottom of each screen, as on
 // the showcase site. Applied only when "Use desktop layout from theme" is
 // ticked in System Settings > Global Theme.
 var screens = screenCount;

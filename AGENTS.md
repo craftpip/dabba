@@ -1,8 +1,8 @@
-# Dabba agent instructions
+# dabba agent instructions
 
 - Read [`docs/DESIGN.md`](docs/DESIGN.md) before creating or editing any icon.
 - The theme must be complete: every Breeze icon name and every installed
-  app's icon resolves to Dabba, as a drawing or an alias link. Ranked lists
+  app's icon resolves to dabba, as a drawing or an alias link. Ranked lists
   set the order of work, never the scope. Track progress with
   `python3 tools/coverage.py`; the work is done when it exits 0.
 - Every icon here is drawn from scratch on the pixel grid. Never copy, trace,
@@ -25,7 +25,7 @@
   consistently in tools, Compose, documentation, and reports. Do not start a
   second review site on another port.
 - Run `docker compose up -d` (or `python3 tools/review-server.py --port 8765`).
-  Serve `site/` and `Dabba/` live. Never use `python -m http.server` from
+  Serve `site/` and `dabba/` live. Never use `python -m http.server` from
   `_site/` for review: the builder deletes and recreates that directory, leaving
   the server attached to a deleted directory.
 - The site root is the public homepage (`site/index.html`). The icon
@@ -109,7 +109,7 @@ change comes from a review, a failed check or a bug.
 
 **Names and files**
 - App icons never use a name ending in `-symbolic`, and never use a name that
-  already exists in another `Dabba/scalable/*` folder. Icon lookup goes by
+  already exists in another `dabba/scalable/*` folder. Icon lookup goes by
   name, so a clash replaces the other icon everywhere.
 - If two icons clash, the tray (`status/`), `places/`, `mimetypes/` and
   `actions/` icon wins. Move the app icon to a new, specific key, for example
@@ -186,7 +186,7 @@ other names `al`. For example, tab `apps` and group `Internet & chat`:
 `curl -s localhost:8765/icons.json | python3 -c "import json,sys; [print(i['n']) for i in json.load(sys.stdin)['icons'] if i['c'] == 'apps' and i.get('g') == 'Internet & chat']"`
 Tab ids and their folders are in `categories` in the same JSON. App groups
 come from `tools/app-groups.tsv`. The file is
-`Dabba/scalable/<folder>/<name>.svg`.
+`dabba/scalable/<folder>/<name>.svg`.
 
 **Steps**
 1. Write the list down, then group it by kind of fix (lettering, contrast,
@@ -203,7 +203,7 @@ come from `tools/app-groups.tsv`. The file is
    `_preview/fix-redo-<name>.png`, and run the three checks from "Checking
    every fix".
 5. Look at each icon on the dev site. Reload; there's no build step, because
-   the site reads `Dabba/` live. Check 24, 32 and 96 px. For marks, the
+   the site reads `dabba/` live. Check 24, 32 and 96 px. For marks, the
    **Marked: N** filter shows only the marked icons.
 6. Commit each kind of fix, naming the request and the icons, for example
    `Fix: redraw Apps › Internet & chat in the house style (discord,

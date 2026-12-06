@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw the showcase site's frame pieces from the Dabba Plasma pack.
+"""Draw the showcase site's frame pieces from the dabba Plasma pack.
 
 The site's panel, popups and window edges copy the pack's Plasma style and
 window decoration: 4 px art pixels, a black one-pixel outline and stepped

@@ -28,7 +28,7 @@ def main():
   if entry['status']!='redrawn':continue
   key=entry['key'];name=key.split('/',1)[1]
   old=drawing(PREVIEW/'apps-redo-before'/f'{name}.svg')
-  new=drawing(ROOT/'Dabba/scalable'/f'{key}.svg')
+  new=drawing(ROOT/'dabba/scalable'/f'{key}.svg')
   out=Image.new('RGB',(630,510));text=ImageDraw.Draw(out)
   for row,bg in enumerate(['#ffffff','#3a6ea5','#000000']):
    for col,(label,art) in enumerate([('Before',old),('After',new)]):

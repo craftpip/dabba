@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Write docs/POPULAR-APPS.md: popular developer, creative and business apps
-and whether Dabba has their icon yet. The list lives in popular_apps.py."""
+and whether dabba has their icon yet. The list lives in popular_apps.py."""
 import sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 from popular_apps import GROUPS  # noqa: E402
 
-have = {p.stem for p in (ROOT / 'Dabba').rglob('*.svg')}
+have = {p.stem for p in (ROOT / 'dabba').rglob('*.svg')}
 lines = ['# Popular apps for developers, creative work and business', '',
          'Apps people commonly install on Linux, whether or not they are on the owner\'s',
          'machine. The first icon key is the one to draw (usually the Flathub app ID,',

@@ -2,7 +2,7 @@
 """Serve the site live from the repo, plus the review test bench API
 (development only).
 
-Pages come from site/ and icons from Dabba/ as they are on disk, and
+Pages come from site/ and icons from dabba/ as they are on disk, and
 icons.json is rebuilt whenever a theme folder changes. A newly drawn icon
 shows up on the next reload, with no build step.
 
@@ -48,7 +48,7 @@ class LiveManifest:
     def signature():
         # Adding, removing or renaming a file changes its folder's mtime;
         # editing one changes its own. Group lists live in tools/.
-        stamps = [(str(p), p.stat().st_mtime_ns) for p in (ROOT / 'Dabba').rglob('*')
+        stamps = [(str(p), p.stat().st_mtime_ns) for p in (ROOT / 'dabba').rglob('*')
                   if p.is_dir() or p.suffix == '.svg']
         stamps += [(str(p), p.stat().st_mtime_ns) for p in (ROOT / 'tools').glob('*.*')
                    if p.suffix in ('.py', '.tsv')]
@@ -92,8 +92,8 @@ class Handler(SimpleHTTPRequestHandler):
     live = None  # LiveManifest when serving straight from the repo
 
     def translate_path(self, path):
-        # Live mode: pages from site/, the theme from the repo's Dabba/.
-        if self.live and path.split('?')[0].startswith('/Dabba/'):
+        # Live mode: pages from site/, the theme from the repo's dabba/.
+        if self.live and path.split('?')[0].startswith('/dabba/'):
             rel = super().translate_path(path)[len(self.directory):].lstrip('/')
             return str(ROOT / rel)
         return super().translate_path(path)
@@ -104,7 +104,7 @@ class Handler(SimpleHTTPRequestHandler):
             # URL: those can be cached for good, which keeps the explorer fast.
             # Everything else is checked again on each load.
             path, _, query = self.path.partition('?')
-            versioned = path.startswith('/Dabba/') and query.startswith('v=')
+            versioned = path.startswith('/dabba/') and query.startswith('v=')
             self.send_header('Cache-Control', 'public, max-age=31536000, immutable' if versioned else 'no-cache')
         super().end_headers()
 

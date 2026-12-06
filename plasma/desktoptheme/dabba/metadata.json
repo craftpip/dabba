@@ -10,11 +10,11 @@
       }
     ],
     "Category": "",
-    "Description": "Pixel-art Plasma style: a floating pill panel, popups with stepped corners and flat white tray glyphs. Part of the Dabba suite.",
+    "Description": "Pixel-art Plasma style: a floating pill panel, popups with stepped corners and flat white tray glyphs. Part of the dabba suite.",
     "EnabledByDefault": true,
     "Id": "dabba",
     "License": "LGPL",
-    "Name": "Dabba",
+    "Name": "dabba",
     "Version": "1.0",
     "Website": "https://github.com/craftpip/dabba"
   },

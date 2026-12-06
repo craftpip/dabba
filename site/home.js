@@ -1,5 +1,5 @@
-// Dabba homepage: the icon lab (groups, search, close-up) and the copy button.
-const THEME = 'Dabba';
+// dabba homepage: the icon lab (groups, search, close-up) and the copy button.
+const THEME = 'dabba';
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 

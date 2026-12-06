@@ -2,7 +2,7 @@
 
 ## The goal: a complete theme with no gaps
 
-Dabba is finished only when **every** icon name has a Dabba version
+dabba is finished only when **every** icon name has a dabba version
 and nothing ever falls back to Breeze or hicolor. That covers every app,
 folder, file type, device, action, emblem, settings page, applet, status icon,
 emote and symbolic name. The measuring stick is Breeze, KDE's reference theme,
@@ -64,7 +64,7 @@ drawing more icons:
    "Needs a launcher override" list.
 3. **Rule for every future icon.** Never save an app icon under a name ending
    in `-symbolic`, or under any name that already exists in another
-   `Dabba/scalable/*` folder. Use the override list instead.
+   `dabba/scalable/*` folder. Use the override list instead.
 4. **nvtop lettering.** At 24 and 32 px, "NVTOP" reads as "NVTCP": the O is open
    and the strokes are only 1 px. Redraw the label with 2-pixel-wide strokes and
    a closed O. If five letters don't fit, use a GPU-card silhouette with a
@@ -89,7 +89,7 @@ each section, run `tools/check-icons.py`, `tools/list-missing-apps.py` and
 ## Phase 2: list the missing non-app icons
 
 Write `tools/list-missing-icons.py`. For each context, list the names Breeze
-has (`/usr/share/icons/breeze`) that Dabba lacks:
+has (`/usr/share/icons/breeze`) that dabba lacks:
 
 - `places`
 - `mimetypes`
@@ -123,8 +123,8 @@ alphabetically, so the list doesn't show what to draw first. Fix
      folders, `node_modules`, `.git`, venvs and build folders. Write **counts
      only**. Never write file names or paths into the repo.
    Rank file types by files on disk first, then by MIME references.
-2. **Leave out names Dabba already has in any folder.** 86 entries carry
-   an "Existing Dabba key" line, for example `network-wireless-symbolic` in
+2. **Leave out names dabba already has in any folder.** 86 entries carry
+   an "Existing dabba key" line, for example `network-wireless-symbolic` in
    `status/`. Lookup goes by name, not folder, so they are already covered, and
    drawing them again breaks the name-clash rule in `AGENTS.md`.
 3. **Move every `-symbolic` name out of the main list.** That's 2,431 names.
@@ -165,7 +165,7 @@ ranking is now sensible: `image-png`, `text-x-python`, `text-x-markdown`, and
    of their own, so they help more than any single format, even though they
    rank 9th–31st. Then follow the ranked list.
 3. **Aliases follow the name-clash rule.** Before adding an alias symlink,
-   check that the name doesn't already exist in any `Dabba/scalable/*`
+   check that the name doesn't already exist in any `dabba/scalable/*`
    folder. Extend `tools/check-icons.py` to check every symlink in the theme:
    it must be relative, point to an existing file in the same folder, and not
    clash with a name in another folder.
@@ -178,13 +178,13 @@ ranking is now sensible: `image-png`, `text-x-python`, `text-x-markdown`, and
 ## Phase 3a: the full folder set (do this first in Phase 3)
 
 When you change a folder's icon in Dolphin (**Properties → click the icon →
-Select Icon → Places**), KDE lists every folder icon the theme has. Dabba
+Select Icon → Places**), KDE lists every folder icon the theme has. dabba
 has only 24 places icons. Breeze has 90 standard non-symbolic folder names,
 so the picker would show a mix of pixel folders and smooth Breeze ones. Draw
-all 72 missing names so the picker is entirely Dabba.
+all 72 missing names so the picker is entirely dabba.
 
 **How to draw them**
-- Start every folder from `Dabba/scalable/places/folder.svg`. Copy its
+- Start every folder from `dabba/scalable/places/folder.svg`. Copy its
   pixels exactly, including the outline, tab, shading and size, so the whole
   set lines up when shown side by side.
 - **Colour folders** (10): `folder-blue`, `folder-brown`, `folder-cyan`, `folder-green`, `folder-grey`, `folder-magenta`, `folder-orange`, `folder-red`, `folder-violet`, `folder-yellow`. Recolour only the
@@ -258,7 +258,7 @@ Draw in this order:
 
 ## Phase 4: toolbar and menu actions (16, 22 and 24 px)
 
-Dabba has only 6 action icons. Draw the actions that Dolphin, Kate, Konsole
+dabba has only 6 action icons. Draw the actions that Dolphin, Kate, Konsole
 and the Plasma menus show:
 
 - **Navigation**: `go-previous`, `go-next`, `go-up`, `go-home`, `view-refresh`

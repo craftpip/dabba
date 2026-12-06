@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inventory Breeze icons missing from Dabba's non-app contexts."""
+"""Inventory Breeze icons missing from dabba's non-app contexts."""
 
 import argparse
 from collections import Counter, defaultdict
@@ -15,7 +15,7 @@ import subprocess
 import tarfile
 
 ROOT = Path(__file__).resolve().parents[1]
-THEME = ROOT / "Dabba"
+THEME = ROOT / "dabba"
 CONTEXTS = ("places", "mimetypes", "devices", "actions", "emblems", "categories")
 ICON_SUFFIXES = {".svg", ".svgz", ".png", ".xpm"}
 ICON_NAME = re.compile(r"[a-z0-9._+-]+")

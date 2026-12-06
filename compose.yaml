@@ -1,8 +1,8 @@
 # Development site with the review test bench, on the LAN at
 # http://<this-machine>:8765/
-#   Serves site/ and Dabba/ live: new or edited icons show up on reload.
+#   Serves site/ and dabba/ live: new or edited icons show up on reload.
 #   docker compose up -d           # start; restarts on boot until `docker compose down`
-# The repo is mounted read-only; the server reads site/ and Dabba/ from
+# The repo is mounted read-only; the server reads site/ and dabba/ from
 # it and rebuilds icons.json when the theme changes. Only review/,
 # where "redo" marks are saved, is writable. The public GitHub Pages build has
 # no review API, so it never shows the review controls.

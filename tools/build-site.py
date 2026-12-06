@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import groups  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-THEME = ROOT / 'Dabba'
+THEME = ROOT / 'dabba'
 OUT = ROOT / '_site'
 CATEGORIES = {  # folder -> (id, label), in display order
     'places': ('folders', 'Folders'),
@@ -97,7 +97,7 @@ def icon_recency():
     """Rank drawings by their latest Git change, with local edits first."""
     def git(*args):
         return subprocess.check_output(
-            ['git', *args, '--', 'Dabba'], cwd=ROOT, text=True,
+            ['git', *args, '--', 'dabba'], cwd=ROOT, text=True,
             stderr=subprocess.DEVNULL,
         )
 
@@ -124,7 +124,7 @@ def icon_dates():
     Uncommitted edits and new files use their modified time."""
     import time
     def git(*args):
-        return subprocess.check_output(['git', *args, '--', 'Dabba'], cwd=ROOT,
+        return subprocess.check_output(['git', *args, '--', 'dabba'], cwd=ROOT,
                                        text=True, stderr=subprocess.DEVNULL)
     try:
         history = git('log', '--format=%x1e%ct', '--name-only', '-z')
@@ -193,7 +193,7 @@ def theme_coverage():
 
 
 def build_manifest():
-    """The icons.json data: every drawing found in Dabba/ right now, so a
+    """The icons.json data: every drawing found in dabba/ right now, so a
     new icon shows up on the site as soon as its file exists. The dev server
     (tools/review-server.py) calls this live; the Pages build writes it out."""
     icons = []
@@ -299,7 +299,7 @@ def main():
     shutil.copytree(ROOT / 'site', OUT)
     strip_dev_bench(OUT / 'desktop')
     # Pages can't serve symlinks, so copy real files.
-    shutil.copytree(THEME, OUT / 'Dabba', symlinks=False)
+    shutil.copytree(THEME, OUT / 'dabba', symlinks=False)
     manifest = build_manifest()
     (OUT / 'icons.json').write_text(json.dumps(manifest, separators=(',', ':')))
     print(f"{len(manifest['icons'])} icons -> {OUT}")

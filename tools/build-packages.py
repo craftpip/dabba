@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Dabba download packages into dist/.
+"""Build the dabba download packages into dist/.
 
 Every part is its own package, so people can take only what they want. Each
 one installs from System Settings with "Install from File…" on its page:
@@ -7,7 +7,7 @@ one installs from System Settings with "Install from File…" on its page:
     dabba-icons.tar.gz              Colors & Themes > Icons
     dabba-plasma-style.tar.gz       Colors & Themes > Plasma Style
     dabba-window-decoration.tar.gz  Colors & Themes > Window Decorations
-    Dabba.colors, DabbaLight.colors   Colors & Themes > Colors
+    dabba.colors, dabba-light.colors   Colors & Themes > Colors
     dabba-global-theme.tar.gz       Colors & Themes > Global Theme
     dabba-light-global-theme.tar.gz (the Global Themes need the parts)
     dabba-suite.tar.gz              everything plus install.sh
@@ -75,16 +75,16 @@ def main():
     shutil.rmtree(DIST, ignore_errors=True)
     DIST.mkdir()
     print('Packages:')
-    tar('dabba-icons.tar.gz', [('Dabba', 'Dabba')])
+    tar('dabba-icons.tar.gz', [('dabba', 'dabba')])
     tar('dabba-plasma-style.tar.gz', [('plasma/desktoptheme/dabba', 'dabba')])
-    tar('dabba-window-decoration.tar.gz', [('aurorae/themes/Dabba', 'Dabba')])
-    for f in ('Dabba.colors', 'DabbaLight.colors'):
+    tar('dabba-window-decoration.tar.gz', [('aurorae/themes/dabba', 'dabba')])
+    for f in ('dabba.colors', 'dabba-light.colors'):
         shutil.copy(ROOT / 'color-schemes' / f, DIST / f)
         print(f'  dist/{f}')
     tar('dabba-global-theme.tar.gz', [('plasma/look-and-feel/org.dabba.desktop', 'org.dabba.desktop')])
     tar('dabba-light-global-theme.tar.gz', [('plasma/look-and-feel/org.dabba.light.desktop', 'org.dabba.light.desktop')])
     tar('dabba-suite.tar.gz', [(p, f'dabba/{p}') for p in (
-        'Dabba', 'plasma', 'aurorae', 'color-schemes', 'install.sh', 'README.md', 'LICENSE')])
+        'dabba', 'plasma', 'aurorae', 'color-schemes', 'install.sh', 'README.md', 'LICENSE')])
 
 
 if __name__ == '__main__':
