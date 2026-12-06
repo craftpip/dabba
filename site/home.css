@@ -48,7 +48,7 @@ kbd { padding: 1px 7px; border: 1px solid #000; border-bottom-width: 3px; backgr
 /* Navigation */
 .nav { position: sticky; top: 0; z-index: 10; background: rgb(18 20 23 / .86); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .nav-in { display: flex; align-items: center; gap: 24px; height: 60px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 800; font-size: 18px; text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font: 700 20px/1 "Pixelify Sans", var(--ui); text-decoration: none; }
 .nav-links { display: flex; gap: 4px; margin-left: 12px; }
 .nav-links a { padding: 6px 10px; color: var(--dim); text-decoration: none; font-size: 15px; }
 .nav-links a:hover { color: var(--text); }
