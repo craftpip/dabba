@@ -349,6 +349,9 @@ const winKind = (id) => (id.startsWith('props:') ? 'props' : isExplorer(id) ? 'b
 const findWin = (id) => DESK.querySelector(`.win[data-win="${CSS.escape(id)}"]`);
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 const deskSize = () => ({ w: DESK.clientWidth, h: DESK.clientHeight });
+// Height of the floating panel plus its gaps: windows may go under it, but
+// open above it and keep their title bar out from under it.
+const barH = () => parseInt(getComputedStyle(document.documentElement).getPropertyValue('--bar-h'), 10) || 60;
 const leftEdge = () => (wm.small.matches ? 8 : $('shortcuts').offsetWidth + 20);
 
 // Title-bar glyphs: the Pixel2000 decoration's 3 x 3 cell patterns, drawn as
@@ -407,7 +410,7 @@ function startDrag(e, win, mode) {
   try { el.setPointerCapture(e.pointerId); } catch { /* synthetic event */ }
   const move = (ev) => {
     const dx = ev.clientX - x0, dy = ev.clientY - y0;
-    if (mode === 'move') setRect(win, { x: clamp(r.x + dx, 80 - r.w, d.w - 80), y: clamp(r.y + dy, 0, d.h - 30) });
+    if (mode === 'move') setRect(win, { x: clamp(r.x + dx, 80 - r.w, d.w - 80), y: clamp(r.y + dy, 0, d.h - barH() - 30) });
     else setRect(win, { w: clamp(r.w + dx, 300, d.w - r.x), h: clamp(r.h + dy, 160, d.h - r.y) });
   };
   const up = () => {
@@ -442,8 +445,9 @@ function place(win) {
   const d = deskSize(), left = leftEdge(), k = wm.cascade++ % 6;
   const w = Math.min(def.w, d.w - left - 12);
   const x = clamp(left + (d.w - left - w) / 2 - 60 + k * 28, left, Math.max(left, d.w - w - 8));
-  const y = clamp(24 + k * 28, 8, Math.max(8, d.h - 200));
-  setRect(win, { x, y, w, h: def.h ? Math.min(def.h, d.h - y - 12) : null });
+  const free = d.h - barH();
+  const y = clamp(24 + k * 28, 8, Math.max(8, free - 200));
+  setRect(win, { x, y, w, h: def.h ? Math.min(def.h, free - y - 12) : null });
 }
 
 // Keep a window reachable after the browser window shrinks.
@@ -454,7 +458,7 @@ function clampWin(win) {
   const d = deskSize(), n = (v) => parseInt(v, 10);
   const minW = win.classList.contains('dialog') ? 260 : 300;
   const w = clamp(n(win.style.width) || minW, Math.min(minW, d.w - 8), d.w - 8);
-  setRect(win, { w, x: clamp(n(win.style.left), 80 - w, d.w - 80), y: clamp(n(win.style.top) || 0, 0, Math.max(0, d.h - 30)) });
+  setRect(win, { w, x: clamp(n(win.style.left), 80 - w, d.w - 80), y: clamp(n(win.style.top) || 0, 0, Math.max(0, d.h - barH() - 30)) });
   if (win.style.height) setRect(win, { h: clamp(n(win.style.height), 160, Math.max(160, d.h - 8)) });
 }
 
