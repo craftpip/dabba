@@ -6,6 +6,7 @@ of the theme, and icons.json listing every icon.
     python3 -m http.server -d _site 8000   # or serve it
 """
 import json
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -272,9 +273,31 @@ def build_manifest():
     return manifest
 
 
+def strip_dev_bench(desktop):
+    """Cut the owner's review bench out of the published demo. It is a
+    development tool: the public pages carry neither its controls nor its
+    styles, and the script then never asks for api/review."""
+    cuts = {
+        'index.html': [
+            r'[ \t]*<!-- Review test bench[^>]*-->\n[ \t]*<div class="toolbar-group review-bar".*?</div>\n',
+            r'[ \t]*<div class="p-review" hidden>.*?</div>\n',
+        ],
+        'style.css': [r'/\* -+ Review test bench.*?(?=/\* -+ )'],
+    }
+    for name, patterns in cuts.items():
+        path = desktop / name
+        text = path.read_text()
+        for pattern in patterns:
+            text, n = re.subn(pattern, '', text, flags=re.S)
+            if n != 1:
+                raise SystemExit(f'{name}: review bench not found, so it was not stripped ({pattern})')
+        path.write_text(text)
+
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(ROOT / 'site', OUT)
+    strip_dev_bench(OUT / 'desktop')
     # Pages can't serve symlinks, so copy real files.
     shutil.copytree(THEME, OUT / 'Pixel2000', symlinks=False)
     manifest = build_manifest()

@@ -92,7 +92,10 @@ function visible(ex) {
 
 // ---------- Review test bench ----------
 async function loadReview() {
-  if (PREVIEW) return;
+  // The published site is built without the bench, so it never asks for it.
+  const bench = [document, ...[...document.querySelectorAll('template')].map((t) => t.content)]
+    .some((root) => root.querySelector('.review-bar'));
+  if (PREVIEW || !bench) return;
   try {
     const res = await fetch('../api/review', { cache: 'no-store' });
     if (!res.ok || !(res.headers.get('content-type') || '').includes('json')) return;
@@ -291,7 +294,7 @@ function bindExplorer(ex) {
     ex.groups = !ex.groups; store.set('groups', ex.groups ? '1' : '0');
     e.currentTarget.setAttribute('aria-pressed', ex.groups); renderGrid(ex); keep();
   });
-  win.querySelector('.x-review-mode').addEventListener('click', () => {
+  win.querySelector('.x-review-mode')?.addEventListener('click', () => {
     state.reviewing = !state.reviewing;
     for (const b of DESK.querySelectorAll('.x-review-mode')) {
       b.setAttribute('aria-pressed', state.reviewing);
@@ -299,7 +302,7 @@ function bindExplorer(ex) {
     }
     document.body.classList.toggle('reviewing', state.reviewing);
   });
-  win.querySelector('.x-review-only').addEventListener('click', (e) => {
+  win.querySelector('.x-review-only')?.addEventListener('click', (e) => {
     ex.reviewOnly = !ex.reviewOnly;
     e.currentTarget.setAttribute('aria-pressed', ex.reviewOnly);
     renderGrid(ex);
