@@ -381,6 +381,12 @@ function makeWin(win, id) {
   win.dataset.win = id;
   win.classList.add('win');
   const sizable = !win.classList.contains('dialog');
+  // The contents sit in a clipping box, so nothing spills past the frame when
+  // the window is made small. The resize grips stay outside it.
+  const clip = document.createElement('div');
+  clip.className = 'win-clip';
+  clip.append(...win.childNodes);
+  win.append(clip);
   const bar = win.querySelector('.titlebar');
   let tb = bar.querySelector('.title-buttons');
   if (!tb) { tb = document.createElement('span'); tb.className = 'title-buttons'; bar.append(tb); }

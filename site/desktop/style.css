@@ -108,7 +108,8 @@ button { font: inherit; color: inherit; }
 .title-buttons button:disabled { color: #808080; background: none; cursor: default; }
 .title-buttons svg { display: block; }
 .window-body { padding: 14px 16px; }
-.win > .window-body { flex: 1 1 auto; min-height: 0; overflow: auto; }
+.win-clip { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; min-height: 0; overflow: hidden; }
+.win-clip > .window-body { flex: 1 1 auto; min-height: 0; overflow: auto; }
 /* Resize handles: an 8 px band over the frame and just outside it, wider at
    the corners so they are easy to catch. */
 .grip { position: absolute; z-index: 5; touch-action: none; }
