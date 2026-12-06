@@ -17,7 +17,11 @@ body { margin: 0; overflow-x: clip; background: var(--bg); color: var(--text); f
 img { max-width: 100%; height: auto; }
 a { color: var(--acc-hi); }
 h1, h2, h3 { line-height: 1.15; margin: 0 0 .5em; letter-spacing: -.01em; }
+/* The tagline is set in a pixel font: Pixelify Sans, SIL Open Font License
+   (fonts/PixelifySans-OFL.txt). */
+@font-face { font-family: "Pixelify Sans"; src: url(fonts/PixelifySans.ttf) format("truetype"); font-weight: 400 700; font-display: swap; }
 h1 { font-size: clamp(34px, 4.4vw, 56px); font-weight: 800; }
+.hero h1 { font-family: "Pixelify Sans", var(--ui); font-weight: 700; letter-spacing: 0; line-height: 1.1; }
 h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 800; }
 h3 { font-size: 22px; }
 p { margin: 0 0 1em; }
