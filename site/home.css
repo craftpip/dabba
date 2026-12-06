@@ -109,6 +109,9 @@ kbd { padding: 1px 7px; border: 1px solid #000; border-bottom-width: 3px; backgr
    classic desktop blue where that shadow shows. */
 .window-shot { padding: clamp(16px, 3vw, 36px); background: linear-gradient(160deg, #4a7fb8, #2d5c8f); clip-path: var(--step); }
 .window-shot img { filter: none; }
+/* Light and dark colour schemes: the same window twice, side by side. */
+.scheme-pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(8px, 1.5vw, 18px); align-items: start; }
+.scheme-pair img { width: 100%; height: auto; }
 figcaption { margin-top: 14px; color: var(--faint); font-size: 14px; text-align: center; }
 .shot-panel { margin: 0 0 56px; padding: 40px 24px; background: radial-gradient(600px 200px at 50% 0%, rgb(16 132 208 / .18), transparent), var(--bg-2); clip-path: var(--step); }
 .shot-panel img { display: block; width: 100%; filter: drop-shadow(0 12px 22px rgb(0 0 0 / .5)); }
