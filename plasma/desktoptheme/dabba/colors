@@ -107,8 +107,8 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [General]
-ColorScheme=Pixel2000
-Name=Pixel2000
+ColorScheme=Dabba
+Name=Dabba
 shadeSortColumn=true
 
 [KDE]

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inventory Breeze icons missing from Pixel2000's non-app contexts."""
+"""Inventory Breeze icons missing from Dabba's non-app contexts."""
 
 import argparse
 from collections import Counter, defaultdict
@@ -15,7 +15,7 @@ import subprocess
 import tarfile
 
 ROOT = Path(__file__).resolve().parents[1]
-THEME = ROOT / "Pixel2000"
+THEME = ROOT / "Dabba"
 CONTEXTS = ("places", "mimetypes", "devices", "actions", "emblems", "categories")
 ICON_SUFFIXES = {".svg", ".svgz", ".png", ".xpm"}
 ICON_NAME = re.compile(r"[a-z0-9._+-]+")
@@ -268,7 +268,7 @@ def breeze_icons(breeze):
     return icons
 
 
-def pixel2000_icons():
+def dabba_icons():
     return {path.stem for path in THEME.rglob("*")
             if path.suffix in ICON_SUFFIXES and path.is_file()}
 
@@ -331,7 +331,7 @@ def group_drawings(references, shipped):
 
 def inventory(breeze, source, outputs):
     references = breeze_icons(breeze)
-    shipped = pixel2000_icons()
+    shipped = dabba_icons()
     groups, omitted = group_drawings(references, shipped)
     desktop = desktop_usage()
     dolphin, source_note = dolphin_usage(source, {key for group in references.values() for key in group})

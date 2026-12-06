@@ -127,7 +127,7 @@ def main():
             text=f'<svg xmlns="http://www.w3.org/2000/svg" width="{dimension}" height="{dimension}" viewBox="0 0 {size} {size}" shape-rendering="crispEdges">\n  <title>{name}</title>\n'
             text+=''.join(f'  <path fill="{c}" d="{runs(cells)}"/>\n' for c,cells in parts)
             text+='</svg>\n'
-            (ROOT/'Pixel2000'/folder/'actions'/(name+'.svg')).write_text(text)
+            (ROOT/'Dabba'/folder/'actions'/(name+'.svg')).write_text(text)
     print('Redrew eight review icons on independently authored 32, 22 and 16 grids.')
 
 

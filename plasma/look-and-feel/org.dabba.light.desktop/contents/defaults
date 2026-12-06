@@ -1,18 +1,18 @@
 [kdeglobals][General]
-ColorScheme=Pixel2000
+ColorScheme=DabbaLight
 
 [kdeglobals][Icons]
-Theme=Pixel2000
+Theme=Dabba
 
 [kdeglobals][KDE]
 widgetStyle=Breeze
 
 [plasmarc][Theme]
-name=pixel2000
+name=dabba
 
 [kwinrc][org.kde.kdecoration2]
 library=org.kde.kwin.aurorae
-theme=__aurorae__svg__Pixel2000
+theme=__aurorae__svg__Dabba
 
 [kwinrc][WindowSwitcher]
 LayoutName=org.kde.breeze.desktop

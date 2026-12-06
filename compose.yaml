@@ -1,8 +1,8 @@
 # Development site with the review test bench, on the LAN at
 # http://<this-machine>:8765/
-#   Serves site/ and Pixel2000/ live: new or edited icons show up on reload.
+#   Serves site/ and Dabba/ live: new or edited icons show up on reload.
 #   docker compose up -d           # start; restarts on boot until `docker compose down`
-# The repo is mounted read-only; the server reads site/ and Pixel2000/ from
+# The repo is mounted read-only; the server reads site/ and Dabba/ from
 # it and rebuilds icons.json when the theme changes. Only review/,
 # where "redo" marks are saved, is writable. The public GitHub Pages build has
 # no review API, so it never shows the review controls.
@@ -14,8 +14,8 @@ services:
       dockerfile_inline: |
         FROM python:3.12-slim
         RUN apt-get update && apt-get install -y --no-install-recommends git && rm -rf /var/lib/apt/lists/*
-    image: pixel2000-site:dev
-    container_name: pixel2000-site
+    image: dabba-site:dev
+    container_name: dabba-site
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -23,7 +23,7 @@ services:
     ports:
       - "8765:8765"
     volumes:
-      - ./:/srv/pixel2000:ro
+      - ./:/srv/dabba:ro
       - /etc/localtime:/etc/localtime:ro
-      - ./review:/srv/pixel2000/review
-    command: ["python3", "/srv/pixel2000/tools/review-server.py", "--port", "8765"]
+      - ./review:/srv/dabba/review
+    command: ["python3", "/srv/dabba/tools/review-server.py", "--port", "8765"]

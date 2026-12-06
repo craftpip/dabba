@@ -1,6 +1,6 @@
-# Pixel2000 design decisions
+# Dabba design decisions
 
-These rules apply to all artwork in `Pixel2000/`. The reference look is the chunky retro pass: the MP3 player, the white flower Start launcher, and the simplified pink Handy icon. Use Windows 2000–style silhouettes, hard edges, and a little stepped shading. Keep each app recognizable through its original subject, silhouette, and signature colors. Simplify small details freely; for example, Handy is a white hand on a pink tile, with the eyes and mouth removed.
+These rules apply to all artwork in `Dabba/`. The reference look is the chunky retro pass: the MP3 player, the white flower Start launcher, and the simplified pink Handy icon. Use Windows 2000–style silhouettes, hard edges, and a little stepped shading. Keep each app recognizable through its original subject, silhouette, and signature colors. Simplify small details freely; for example, Handy is a white hand on a pink tile, with the eyes and mouth removed.
 
 ## Design intent
 
@@ -78,7 +78,7 @@ whole-cell geometry in `tools/file_type_art.py` for the remaining drawings.
 
 ## Earlier file-type review: keep the style, reduce the decoration
 
-The owner's latest review refines the existing Pixel2000 philosophy; it does
+The owner's latest review refines the existing Dabba philosophy; it does
 not replace it. Keep the Windows 2000 familiarity, original pixel drawings,
 recognizable format-specific symbols. The
 files and their formats matter more than decorative icon artwork.

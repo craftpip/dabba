@@ -7,12 +7,12 @@
       }
     ],
     "Category": "Plasma Look And Feel",
-    "Description": "The whole Pixel2000 suite with the dark colour scheme: pixel-art icons, Plasma style, window decoration and colours.",
+    "Description": "The whole Dabba suite with the dark colour scheme: pixel-art icons, Plasma style, window decoration and colours.",
     "EnabledByDefault": true,
-    "Id": "org.pixel2000.desktop",
+    "Id": "org.dabba.desktop",
     "License": "CC-BY-SA-4.0",
-    "Name": "Pixel2000",
+    "Name": "Dabba",
     "Version": "1.0",
-    "Website": "https://github.com/craftpip/pixel2000"
+    "Website": "https://github.com/craftpip/dabba"
   }
 }

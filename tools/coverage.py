@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Measure how complete Pixel2000 is against Breeze, KDE's reference theme.
+"""Measure how complete Dabba is against Breeze, KDE's reference theme.
 
-Pixel2000 is complete when every icon name Breeze ships (in every context,
+Dabba is complete when every icon name Breeze ships (in every context,
 symbolic names included) and every visible installed app's icon resolves to
-a Pixel2000 file or alias link. Exits 1 while anything is missing.
+a Dabba file or alias link. Exits 1 while anything is missing.
 
     python3 tools/coverage.py              # table per context
     python3 tools/coverage.py --missing places   # list names still missing
@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-THEME = ROOT / 'Pixel2000'
+THEME = ROOT / 'Dabba'
 BREEZE = Path('/usr/share/icons/breeze')
 VALID = re.compile(r'^[a-z0-9._+-]+$')  # skips Breeze's own broken file names
 

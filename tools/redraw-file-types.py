@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hand-authored Pixel2000 file drawings in the owner-approved standard style.
+"""Hand-authored Dabba file drawings in the owner-approved standard style.
 
 All geometry below is original whole-cell artwork, not converted source art.
 The fourteen approved scalable drawings are immutable references. Native 16/24
@@ -11,7 +11,7 @@ import json
 from file_type_art import expressive, miniature
 
 ROOT = Path(__file__).resolve().parents[1]
-THEME = ROOT / 'Pixel2000'
+THEME = ROOT / 'Dabba'
 REFERENCES = {'text-x-generic', 'application-pdf', 'image-png', 'application-zip'}
 # Approved references: keep their exact pixels during the wider rollout.
 PILOT_REFERENCES = REFERENCES | {

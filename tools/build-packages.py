@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Build the Pixel2000 download packages into dist/.
+"""Build the Dabba download packages into dist/.
 
 Every part is its own package, so people can take only what they want. Each
 one installs from System Settings with "Install from File…" on its page:
 
-    pixel2000-icons.tar.gz              Colors & Themes > Icons
-    pixel2000-plasma-style.tar.gz       Colors & Themes > Plasma Style
-    pixel2000-window-decoration.tar.gz  Colors & Themes > Window Decorations
-    Pixel2000.colors, Pixel2000Light.colors   Colors & Themes > Colors
-    pixel2000-global-theme.tar.gz       Colors & Themes > Global Theme
-    pixel2000-light-global-theme.tar.gz (the Global Themes need the parts)
-    pixel2000-suite.tar.gz              everything plus install.sh
+    dabba-icons.tar.gz              Colors & Themes > Icons
+    dabba-plasma-style.tar.gz       Colors & Themes > Plasma Style
+    dabba-window-decoration.tar.gz  Colors & Themes > Window Decorations
+    Dabba.colors, DabbaLight.colors   Colors & Themes > Colors
+    dabba-global-theme.tar.gz       Colors & Themes > Global Theme
+    dabba-light-global-theme.tar.gz (the Global Themes need the parts)
+    dabba-suite.tar.gz              everything plus install.sh
 
     python3 tools/build-packages.py             # packages only
     python3 tools/build-packages.py --previews  # also redraw the Global Theme
@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / 'dist'
 SITE = 'http://127.0.0.1:8765/desktop/'
 LNF = ROOT / 'plasma' / 'look-and-feel'
-THEMES = {'org.pixel2000.desktop': 'dark', 'org.pixel2000.light.desktop': 'light'}
+THEMES = {'org.dabba.desktop': 'dark', 'org.dabba.light.desktop': 'light'}
 
 
 def tar(name, parts):
@@ -75,16 +75,16 @@ def main():
     shutil.rmtree(DIST, ignore_errors=True)
     DIST.mkdir()
     print('Packages:')
-    tar('pixel2000-icons.tar.gz', [('Pixel2000', 'Pixel2000')])
-    tar('pixel2000-plasma-style.tar.gz', [('plasma/desktoptheme/pixel2000', 'pixel2000')])
-    tar('pixel2000-window-decoration.tar.gz', [('aurorae/themes/Pixel2000', 'Pixel2000')])
-    for f in ('Pixel2000.colors', 'Pixel2000Light.colors'):
+    tar('dabba-icons.tar.gz', [('Dabba', 'Dabba')])
+    tar('dabba-plasma-style.tar.gz', [('plasma/desktoptheme/dabba', 'dabba')])
+    tar('dabba-window-decoration.tar.gz', [('aurorae/themes/Dabba', 'Dabba')])
+    for f in ('Dabba.colors', 'DabbaLight.colors'):
         shutil.copy(ROOT / 'color-schemes' / f, DIST / f)
         print(f'  dist/{f}')
-    tar('pixel2000-global-theme.tar.gz', [('plasma/look-and-feel/org.pixel2000.desktop', 'org.pixel2000.desktop')])
-    tar('pixel2000-light-global-theme.tar.gz', [('plasma/look-and-feel/org.pixel2000.light.desktop', 'org.pixel2000.light.desktop')])
-    tar('pixel2000-suite.tar.gz', [(p, f'pixel2000/{p}') for p in (
-        'Pixel2000', 'plasma', 'aurorae', 'color-schemes', 'install.sh', 'README.md', 'LICENSE')])
+    tar('dabba-global-theme.tar.gz', [('plasma/look-and-feel/org.dabba.desktop', 'org.dabba.desktop')])
+    tar('dabba-light-global-theme.tar.gz', [('plasma/look-and-feel/org.dabba.light.desktop', 'org.dabba.light.desktop')])
+    tar('dabba-suite.tar.gz', [(p, f'dabba/{p}') for p in (
+        'Dabba', 'plasma', 'aurorae', 'color-schemes', 'install.sh', 'README.md', 'LICENSE')])
 
 
 if __name__ == '__main__':

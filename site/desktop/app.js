@@ -1,6 +1,6 @@
 'use strict';
 
-const THEME = '../Pixel2000';
+const THEME = '../Dabba';
 const TAB_ICONS = {
   all: 'places/folder.svg',
   folders: 'places/folder-documents.svg',
@@ -140,7 +140,7 @@ function renderTabs(ex) {
     </button>`).join('');
   // The title names the tab, so minimized explorers can be told apart.
   const tab = tabs.find((t) => t.id === ex.cat)?.label || 'All';
-  ex.el.title.textContent = tab === 'All' ? 'Icons — Pixel2000' : `${tab} — Icons`;
+  ex.el.title.textContent = tab === 'All' ? 'Icons — Dabba' : `${tab} — Icons`;
   ex.win.dataset.short = tab === 'All' ? 'All icons' : tab;
 }
 
@@ -357,7 +357,7 @@ const deskSize = () => ({ w: DESK.clientWidth, h: DESK.clientHeight });
 const barH = () => parseInt(getComputedStyle(document.documentElement).getPropertyValue('--bar-h'), 10) || 60;
 const leftEdge = () => (wm.small.matches ? 8 : $('shortcuts').offsetWidth + 20);
 
-// Title-bar glyphs: the Pixel2000 decoration's 3 x 3 cell patterns, drawn as
+// Title-bar glyphs: the Dabba decoration's 3 x 3 cell patterns, drawn as
 // 4 px cells in a 20 px key ('#' = ink).
 const glyph = (rows) => `<svg viewBox="0 0 3 3" width="12" height="12" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true">${
   rows.flatMap((r, y) => [...r].map((c, x) => (c === '#' ? `<rect x="${x}" y="${y}" width="1" height="1"/>` : ''))).join('')}</svg>`;
@@ -617,14 +617,14 @@ const FAVORITES = ['firefox', 'org.kde.dolphin', 'org.kde.konsole', 'systemsetti
   'org.videolan.VLC', 'gimp', 'org.gimp.GIMP', 'steam', 'thunderbird', 'org.kde.okular', 'obsidian',
   'code', 'com.discordapp.Discord', 'org.telegram.desktop', 'org.kde.spectacle'];
 const PLACES = [
-  { open: 'welcome', name: 'Pixel2000', sub: 'The whole pack', icon: 'preferences/preferences-desktop-theme-global.svg' },
+  { open: 'welcome', name: 'Dabba', sub: 'The whole pack', icon: 'preferences/preferences-desktop-theme-global.svg' },
   { open: 'browser', name: 'Icons', sub: 'Browse every icon', icon: 'preferences/preferences-desktop-icons.svg' },
   { open: 'plasma', name: 'Plasma style', sub: 'Panel, popups, controls', icon: 'preferences/preferences-desktop-plasma-theme.svg' },
   { open: 'decoration', name: 'Window decoration', sub: 'Frame and title buttons', icon: 'preferences/preferences-desktop-theme-windowdecorations.svg' },
-  { open: 'display', name: 'Colours', sub: 'Pixel2000 and Pixel2000 Light', icon: 'preferences/preferences-desktop-color.svg' },
-  { open: 'install', name: 'Install', sub: 'Get Pixel2000', icon: 'devices/drive-harddisk.svg' },
+  { open: 'display', name: 'Colours', sub: 'Dabba and Dabba Light', icon: 'preferences/preferences-desktop-color.svg' },
+  { open: 'install', name: 'Install', sub: 'Get Dabba', icon: 'devices/drive-harddisk.svg' },
   { open: 'about', name: 'Read me', sub: 'The drawing rules', icon: 'mimetypes/text-x-nfo.svg' },
-  { href: 'https://github.com/craftpip/pixel2000', name: 'Source', sub: 'GitHub repository', icon: 'places/folder-network.svg' },
+  { href: 'https://github.com/craftpip/dabba', name: 'Source', sub: 'GitHub repository', icon: 'places/folder-network.svg' },
 ];
 const ko = { tab: 'apps', cat: 'favorites' };
 const esc = (t) => String(t).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -921,7 +921,7 @@ function applyScheme() {
       `<span class="swatch"><i style="background:${hex}"></i><span>${name}<br><code>${hex}</code></span></span>`).join('');
   }
 }
-// The colour schemes' main roles (Pixel2000.colors, Pixel2000Light.colors).
+// The colour schemes' main roles (Dabba.colors, DabbaLight.colors).
 const SWATCHES = {
   light: [['Window', '#d4d0c8'], ['View', '#ffffff'], ['Button', '#dfdcd4'], ['Text', '#000000'],
     ['Selection', '#b5d5f5'], ['Focus', '#1084d0'], ['Title bar', '#000080'], ['Title fade', '#1084d0']],

@@ -1,4 +1,4 @@
-/* Pixel2000 showcase: a KDE Plasma 6 desktop wearing the Pixel2000 pack.
+/* Dabba showcase: a KDE Plasma 6 desktop wearing the Dabba pack.
    Panel and popups = the Plasma style (dark, 4 px pixels, stepped corners).
    Window frames = the Aurorae decoration (black outline, cut corners,
    navy-to-blue title). Window contents = the Breeze application style in
@@ -6,7 +6,7 @@
    Frame pieces in chrome/ come from tools/site-chrome.py. */
 
 /* ---------- Colour schemes ---------- */
-/* Pixel2000 Light (the classic grey) */
+/* Dabba Light (the classic grey) */
 :root {
   --win: #d4d0c8; --view: #ffffff; --btn: #dfdcd4; --alt: #ecebe6;
   --text: #000000; --dim: #5a5a5a; --line: #808080; --line-hi: #ffffff;
@@ -31,7 +31,7 @@
   --mono-font: "Hack", "DejaVu Sans Mono", ui-monospace, monospace;
   --bar-h: 60px; /* panel 44 px + 8 px float on each side */
 }
-/* Pixel2000 (dark) */
+/* Dabba (dark) */
 :root[data-scheme="dark"] {
   --win: #2e3237; --view: #25282c; --btn: #3a3f46; --alt: #2b2f33;
   --text: #eff0f1; --dim: #8c929b; --line: #16181b; --line-hi: #3e434a;
@@ -542,7 +542,7 @@ body.reviewing .item { cursor: crosshair; }
 
 /* ---------- Application style: Breeze ---------- */
 /* Window contents use KDE's Breeze application style, painted with the
-   Pixel2000 colour schemes: soft 3 px corners, hairline frames, accent
+   Dabba colour schemes: soft 3 px corners, hairline frames, accent
    underlines on tabs and accent-tinted hover and selection. The pixel look
    stays on the window decoration and the Plasma style around it. */
 :root {

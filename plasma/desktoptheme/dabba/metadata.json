@@ -10,13 +10,13 @@
       }
     ],
     "Category": "",
-    "Description": "Pixel-art Plasma style: a floating pill panel, popups with stepped corners and flat white tray glyphs. Part of the Pixel2000 suite.",
+    "Description": "Pixel-art Plasma style: a floating pill panel, popups with stepped corners and flat white tray glyphs. Part of the Dabba suite.",
     "EnabledByDefault": true,
-    "Id": "pixel2000",
+    "Id": "dabba",
     "License": "LGPL",
-    "Name": "Pixel2000",
+    "Name": "Dabba",
     "Version": "1.0",
-    "Website": "https://github.com/craftpip/pixel2000"
+    "Website": "https://github.com/craftpip/dabba"
   },
   "X-Plasma-API": "5.0"
 }
