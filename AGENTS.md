@@ -166,7 +166,9 @@ matter how the icons are named.
 - **Marked icons**, for example "redo the marked ones". On the dev site
   (`http://localhost:8765/desktop/`, `docker compose up -d`) the owner turns
   **Review: on** and clicks icons to mark them. The Properties window has a
-  "redo this icon" box and a note field. Marks are saved in
+  "Mark this icon for review" box and a note field. A mark only means
+  "look at this"; the note or the owner's request says what to do with it
+  (redo, rename, drop, something else). Marks are saved in
   `review/marks.json` (git-ignored), keyed by `<folder>/<name>`:
   `{"apps/firefox": {"folder": "apps", "name": "firefox", "note": "too dark", "marked": "..."}}`.
   List them with `curl -s localhost:8765/api/review`.

@@ -149,8 +149,8 @@
       <button class="tool x-groups" aria-pressed="true" title="Show in Groups: arrange icons under headings by kind">Groups</button>
       <!-- Review test bench: shown only when the dev server answers api/review. -->
       <div class="toolbar-group review-bar" role="group" aria-label="Review" hidden>
-        <button class="tool x-review-mode" aria-pressed="false" title="While on, clicking an icon marks it for redo (click again to unmark)">Review: off</button>
-        <button class="tool x-review-only" aria-pressed="false" title="Show only icons marked for redo">Marked: <b class="x-review-count">0</b></button>
+        <button class="tool x-review-mode" aria-pressed="false" title="While on, clicking an icon marks it for review (click again to unmark)">Review: off</button>
+        <button class="tool x-review-only" aria-pressed="false" title="Show only icons marked for review">Marked: <b class="x-review-count">0</b></button>
       </div>
     </div>
 
@@ -445,8 +445,8 @@ cd pixel2000 &amp;&amp; ./install.sh --apply</pre><button class="button" data-co
     <div class="sizes p-sizes"></div>
     <div class="p-review" hidden>
       <hr>
-      <label class="review-check"><input type="checkbox" class="p-redo"> I don't like it, redo this icon</label>
-      <textarea class="p-note field-input" rows="2" placeholder="What's wrong? (optional)"></textarea>
+      <label class="review-check"><input type="checkbox" class="p-redo"> Mark this icon for review</label>
+      <textarea class="p-note field-input" rows="2" placeholder="What should happen to it? (optional)"></textarea>
     </div>
     <div class="p-family" hidden>
       <hr>

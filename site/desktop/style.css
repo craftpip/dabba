@@ -456,8 +456,8 @@ button { font: inherit; color: inherit; }
 /* ---------- Review test bench (dev server only) ---------- */
 .review-bar .tool[aria-pressed="true"] { background: #c0392b; border-color: #7a1f16; color: #fff; }
 .item.redo .well { outline: 3px solid #e03a2e; outline-offset: -1px; position: relative; }
-.item.redo .well::after { content: 'REDO'; position: absolute; right: -2px; top: -2px; padding: 0 2px; font: bold 9px/1.2 var(--ui); color: #fff; background: #e03a2e; }
-.item.has-note .well::after { content: 'REDO ✎'; }
+.item.redo .well::after { content: 'REVIEW'; position: absolute; right: -2px; top: -2px; padding: 0 2px; font: bold 9px/1.2 var(--ui); color: #fff; background: #e03a2e; }
+.item.has-note .well::after { content: 'REVIEW ✎'; }
 body.reviewing .item { cursor: crosshair; }
 .p-review .review-check { display: flex; gap: 6px; align-items: center; font-weight: bold; }
 .p-review .p-note { width: 100%; height: auto; margin-top: 4px; resize: vertical; }
