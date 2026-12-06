@@ -364,8 +364,8 @@ const DECO = {
   alldesktops: ['#.#', '...', '#.#'], shade: ['###', '...', '...'], help: ['##.', '.#.', '...'],
 };
 const GLYPH = { min: glyph(DECO.minimize), max: glyph(DECO.maximize), restore: glyph(DECO.restore), close: glyph(DECO.close) };
-// Resize from the bottom-right corner, as KWin does from the frame edge.
-const GRIP = '';
+// Resize from any edge or corner of the frame, as KWin does.
+const EDGES = ['n', 's', 'e', 'w', 'ne', 'nw', 'se', 'sw'];
 
 function rect(win) {
   return { x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight };
@@ -389,11 +389,12 @@ function makeWin(win, id) {
     `<button class="tb-max" data-max aria-label="Maximize" title="Maximize"${sizable ? '' : ' disabled'}>${GLYPH.max}</button>` +
     `<button class="close" data-close aria-label="Close" title="Close">${GLYPH.close}</button>`;
   if (sizable) {
-    const grip = document.createElement('span');
-    grip.className = 'grip';
-    grip.innerHTML = GRIP;
-    grip.addEventListener('pointerdown', (e) => startDrag(e, win, 'size'));
-    win.append(grip);
+    for (const dir of EDGES) {
+      const grip = document.createElement('span');
+      grip.className = `grip grip-${dir}`;
+      grip.addEventListener('pointerdown', (e) => startDrag(e, win, dir));
+      win.append(grip);
+    }
     bar.addEventListener('dblclick', (e) => { if (!e.target.closest('button')) toggleMax(win); });
   }
   bar.addEventListener('pointerdown', (e) => { if (!e.target.closest('button')) startDrag(e, win, 'move'); });
@@ -411,7 +412,15 @@ function startDrag(e, win, mode) {
   const move = (ev) => {
     const dx = ev.clientX - x0, dy = ev.clientY - y0;
     if (mode === 'move') setRect(win, { x: clamp(r.x + dx, 80 - r.w, d.w - 80), y: clamp(r.y + dy, 0, d.h - barH() - 30) });
-    else setRect(win, { w: clamp(r.w + dx, 300, d.w - r.x), h: clamp(r.h + dy, 160, d.h - r.y) });
+    else {
+      // mode is the edge being dragged: any mix of n, s, e and w.
+      const n = {};
+      if (mode.includes('e')) n.w = clamp(r.w + dx, 300, d.w - r.x);
+      if (mode.includes('s')) n.h = clamp(r.h + dy, 160, d.h - r.y);
+      if (mode.includes('w')) { n.w = clamp(r.w - dx, 300, r.x + r.w); n.x = r.x + r.w - n.w; }
+      if (mode.includes('n')) { n.h = clamp(r.h - dy, 160, r.y + r.h); n.y = r.y + r.h - n.h; }
+      setRect(win, n);
+    }
   };
   const up = () => {
     el.removeEventListener('pointermove', move);
