@@ -8,9 +8,10 @@ Minecraft's blocky look.
 Everything is drawn on the pixel grid with solid colours, stepped corners and
 hard edges. Nothing is blurred, traced or auto-converted.
 
-**See it live:** https://craftpip.github.io/pixel2000/ — the site is a Plasma
-desktop wearing the suite, so the panel, the launcher and the window frames
-there are what you get.
+**See it live:** https://craftpip.github.io/pixel2000/ shows real screenshots
+of every part, an icon gallery and the downloads. Its
+[live demo](https://craftpip.github.io/pixel2000/desktop/) is a Plasma desktop
+in the browser, wearing the suite.
 
 ## What's in the suite
 
@@ -95,7 +96,9 @@ docker compose up -d
 ```
 
 Open **http://127.0.0.1:8765/**. This serves `site/` and `Pixel2000/` live;
-reload to see edits.
+reload to see edits. The homepage is `site/index.html`, with screenshots in
+`site/shots/`. The live desktop demo and icon explorer is `site/desktop/`, at
+**http://127.0.0.1:8765/desktop/**.
 Use `python3 tools/build-site.py` to build the static publication output in
 `_site/`, rather than serving that replaceable directory during reviews.
 The site's panel and window frame pieces are drawn by

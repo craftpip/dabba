@@ -16,7 +16,7 @@ one installs from System Settings with "Install from File…" on its page:
     python3 tools/build-packages.py --previews  # also redraw the Global Theme
                                                 # previews from the dev site
 The previews are taken with headless Chrome from the running dev site
-(http://127.0.0.1:8765/?preview) on a plain desktop, then saved into the
+(http://127.0.0.1:8765/desktop/?preview) on a plain desktop, then saved into the
 Global Theme folders, where they are committed.
 """
 import argparse
@@ -29,7 +29,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / 'dist'
-SITE = 'http://127.0.0.1:8765/'
+SITE = 'http://127.0.0.1:8765/desktop/'
 LNF = ROOT / 'plasma' / 'look-and-feel'
 THEMES = {'org.pixel2000.desktop': 'dark', 'org.pixel2000.light.desktop': 'light'}
 

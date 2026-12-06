@@ -1,6 +1,6 @@
 'use strict';
 
-const THEME = 'Pixel2000';
+const THEME = '../Pixel2000';
 const TAB_ICONS = {
   all: 'places/folder.svg',
   folders: 'places/folder-documents.svg',
@@ -94,7 +94,7 @@ function visible(ex) {
 async function loadReview() {
   if (PREVIEW) return;
   try {
-    const res = await fetch('api/review', { cache: 'no-store' });
+    const res = await fetch('../api/review', { cache: 'no-store' });
     if (!res.ok || !(res.headers.get('content-type') || '').includes('json')) return;
     state.review = await res.json();
   } catch { return; }
@@ -104,7 +104,7 @@ async function loadReview() {
 async function saveReview(icon, redo, note) {
   const old = marked(icon);
   try {
-    const res = await fetch('api/review', {
+    const res = await fetch('../api/review', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ folder: state.folders[icon.c], name: icon.n, redo, note: note ?? (old ? old.note : '') }),
     });
@@ -1093,7 +1093,7 @@ function renderCoverage(coverage) {
 }
 
 async function loadIcons() {
-  const res = await fetch('icons.json', { cache: 'no-cache' });
+  const res = await fetch('../icons.json', { cache: 'no-cache' });
   const data = await res.json();
   state.icons = data.icons;
   state.icons.forEach((icon, rank) => { icon.rank = rank; });
@@ -1110,7 +1110,7 @@ async function loadIcons() {
 async function liveReload() {
   const stamp = async () => {
     try {
-      const res = await fetch('api/version', { cache: 'no-store' });
+      const res = await fetch('../api/version', { cache: 'no-store' });
       return res.ok && (res.headers.get('content-type') || '').includes('json') ? res.json() : null;
     } catch { return null; }
   };

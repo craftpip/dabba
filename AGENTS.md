@@ -28,6 +28,9 @@
   Serve `site/` and `Pixel2000/` live. Never use `python -m http.server` from
   `_site/` for review: the builder deletes and recreates that directory, leaving
   the server attached to a deleted directory.
+- The site root is the public homepage (`site/index.html`). The icon
+  explorer, with the review controls, is the desktop demo at
+  **http://127.0.0.1:8765/desktop/** (`site/desktop/`).
 - Before reporting a website change, verify the exact URL the owner uses
   returns the expected content. Check the running server and its served
   directory instead of assuming a documented command is what is running.
@@ -161,7 +164,7 @@ matter how the icons are named.
 
 **What a redo can name**
 - **Marked icons**, for example "redo the marked ones". On the dev site
-  (`http://localhost:8765/`, `docker compose up -d`) the owner turns
+  (`http://localhost:8765/desktop/`, `docker compose up -d`) the owner turns
   **Review: on** and clicks icons to mark them. The Properties window has a
   "redo this icon" box and a note field. Marks are saved in
   `review/marks.json` (git-ignored), keyed by `<folder>/<name>`:
