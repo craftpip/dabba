@@ -676,8 +676,17 @@ add('org.libretro.RetroArch',[
  r(INK,8,12,5,4),r(INK,19,12,5,4),r(INK,11,19,10,3)], 'RetroArch’s pale invader/controller with two open square eyes')
 add('com.heroicgameslauncher.hgl',tile('#79569f','#523970')+[
  p('#e3c76a','M6 8h4v5h4V6h4v7h4V8h4v15H6z'),r('#f1dc9a',9,25,14,2)], 'Heroic’s gold crown with broad separated points')
-add('lutris',tile('#b88656','#805d3b')+[
- p('#e5bf87','M8 6h5v5h8V6h5v8h-3v9h-3v4h-8v-4H8v-9H5V9h3z'),r(INK,10,14,3,3),r(INK,19,14,3,3),r('#734f36',14,20,4,3)], 'Lutris’s tan otter face with readable eyes and muzzle')
+add('lutris',[
+ p('#49372f','M11 2h10v1h5v2h2v3h2v2h1v4h-2v10h-2v3h-3v2h-5v1H10v-2H6v-3H3v-5H2V12h2V8h3V5h4z'),
+ p('#83583f','M11 3h10v1h5v2h1v3h2v2h1v2h-2v11h-2v2h-3v2h-4v1h-8v-2H7v-3H4v-5H3v-6h2V9h3V6h3z'),
+ p('#b5845c','M11 3h10v1h4v2h-5V5h-9v2H8v3H6v3H4v-2h1V8h3V5h3z'),
+ p('#f0dfbe','M14 7h9v1h3v2h3v1h1v2h-2v2h-5v-1h-7v-1h-4v-2h-1V9h3z'),
+ p('#f2ad31','M17 13h6v1h3v2h2v3h1v5h-2v3h-4v1h-8v-2h-3v-3h-1v-5h2v-3h4z'),
+ p('#e78a24','M27 21h2v3h-2v3h-4v1h-8v-2h8v-2h4z'),
+ p('#f0dfbe','M7 15h3v3H9v5h2v3h4v2h8v-1h3v-2h2v-2h1v2h-2v3h-4v1H12v-2H8v-3H6v-5h1z'),
+ p('#83583f','M10 13h3v2h2v3h-1v2h-3v-2H9v-3h1z'),
+ r('#f0dfbe',23,28,1,1),r('#49372f',25,7,2,2),r('#49372f',29,10,2,2)
+ ], 'Lutris’s curled brown otter with a cream muzzle and belly embracing a bright orange circle')
 add('net.pcsx2.PCSX2',tile('#536d9d','#374b75')+lettering('P2',PAPER), 'PCSX2’s blue identity and strong two-cell P2 lettering')
 add('org.ppsspp.PPSSPP',[
  p(INK,'M13 2h6v7h4V5h6v9h-6v4h6v9h-6v-4h-4v7h-6v-7H9v4H3v-9h6v-4H3V5h6v4h4z'),
